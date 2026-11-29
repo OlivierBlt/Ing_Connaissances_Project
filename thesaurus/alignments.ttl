@@ -1,0 +1,53 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix t: <http://example.org/thesaurus/> .
+
+# Action → Action (films).
+<http://example.org/data/igdb/theme/1> skos:closeMatch t:action .
+<http://example.org/data/tmdb/movie-genre/28> skos:closeMatch t:action .
+
+# Fantasy → Fantasy (films).
+<http://example.org/data/igdb/theme/17> skos:closeMatch t:fantasy .
+<http://example.org/data/tmdb/movie-genre/14> skos:closeMatch t:fantasy .
+
+# Science fiction → Science Fiction (films).
+<http://example.org/data/igdb/theme/18> skos:closeMatch t:science_fiction .
+<http://example.org/data/tmdb/movie-genre/878> skos:closeMatch t:science_fiction .
+
+# Horror → Horror (films).
+<http://example.org/data/igdb/theme/19> skos:closeMatch t:horror .
+<http://example.org/data/tmdb/movie-genre/27> skos:closeMatch t:horror .
+
+# Thriller → Thriller (films).
+<http://example.org/data/igdb/theme/20> skos:closeMatch t:thriller .
+<http://example.org/data/tmdb/movie-genre/53> skos:closeMatch t:thriller .
+
+# Historical → History (films).
+<http://example.org/data/igdb/theme/22> skos:closeMatch t:history .
+<http://example.org/data/tmdb/movie-genre/36> skos:closeMatch t:history .
+
+# Comedy → Comedy (films et séries).
+<http://example.org/data/igdb/theme/27> skos:closeMatch t:comedy .
+<http://example.org/data/tmdb/movie-genre/35> skos:closeMatch t:comedy .
+<http://example.org/data/tmdb/tv-genre/35> skos:closeMatch t:comedy .
+
+# Drama → Drama (films et séries).
+<http://example.org/data/igdb/theme/31> skos:closeMatch t:drama .
+<http://example.org/data/tmdb/movie-genre/18> skos:closeMatch t:drama .
+<http://example.org/data/tmdb/tv-genre/18> skos:closeMatch t:drama .
+
+# Kids → Kids (séries).
+<http://example.org/data/igdb/theme/35> skos:closeMatch t:family_and_kids .
+<http://example.org/data/tmdb/tv-genre/10762> skos:closeMatch t:family_and_kids .
+
+# Warfare → War (films).
+<http://example.org/data/igdb/theme/39> skos:closeMatch t:war .
+<http://example.org/data/tmdb/movie-genre/10752> skos:closeMatch t:war .
+
+# Mystery → Mystery (films et séries).
+<http://example.org/data/igdb/theme/43> skos:closeMatch t:mystery .
+<http://example.org/data/tmdb/movie-genre/9648> skos:closeMatch t:mystery .
+<http://example.org/data/tmdb/tv-genre/9648> skos:closeMatch t:mystery .
+
+# Romance → Romance (films).
+<http://example.org/data/igdb/theme/44> skos:closeMatch t:romance .
+<http://example.org/data/tmdb/movie-genre/10749> skos:closeMatch t:romance .
