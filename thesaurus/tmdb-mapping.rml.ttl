@@ -1,3 +1,4 @@
+@base <http://example.org/mapping/tmdb> .
 @prefix rr: <http://www.w3.org/ns/r2rml#> .
 @prefix rml: <http://semweb.mmlab.be/ns/rml#> .
 @prefix ql: <http://semweb.mmlab.be/ns/ql#> .
@@ -63,7 +64,7 @@
     rr:predicateObjectMap [
         rr:predicate schema:genre ;
         rr:objectMap [
-            rr:template "http://example.org/data/tmdb/movie-genre/{genres.id}"
+            rr:template "http://example.org/data/tmdb/movie-genre/{genres[*].id}"
         ]
     ] ;
     rr:predicateObjectMap [
@@ -72,27 +73,15 @@
             rr:template "http://example.org/data/tmdb/collection/{belongs_to_collection.id}"
         ]
     ] ;
-    # Personnages : nom du rôle TMDB = nom du personnage IGDB.
+    # Personnages : libellés du casting comparés aux noms IGDB dans la requête.
     rr:predicateObjectMap [
-        rr:predicate ex:candidateCharacter ;
-        rr:objectMap [
-            rr:parentTriplesMap <http://example.org/mapping/igdb/character> ;
-            rr:joinCondition [
-                rr:child "credits.cast.character" ;
-                rr:parent "name"
-            ]
-        ]
+        rr:predicate ex:characterRole ;
+        rr:objectMap [ rml:reference "credits.cast[*].character" ]
     ] ;
-    # Mots-clés des films : égalité du libellé TMDB et du libellé IGDB.
+    # Mots-clés des films : libellés comparés aux mots-clés IGDB dans la requête.
     rr:predicateObjectMap [
         rr:predicate schema:keywords ;
-        rr:objectMap [
-            rr:parentTriplesMap <http://example.org/mapping/igdb/keyword> ;
-            rr:joinCondition [
-                rr:child "keywords.keywords.name" ;
-                rr:parent "name"
-            ]
-        ]
+        rr:objectMap [ rml:reference "keywords.keywords[*].name" ]
     ] .
 
 <#TMDBTVGenre> a rr:TriplesMap ;
@@ -127,28 +116,16 @@
     rr:predicateObjectMap [
         rr:predicate schema:genre ;
         rr:objectMap [
-            rr:template "http://example.org/data/tmdb/tv-genre/{genres.id}"
+            rr:template "http://example.org/data/tmdb/tv-genre/{genres[*].id}"
         ]
     ] ;
-    # Mots-clés des séries : égalité du libellé TMDB et du libellé IGDB.
+    # Mots-clés des séries : libellés comparés aux mots-clés IGDB dans la requête.
     rr:predicateObjectMap [
         rr:predicate schema:keywords ;
-        rr:objectMap [
-            rr:parentTriplesMap <http://example.org/mapping/igdb/keyword> ;
-            rr:joinCondition [
-                rr:child "keywords.results.name" ;
-                rr:parent "name"
-            ]
-        ]
+        rr:objectMap [ rml:reference "keywords.results[*].name" ]
     ] ;
-    # Personnages des séries : nom du rôle TMDB = nom du personnage IGDB.
+    # Personnages des séries : libellés du casting comparés aux noms IGDB dans la requête.
     rr:predicateObjectMap [
-        rr:predicate ex:candidateCharacter ;
-        rr:objectMap [
-            rr:parentTriplesMap <http://example.org/mapping/igdb/character> ;
-            rr:joinCondition [
-                rr:child "aggregate_credits.cast.roles.character" ;
-                rr:parent "name"
-            ]
-        ]
+        rr:predicate ex:characterRole ;
+        rr:objectMap [ rml:reference "aggregate_credits.cast[*].roles[*].character" ]
     ] .
