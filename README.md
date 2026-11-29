@@ -59,7 +59,7 @@ The `genres_movie.json` and `genres_tv.json` exports contain the genre lists (id
 
 By default, `games.xml` contains the 3,000 highest-ranked games with available details, ordered by the IGDB Visits PopScore. This score measures visits to game pages on IGDB. The table lists the 51 game fields observed in the export. [IGDB PopScore documentation](https://api-docs.igdb.com/#popscore)
 
-The default export expands direct relationships such as genres, platforms, and release dates with `field.*`. It excludes covers, artwork, screenshots, videos, logos, and character portraits from games and linked records. The export also omits checksums, executable records, and slugs. [IGDB field expansion documentation](https://api-docs.igdb.com/#expander)
+The default export expands direct relationships such as platforms and release dates with `field.*`. Genres and themes remain ID references. It excludes covers, artwork, screenshots, videos, logos, and character portraits from games and linked records. The export also omits checksums, executable records, and slugs. [IGDB field expansion documentation](https://api-docs.igdb.com/#expander)
 
 | Category | Fields |
 | --- | --- |
@@ -92,7 +92,7 @@ This table lists the fields observed inside linked records in `games.xml`. Field
 | `franchise`, `franchises` | `id`, `created_at`, `games`, `name`, `updated_at`, `url` |
 | `game_engines` | `id`, `companies`, `created_at`, `description`, `name`, `platforms`, `updated_at`, `url` |
 | `game_localizations` | `id`, `created_at`, `game`, `name`, `region`, `updated_at` |
-| `game_modes`, `genres`, `keywords`, `player_perspectives`, `themes` | `id`, `created_at`, `name`, `updated_at`, `url` |
+| `game_modes`, `keywords`, `player_perspectives` | `id`, `created_at`, `name`, `updated_at`, `url` |
 | `game_status` | `id`, `created_at`, `status`, `updated_at` |
 | `game_type` | `id`, `created_at`, `type`, `updated_at` |
 | `involved_companies` | `id`, `company`, `created_at`, `developer`, `game`, `porting`, `publisher`, `supporting`, `updated_at` |
@@ -107,6 +107,17 @@ The following relations contain game records with fields returned by `/games`. [
 - `bundles`, `dlcs`, `expanded_games`, `expansions`, `standalone_expansions`
 - `parent_game`, `version_parent`, `ports`, `remakes`, `remasters`
 - `forks`, `similar_games`
+
+### Genre and theme catalogs
+
+The default export writes `genres.xml` and `themes.xml` beside `games.xml`. The catalogs contain the IDs and names returned by IGDB's `/genres` and `/themes` endpoints.
+
+| Game reference | Catalog ID | Catalog label |
+| --- | --- | --- |
+| `/games/game/genres/item` | `/genres/genre/id` | `/genres/genre/name` |
+| `/games/game/themes/item` | `/themes/theme/id` | `/themes/theme/name` |
+
+Use these paths for RML joins. Keep genre and theme IDs in distinct namespaces. The catalogs supply source labels, and the RML mapping can link the resulting IGDB resources to the corresponding SKOS concepts.
 
 ### Characters
 

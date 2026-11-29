@@ -19,10 +19,10 @@ GAME_RELATIONS = (
     "age_ratings", "alternative_names", "bundles", "collection", "collections",
     "dlcs", "expanded_games", "expansions",
     "external_games", "forks", "franchise", "franchises", "game_engines",
-    "game_localizations", "game_modes", "game_status", "game_type", "genres",
+    "game_localizations", "game_modes", "game_status", "game_type",
     "involved_companies", "keywords", "language_supports", "multiplayer_modes",
     "parent_game", "platforms", "player_perspectives", "ports", "release_dates",
-    "remakes", "remasters", "similar_games", "standalone_expansions", "themes",
+    "remakes", "remasters", "similar_games", "standalone_expansions",
     "version_parent", "websites",
 )
 GAME_EXCLUDED_FIELDS = ("artworks", "checksum", "cover", "executables", "screenshots", "slug", "videos")
@@ -183,7 +183,20 @@ def write_xml(output, root_tag, item_tag, records):
     return count
 
 
-def write_default_exports(games_output, characters_output, headers):
+def iter_catalog(endpoint, headers):
+    for offset in count(0, PAGE_SIZE):
+        sleep(0.25)
+        records = fetch_igdb_list(
+            endpoint,
+            f"fields id,name; sort id asc; limit {PAGE_SIZE}; offset {offset};",
+            headers,
+        )
+        yield from records
+        if len(records) < PAGE_SIZE:
+            return
+
+
+def write_default_exports(games_output, headers):
     game_ids = []
 
     def track_game_ids():
@@ -195,25 +208,34 @@ def write_default_exports(games_output, characters_output, headers):
     staging_parent = None if Path(gettempdir()).stat().st_dev == games_output.parent.stat().st_dev else games_output.parent
     with TemporaryDirectory(dir=staging_parent) as directory:
         staging = Path(directory)
-        staged_games = staging / "games.xml"
-        staged_characters = staging / "characters.xml"
-        game_count = write_xml(staged_games, "games", "game", track_game_ids())
+        game_count = write_xml(staging / "games.xml", "games", "game", track_game_ids())
         characters = sorted(iter_characters(game_ids, headers), key=lambda character: character["id"])
-        character_count = write_xml(staged_characters, "characters", "character", characters)
+        exports = [
+            ("characters.xml", games_output.with_name("characters.xml"),
+             write_xml(staging / "characters.xml", "characters", "character", characters)),
+        ]
+        for endpoint, tag in (("genres", "genre"), ("themes", "theme")):
+            filename = f"{endpoint}.xml"
+            record_count = write_xml(staging / filename, endpoint, tag, iter_catalog(endpoint, headers))
+            exports.append((filename, games_output.with_name(filename), record_count))
+        exports.append(("games.xml", games_output, game_count))
 
-        previous_characters = staging / "previous-characters.xml"
-        if characters_output.exists():
-            copy2(characters_output, previous_characters)
-        staged_characters.replace(characters_output)
+        replaced = []
         try:
-            staged_games.replace(games_output)
+            for filename, output, _ in exports:
+                backup = staging / f"previous-{filename}"
+                if output != games_output and output.exists():
+                    copy2(output, backup)
+                (staging / filename).replace(output)
+                replaced.append((output, backup))
         except OSError:
-            if previous_characters.exists():
-                previous_characters.replace(characters_output)
-            else:
-                characters_output.unlink()
+            for output, backup in reversed(replaced):
+                if backup.exists():
+                    backup.replace(output)
+                else:
+                    output.unlink()
             raise
-    return game_count, character_count
+    return [(output, record_count) for _, output, record_count in exports]
 
 
 def main():
@@ -221,9 +243,11 @@ def main():
     parser.add_argument("--query", help="Requête APICalypse IGDB (une seule requête)")
     parser.add_argument("--output", type=Path, default=Path("games.xml"), help="Fichier XML de sortie")
     args = parser.parse_args()
-    characters_output = args.output.with_name("characters.xml")
-    if args.query is None and args.output.resolve() == characters_output.resolve():
-        parser.error("--output doit être distinct de characters.xml pour l'export par défaut.")
+    if args.query is None and any(
+        args.output.resolve() == args.output.with_name(filename).resolve()
+        for filename in ("characters.xml", "genres.xml", "themes.xml")
+    ):
+        parser.error("--output doit être distinct de characters.xml, genres.xml et themes.xml.")
     try:
         credentials = load_credentials()
         token = post_json(
@@ -236,11 +260,11 @@ def main():
             "Content-Type": "text/plain", "Accept": "application/json",
         }
         if args.query is None:
-            count, character_count = write_default_exports(args.output, characters_output, headers)
-            print(f"{character_count} personnages enregistrés dans {characters_output.resolve()}")
+            for output, record_count in write_default_exports(args.output, headers):
+                print(f"{record_count} entrées enregistrées dans {output.resolve()}")
         else:
             count = write_xml(args.output, "games", "game", iter_games(args.query, headers))
-        print(f"{count} jeux enregistrés dans {args.output.resolve()}")
+            print(f"{count} jeux enregistrés dans {args.output.resolve()}")
     except HTTPError as error:
         # Ne pas afficher la requête, les en-têtes ou la réponse d'authentification.
         print(f"Erreur HTTP {error.code} lors de l'appel à {error.url.split('?')[0]}", file=sys.stderr)
