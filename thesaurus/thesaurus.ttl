@@ -1,10 +1,5 @@
-@prefix rdf:    <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
-@prefix rdfs:   <http://www.w3.org/2000/01/rdf-schema#> .
-@prefix xsd:    <http://www.w3.org/2001/XMLSchema#> .
 @prefix skos:   <http://www.w3.org/2004/02/skos/core#> .
-@prefix schema: <http://schema.org/> .
 @prefix t:     <http://example.org/thesaurus/> .
-@prefix ex:     <http://example.org/data/> .
 
 #root
 t:scheme a skos:ConceptScheme;
@@ -42,6 +37,8 @@ t:franchise a skos:Concept;
 .
 
 #depth 2
+
+#Genre/theme
 t:action_and_adventure a skos:Concept;
     skos:prefLabel "Action & Adventure";
     skos:broader t:genre_theme;
@@ -69,3 +66,287 @@ t:family_and_music a skos:Concept;
     skos:prefLabel "Family & Music";
     skos:broader t:genre_theme;
     skos:inScheme t:scheme.
+
+#Gameplay
+t:action_gameplay a skos:Concept;
+    skos:prefLabel "Action Gameplay";
+    skos:broader t:gameplay;
+    skos:inScheme t:scheme.
+
+t:open_structure a skos:Concept;
+    skos:prefLabel "Open Structure";
+    skos:broader t:gameplay;
+    skos:inScheme t:scheme.
+
+t:strategy a skos:Concept;
+    skos:prefLabel "Strategy";
+    skos:broader t:gameplay;
+    skos:inScheme t:scheme.
+
+t:role_playing a skos:Concept;
+    skos:prefLabel "Role-playing";
+    skos:broader t:gameplay;
+    skos:inScheme t:scheme.
+
+t:simulation_and_sport a skos:Concept;
+    skos:prefLabel "Simulation & Sport";
+    skos:broader t:gameplay;
+    skos:inScheme t:scheme.
+
+t:casual_and_party a skos:Concept;
+    skos:prefLabel "Casual & Party";
+    skos:broader t:gameplay;
+    skos:inScheme t:scheme.
+
+t:narrative a skos:Concept;
+    skos:prefLabel "Narrative";
+    skos:broader t:gameplay;
+    skos:inScheme t:scheme.
+
+#Format
+t:live_action_and_animation a skos:Concept;
+    skos:prefLabel "Live Action & Animation";
+    skos:broader t:format;
+    skos:inScheme t:scheme.
+
+t:animation a skos:Concept;
+    skos:prefLabel "Animation";
+    skos:broader t:format;
+    skos:inScheme t:scheme.
+
+#depth 3
+
+# Action & Adventure
+t:action a skos:Concept;
+    skos:prefLabel "Action";
+    skos:broader t:action_and_adventure;
+    skos:inScheme t:scheme.
+
+t:adventure a skos:Concept;
+    skos:prefLabel "Adventure";
+    skos:broader t:action_and_adventure;
+    skos:inScheme t:scheme.
+
+t:survival a skos:Concept;
+    skos:prefLabel "Survival";
+    skos:broader t:action_and_adventure;
+    skos:inScheme t:scheme.
+
+t:stealth a skos:Concept;
+    skos:prefLabel "Stealth";
+    skos:broader t:action_and_adventure;
+    skos:inScheme t:scheme.
+
+# Fiction
+t:science_fiction a skos:Concept;
+    skos:prefLabel "Science-Fiction";
+    skos:broader t:fiction;
+    skos:inScheme t:scheme.
+
+t:fantasy a skos:Concept;
+    skos:prefLabel "Fantasy";
+    skos:broader t:fiction;
+    skos:inScheme t:scheme.
+
+# Suspense
+t:horror a skos:Concept;
+    skos:prefLabel "Horror";
+    skos:broader t:suspense;
+    skos:inScheme t:scheme.
+
+t:thriller a skos:Concept;
+    skos:prefLabel "Thriller";
+    skos:broader t:suspense;
+    skos:inScheme t:scheme.
+
+t:mystery a skos:Concept;
+    skos:prefLabel "Mystery";
+    skos:broader t:suspense;
+    skos:inScheme t:scheme.
+
+t:crime a skos:Concept;
+    skos:prefLabel "Crime";
+    skos:broader t:suspense;
+    skos:inScheme t:scheme.
+
+# Drama & Comedy
+t:drama a skos:Concept;
+    skos:prefLabel "Drama";
+    skos:broader t:drama_and_comedy;
+    skos:inScheme t:scheme.
+
+t:comedy a skos:Concept;
+    skos:prefLabel "Comedy";
+    skos:broader t:drama_and_comedy;
+    skos:inScheme t:scheme.
+
+t:romance a skos:Concept;
+    skos:prefLabel "Romance";
+    skos:broader t:drama_and_comedy;
+    skos:inScheme t:scheme.
+
+# Real World
+t:history a skos:Concept;
+    skos:prefLabel "History";
+    skos:broader t:real_world;
+    skos:inScheme t:scheme.
+
+t:war a skos:Concept;
+    skos:prefLabel "War";
+    skos:broader t:real_world;
+    skos:inScheme t:scheme.
+
+t:western a skos:Concept;
+    skos:prefLabel "Western";
+    skos:broader t:real_world;
+    skos:inScheme t:scheme.
+
+t:non_fiction a skos:Concept;
+    skos:prefLabel "Non-Fiction";
+    skos:broader t:real_world;
+    skos:inScheme t:scheme.
+
+# Family & Music
+t:family_and_kids a skos:Concept;
+    skos:prefLabel "Family & Kids";
+    skos:broader t:family_and_music;
+    skos:inScheme t:scheme.
+
+t:music a skos:Concept;
+    skos:prefLabel "Music";
+    skos:broader t:family_and_music;
+    skos:inScheme t:scheme.
+
+# Action Gameplay
+t:shooter a skos:Concept;
+    skos:prefLabel "Shooter";
+    skos:broader t:action_gameplay;
+    skos:inScheme t:scheme.
+
+t:fighting a skos:Concept;
+    skos:prefLabel "Fighting";
+    skos:broader t:action_gameplay;
+    skos:inScheme t:scheme.
+
+t:hack_and_slash a skos:Concept;
+    skos:prefLabel "Hack & Slash";
+    skos:broader t:action_gameplay;
+    skos:inScheme t:scheme.
+
+t:platformer a skos:Concept;
+    skos:prefLabel "Platformer";
+    skos:broader t:action_gameplay;
+    skos:inScheme t:scheme.
+
+t:arcade a skos:Concept;
+    skos:prefLabel "Arcade";
+    skos:broader t:action_gameplay;
+    skos:inScheme t:scheme.
+
+t:pinball a skos:Concept;
+    skos:prefLabel "Pinball";
+    skos:broader t:action_gameplay;
+    skos:inScheme t:scheme.
+
+# Open Structure
+t:sandbox a skos:Concept;
+    skos:prefLabel "Sandbox";
+    skos:broader t:open_structure;
+    skos:inScheme t:scheme.
+
+t:open_world a skos:Concept;
+    skos:prefLabel "Open World";
+    skos:broader t:open_structure;
+    skos:inScheme t:scheme.
+
+# Strategy
+t:strategy_game a skos:Concept;
+    skos:prefLabel "Strategy";
+    skos:broader t:strategy;
+    skos:inScheme t:scheme.
+
+t:real_time_strategy a skos:Concept;
+    skos:prefLabel "Real-Time Strategy";
+    skos:broader t:strategy;
+    skos:inScheme t:scheme.
+
+t:turn_based_strategy a skos:Concept;
+    skos:prefLabel "Turn-Based Strategy";
+    skos:broader t:strategy;
+    skos:inScheme t:scheme.
+
+t:tactical a skos:Concept;
+    skos:prefLabel "Tactical";
+    skos:broader t:strategy;
+    skos:inScheme t:scheme.
+
+t:moba a skos:Concept;
+    skos:prefLabel "MOBA";
+    skos:broader t:strategy;
+    skos:inScheme t:scheme.
+
+t:four_x a skos:Concept;
+    skos:prefLabel "4X";
+    skos:broader t:strategy;
+    skos:inScheme t:scheme.
+
+# Role-playing
+t:role_playing_game a skos:Concept;
+    skos:prefLabel "Role-playing";
+    skos:broader t:role_playing;
+    skos:inScheme t:scheme.
+
+# Simulation & Sport
+t:simulator a skos:Concept;
+    skos:prefLabel "Simulator";
+    skos:broader t:simulation_and_sport;
+    skos:inScheme t:scheme.
+
+t:sport a skos:Concept;
+    skos:prefLabel "Sport";
+    skos:broader t:simulation_and_sport;
+    skos:inScheme t:scheme.
+
+t:racing a skos:Concept;
+    skos:prefLabel "Racing";
+    skos:broader t:simulation_and_sport;
+    skos:inScheme t:scheme.
+
+t:business a skos:Concept;
+    skos:prefLabel "Business";
+    skos:broader t:simulation_and_sport;
+    skos:inScheme t:scheme.
+
+# Casual & Party
+t:puzzle a skos:Concept;
+    skos:prefLabel "Puzzle";
+    skos:broader t:casual_and_party;
+    skos:inScheme t:scheme.
+
+t:quiz a skos:Concept;
+    skos:prefLabel "Quiz";
+    skos:broader t:casual_and_party;
+    skos:inScheme t:scheme.
+
+t:card_and_board_game a skos:Concept;
+    skos:prefLabel "Card & Board Game";
+    skos:broader t:casual_and_party;
+    skos:inScheme t:scheme.
+
+t:party a skos:Concept;
+    skos:prefLabel "Party";
+    skos:broader t:casual_and_party;
+    skos:inScheme t:scheme.
+
+# Narrative
+t:point_and_click a skos:Concept;
+    skos:prefLabel "Point and Click";
+    skos:broader t:narrative;
+    skos:inScheme t:scheme.
+
+t:visual_novel a skos:Concept;
+    skos:prefLabel "Visual Novel";
+    skos:broader t:narrative;
+    skos:inScheme t:scheme.
+
+
