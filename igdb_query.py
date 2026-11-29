@@ -5,8 +5,9 @@ from itertools import count
 import json
 import os
 from pathlib import Path
+from shutil import copy2
 import sys
-from tempfile import NamedTemporaryFile
+from tempfile import NamedTemporaryFile, TemporaryDirectory, gettempdir
 from time import sleep
 from urllib.error import HTTPError, URLError
 from urllib.parse import urlencode
@@ -32,8 +33,8 @@ GAME_FIELDS = (
     + "; exclude " + ",".join(GAME_EXCLUDED_FIELDS) + ";"
 )
 CHARACTER_FIELDS = (
-    "fields *,character_gender.*,character_species.*; exclude "
-    + ",".join(CHARACTER_EXCLUDED_FIELDS) + ";"
+    "fields id,name,akas,country_name,description,games,created_at,updated_at,url,"
+    "character_gender.*,character_species.*;"
 )
 # Le type 1 correspond au score IGDB Visits.
 POPULARITY_QUERY = "fields game_id; where popularity_type = 1; sort value desc;"
@@ -77,24 +78,27 @@ def fetch_igdb_list(endpoint, query, headers):
     return items
 
 
-def fetch_game_characters(game_ids, headers):
-    by_game = {game_id: [] for game_id in game_ids}
-    if not by_game:
-        return by_game
-
-    ids_filter = ",".join(map(str, by_game))
-    for offset in count(0, PAGE_SIZE):
-        sleep(0.25)
-        characters = fetch_igdb_list(
-            "characters",
-            f"{CHARACTER_FIELDS} where games = ({ids_filter}); sort id asc; limit {PAGE_SIZE}; offset {offset};",
-            headers,
-        )
-        for character in characters:
-            for game_id in by_game.keys() & character["games"]:
-                by_game[game_id].append(character)
-        if len(characters) < PAGE_SIZE:
-            return by_game
+def iter_characters(game_ids, headers):
+    exported_ids = set()
+    for start in range(0, len(game_ids), GAME_BATCH_SIZE):
+        batch = game_ids[start:start + GAME_BATCH_SIZE]
+        ids_filter = ",".join(map(str, batch))
+        for offset in count(0, PAGE_SIZE):
+            sleep(0.25)
+            characters = fetch_igdb_list(
+                "characters",
+                f"{CHARACTER_FIELDS} where games = ({ids_filter}); sort id asc; limit {PAGE_SIZE}; offset {offset};",
+                headers,
+            )
+            for character in characters:
+                character_id = character["id"]
+                if character_id not in exported_ids:
+                    exported_ids.add(character_id)
+                    record = {"id": character_id, "name": character.get("name"), **character}
+                    remove_excluded_fields(record)
+                    yield record
+            if len(characters) < PAGE_SIZE:
+                break
 
 
 def remove_excluded_fields(value):
@@ -134,13 +138,10 @@ def iter_games(query, headers):
                 "games", f"{GAME_FIELDS} where id = ({ids_filter}); limit {len(batch)};", headers,
             )
             by_id = {game["id"]: game for game in details}
-            characters_by_game = fetch_game_characters(by_id, headers)
             for game_id in batch:
                 if game_id in by_id:
                     exported_ids.add(game_id)
                     game = by_id[game_id]
-                    if characters := characters_by_game[game_id]:
-                        game["characters"] = characters
                     remove_excluded_fields(game)
                     yield game
                     if len(exported_ids) == DEFAULT_LIMIT:
@@ -163,18 +164,18 @@ def build_xml(key, value):
     return element
 
 
-def write_games(output, games):
+def write_xml(output, root_tag, item_tag, records):
     count = 0
     temporary_path = None
     try:
         with NamedTemporaryFile(mode="wb", dir=output.parent, delete=False) as stream:
             temporary_path = Path(stream.name)
-            stream.write(b"<?xml version='1.0' encoding='utf-8'?>\n<games>\n")
-            for count, game in enumerate(games, 1):
-                element = build_xml("game", game)
+            stream.write(f"<?xml version='1.0' encoding='utf-8'?>\n<{root_tag}>\n".encode("utf-8"))
+            for count, record in enumerate(records, 1):
+                element = build_xml(item_tag, record)
                 ET.indent(element, space="  ", level=1)
                 stream.write(b"  " + ET.tostring(element, encoding="utf-8") + b"\n")
-            stream.write(b"</games>\n")
+            stream.write(f"</{root_tag}>\n".encode("utf-8"))
         temporary_path.replace(output)
     finally:
         if temporary_path is not None:
@@ -182,11 +183,47 @@ def write_games(output, games):
     return count
 
 
+def write_default_exports(games_output, characters_output, headers):
+    game_ids = []
+
+    def track_game_ids():
+        for game in iter_games(None, headers):
+            game_ids.append(game["id"])
+            yield game
+
+    # Préfère le dossier temporaire système s'il permet un remplacement sur le même volume.
+    staging_parent = None if Path(gettempdir()).stat().st_dev == games_output.parent.stat().st_dev else games_output.parent
+    with TemporaryDirectory(dir=staging_parent) as directory:
+        staging = Path(directory)
+        staged_games = staging / "games.xml"
+        staged_characters = staging / "characters.xml"
+        game_count = write_xml(staged_games, "games", "game", track_game_ids())
+        characters = sorted(iter_characters(game_ids, headers), key=lambda character: character["id"])
+        character_count = write_xml(staged_characters, "characters", "character", characters)
+
+        previous_characters = staging / "previous-characters.xml"
+        if characters_output.exists():
+            copy2(characters_output, previous_characters)
+        staged_characters.replace(characters_output)
+        try:
+            staged_games.replace(games_output)
+        except OSError:
+            if previous_characters.exists():
+                previous_characters.replace(characters_output)
+            else:
+                characters_output.unlink()
+            raise
+    return game_count, character_count
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--query", help="Requête APICalypse IGDB (une seule requête)")
     parser.add_argument("--output", type=Path, default=Path("games.xml"), help="Fichier XML de sortie")
     args = parser.parse_args()
+    characters_output = args.output.with_name("characters.xml")
+    if args.query is None and args.output.resolve() == characters_output.resolve():
+        parser.error("--output doit être distinct de characters.xml pour l'export par défaut.")
     try:
         credentials = load_credentials()
         token = post_json(
@@ -194,12 +231,15 @@ def main():
             urlencode({**credentials, "grant_type": "client_credentials"}).encode(),
             {"Content-Type": "application/x-www-form-urlencoded"},
         )["access_token"]
-        games = iter_games(
-            args.query,
-            {"Client-ID": credentials["client_id"], "Authorization": f"Bearer {token}",
-             "Content-Type": "text/plain", "Accept": "application/json"},
-        )
-        count = write_games(args.output, games)
+        headers = {
+            "Client-ID": credentials["client_id"], "Authorization": f"Bearer {token}",
+            "Content-Type": "text/plain", "Accept": "application/json",
+        }
+        if args.query is None:
+            count, character_count = write_default_exports(args.output, characters_output, headers)
+            print(f"{character_count} personnages enregistrés dans {characters_output.resolve()}")
+        else:
+            count = write_xml(args.output, "games", "game", iter_games(args.query, headers))
         print(f"{count} jeux enregistrés dans {args.output.resolve()}")
     except HTTPError as error:
         # Ne pas afficher la requête, les en-têtes ou la réponse d'authentification.

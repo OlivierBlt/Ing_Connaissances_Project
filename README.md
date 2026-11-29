@@ -57,7 +57,7 @@ The `genres_movie.json` and `genres_tv.json` exports contain the genre lists (id
 
 ### Game fields
 
-By default, `games.xml` contains the 3,000 highest-ranked games with available details, ordered by the IGDB Visits PopScore. This score measures visits to game pages on IGDB. The table lists the 51 game fields observed in the export and the `characters` field added from `/characters`. [IGDB PopScore documentation](https://api-docs.igdb.com/#popscore)
+By default, `games.xml` contains the 3,000 highest-ranked games with available details, ordered by the IGDB Visits PopScore. This score measures visits to game pages on IGDB. The table lists the 51 game fields observed in the export. [IGDB PopScore documentation](https://api-docs.igdb.com/#popscore)
 
 The default export expands direct relationships such as genres, platforms, and release dates with `field.*`. It excludes covers, artwork, screenshots, videos, logos, and character portraits from games and linked records. The export also omits checksums, executable records, and slugs. [IGDB field expansion documentation](https://api-docs.igdb.com/#expander)
 
@@ -65,7 +65,6 @@ The default export expands direct relationships such as genres, platforms, and r
 | --- | --- |
 | Identification | `id`, `name`, `alternative_names`, `url` |
 | Description | `summary`, `storyline` |
-| Characters | `characters` |
 | Release dates and status | `first_release_date`, `release_dates`, `game_status`, `status` |
 | Classification | `game_type`, `genres`, `themes`, `keywords`, `tags` |
 | Platforms and technology | `platforms`, `game_engines` |
@@ -111,7 +110,9 @@ The following relations contain game records with fields returned by `/games`. [
 
 ### Characters
 
-The export matches records from `/characters` to the selected games using each character's `games` IDs. A game gets a `characters` list when IGDB returns a match. The query expands character gender and species records when available. [IGDB character documentation](https://api-docs.igdb.com/#character)
+The default export writes `characters.xml` beside `games.xml`. It contains one record per character returned by `/characters` for the selected games. Match IDs in `characters/character/games/item` to `games/game/id` to join the files. The query expands character gender and species records when available. [IGDB character documentation](https://api-docs.igdb.com/#character)
+
+Each character entry starts with `<id>` and `<name>`. An empty `<name />` indicates that IGDB supplied no name for that character.
 
 | Category | Character fields |
 | --- | --- |
@@ -132,7 +133,7 @@ The export matches records from `/characters` to the selected games using each c
 | --- | --- | --- | --- |
 | `title`, `original_title` | `name`, `original_name` | `name`, `alternative_names` | Same work or franchise |
 | `belongs_to_collection.name` | - | `franchise`, `franchises`, `collections` | Franchise |
-| `credits.cast.character` | `aggregate_credits.cast.roles.character` | `/characters` (separate endpoint) | Character |
+| `credits.cast.character` | `aggregate_credits.cast.roles.character` | `character.name` in `characters.xml` | Character |
 | `genres` | `genres` | `themes` | Genre / theme |
 | `genres` (Adventure, Music) | `genres` (Action & Adventure) | `genres` (Adventure, Music) | Genre |
 | `keywords.keywords` | `keywords.results` | `keywords` | Motif (zombies, magic...) |
