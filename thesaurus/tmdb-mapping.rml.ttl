@@ -42,7 +42,7 @@
             rr:parentTriplesMap <http://example.org/mapping/igdb/franchise> ;
             rr:joinCondition [
                 rr:child "$.belongs_to_collection.name" ;
-                rr:parent "$.name"
+                rr:parent "name"
             ]
         ]
     ] .
