@@ -13,12 +13,12 @@
         rml:iterator "$.genres[*]"
     ] ;
     rr:subjectMap [
-        rr:template "http://example.org/data/tmdb/movie-genre/{id}" ;
+        rr:template "http://example.org/data/tmdb/movie-genre/{$.id}" ;
         rr:class skos:Concept
     ] ;
     rr:predicateObjectMap [
         rr:predicate skos:prefLabel ;
-        rr:objectMap [ rml:reference "name" ]
+        rr:objectMap [ rml:reference "$.name" ]
     ] .
 
 <#TMDBMovieCollection> a rr:TriplesMap ;
@@ -28,12 +28,12 @@
         rml:iterator "$[*]"
     ] ;
     rr:subjectMap [
-        rr:template "http://example.org/data/tmdb/collection/{belongs_to_collection.id}" ;
+        rr:template "http://example.org/data/tmdb/collection/{$.belongs_to_collection.id}" ;
         rr:class schema:Collection
     ] ;
     rr:predicateObjectMap [
         rr:predicate schema:name ;
-        rr:objectMap [ rml:reference "belongs_to_collection.name" ]
+        rr:objectMap [ rml:reference "$.belongs_to_collection.name" ]
     ] ;
     # Collections et franchises : nom de collection TMDB = nom de franchise IGDB.
     rr:predicateObjectMap [
@@ -41,8 +41,8 @@
         rr:objectMap [
             rr:parentTriplesMap <http://example.org/mapping/igdb/franchise> ;
             rr:joinCondition [
-                rr:child "belongs_to_collection.name" ;
-                rr:parent "name"
+                rr:child "$.belongs_to_collection.name" ;
+                rr:parent "$.name"
             ]
         ]
     ] .
@@ -54,34 +54,34 @@
         rml:iterator "$[*]"
     ] ;
     rr:subjectMap [
-        rr:template "http://example.org/data/tmdb/movie/{id}" ;
+        rr:template "http://example.org/data/tmdb/movie/{$.id}" ;
         rr:class schema:Movie
     ] ;
     rr:predicateObjectMap [
         rr:predicate schema:name ;
-        rr:objectMap [ rml:reference "title" ]
+        rr:objectMap [ rml:reference "$.title" ]
     ] ;
     rr:predicateObjectMap [
         rr:predicate schema:genre ;
         rr:objectMap [
-            rr:template "http://example.org/data/tmdb/movie-genre/{genres[*].id}"
+            rr:template "http://example.org/data/tmdb/movie-genre/{$.genres[*].id}"
         ]
     ] ;
     rr:predicateObjectMap [
         rr:predicate schema:isPartOf ;
         rr:objectMap [
-            rr:template "http://example.org/data/tmdb/collection/{belongs_to_collection.id}"
+            rr:template "http://example.org/data/tmdb/collection/{$.belongs_to_collection.id}"
         ]
     ] ;
     # Personnages : libellés du casting comparés aux noms IGDB dans la requête.
     rr:predicateObjectMap [
         rr:predicate ex:characterRole ;
-        rr:objectMap [ rml:reference "credits.cast[*].character" ]
+        rr:objectMap [ rml:reference "$.credits.cast[*].character" ]
     ] ;
     # Mots-clés des films : libellés comparés aux mots-clés IGDB dans la requête.
     rr:predicateObjectMap [
         rr:predicate schema:keywords ;
-        rr:objectMap [ rml:reference "keywords.keywords[*].name" ]
+        rr:objectMap [ rml:reference "$.keywords.keywords[*].name" ]
     ] .
 
 <#TMDBTVGenre> a rr:TriplesMap ;
@@ -91,12 +91,12 @@
         rml:iterator "$.genres[*]"
     ] ;
     rr:subjectMap [
-        rr:template "http://example.org/data/tmdb/tv-genre/{id}" ;
+        rr:template "http://example.org/data/tmdb/tv-genre/{$.id}" ;
         rr:class skos:Concept
     ] ;
     rr:predicateObjectMap [
         rr:predicate skos:prefLabel ;
-        rr:objectMap [ rml:reference "name" ]
+        rr:objectMap [ rml:reference "$.name" ]
     ] .
 
 <#TMDBTVSeries> a rr:TriplesMap ;
@@ -106,26 +106,26 @@
         rml:iterator "$[*]"
     ] ;
     rr:subjectMap [
-        rr:template "http://example.org/data/tmdb/tv/{id}" ;
+        rr:template "http://example.org/data/tmdb/tv/{$.id}" ;
         rr:class schema:TVSeries
     ] ;
     rr:predicateObjectMap [
         rr:predicate schema:name ;
-        rr:objectMap [ rml:reference "name" ]
+        rr:objectMap [ rml:reference "$.name" ]
     ] ;
     rr:predicateObjectMap [
         rr:predicate schema:genre ;
         rr:objectMap [
-            rr:template "http://example.org/data/tmdb/tv-genre/{genres[*].id}"
+            rr:template "http://example.org/data/tmdb/tv-genre/{$.genres[*].id}"
         ]
     ] ;
     # Mots-clés des séries : libellés comparés aux mots-clés IGDB dans la requête.
     rr:predicateObjectMap [
         rr:predicate schema:keywords ;
-        rr:objectMap [ rml:reference "keywords.results[*].name" ]
+        rr:objectMap [ rml:reference "$.keywords.results[*].name" ]
     ] ;
     # Personnages des séries : libellés du casting comparés aux noms IGDB dans la requête.
     rr:predicateObjectMap [
         rr:predicate ex:characterRole ;
-        rr:objectMap [ rml:reference "aggregate_credits.cast[*].roles[*].character" ]
+        rr:objectMap [ rml:reference "$.aggregate_credits.cast[*].roles[*].character" ]
     ] .
