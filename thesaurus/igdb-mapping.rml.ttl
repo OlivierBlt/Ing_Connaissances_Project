@@ -7,7 +7,7 @@
 @prefix t: <http://example.org/thesaurus/> .
 @prefix ex: <http://example.org/data/> .
 
-<http://example.org/mapping/igdb/character> a rr:TriplesMap ;
+<#Character> a rr:TriplesMap ;
     rml:logicalSource [
         rml:source "characters.xml" ;
         rml:referenceFormulation ql:XPath ;
@@ -68,7 +68,7 @@
         rr:objectMap [ rml:reference "name" ]
     ] .
 
-<http://example.org/mapping/igdb/franchise> a rr:TriplesMap ;
+<#Franchise> a rr:TriplesMap ;
     rml:logicalSource [
         rml:source "games.xml" ;
         rml:referenceFormulation ql:XPath ;
@@ -83,7 +83,7 @@
         rr:objectMap [ rml:reference "name" ]
     ] .
 
-<http://example.org/mapping/igdb/keyword> a rr:TriplesMap ;
+<#Keyword> a rr:TriplesMap ;
     rml:logicalSource [
         rml:source "games.xml" ;
         rml:referenceFormulation ql:XPath ;
