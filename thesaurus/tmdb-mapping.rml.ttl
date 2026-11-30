@@ -39,7 +39,7 @@
     rr:predicateObjectMap [
         rr:predicate ex:candidateFranchise ;
         rr:objectMap [
-            rr:parentTriplesMap <http://example.org/mapping/igdb/franchise> ;
+            rr:parentTriplesMap <http://example.org/mapping/igdb#Franchise> ;
             rr:joinCondition [
                 rr:child "$.belongs_to_collection.name" ;
                 rr:parent "name"
