@@ -10,7 +10,7 @@
     rml:logicalSource [
         rml:source "genres_movie.json" ;
         rml:referenceFormulation ql:JSONPath ;
-        rml:iterator "$.genres[*]"
+        rml:iterator "$.genres.*"
     ] ;
     rr:subjectMap [
         rr:template "http://example.org/data/tmdb/movie-genre/{$.id}" ;
@@ -25,7 +25,7 @@
     rml:logicalSource [
         rml:source "movie.json" ;
         rml:referenceFormulation ql:JSONPath ;
-        rml:iterator "$[*]"
+        rml:iterator "$.*"
     ] ;
     rr:subjectMap [
         rr:template "http://example.org/data/tmdb/collection/{$.belongs_to_collection.id}" ;
@@ -51,7 +51,7 @@
     rml:logicalSource [
         rml:source "movie.json" ;
         rml:referenceFormulation ql:JSONPath ;
-        rml:iterator "$[*]"
+        rml:iterator "$.*"
     ] ;
     rr:subjectMap [
         rr:template "http://example.org/data/tmdb/movie/{$.id}" ;
@@ -64,7 +64,7 @@
     rr:predicateObjectMap [
         rr:predicate schema:genre ;
         rr:objectMap [
-            rr:template "http://example.org/data/tmdb/movie-genre/{$.genres[*].id}"
+            rr:template "http://example.org/data/tmdb/movie-genre/{$.genres.*.id}"
         ]
     ] ;
     rr:predicateObjectMap [
@@ -76,19 +76,19 @@
     # Personnages : libellés du casting comparés aux noms IGDB dans la requête.
     rr:predicateObjectMap [
         rr:predicate ex:characterRole ;
-        rr:objectMap [ rml:reference "$.credits.cast[*].character" ]
+        rr:objectMap [ rml:reference "$.credits.cast.*.character" ]
     ] ;
     # Mots-clés des films : libellés comparés aux mots-clés IGDB dans la requête.
     rr:predicateObjectMap [
         rr:predicate schema:keywords ;
-        rr:objectMap [ rml:reference "$.keywords.keywords[*].name" ]
+        rr:objectMap [ rml:reference "$.keywords.keywords.*.name" ]
     ] .
 
 <#TMDBTVGenre> a rr:TriplesMap ;
     rml:logicalSource [
         rml:source "genres_tv.json" ;
         rml:referenceFormulation ql:JSONPath ;
-        rml:iterator "$.genres[*]"
+        rml:iterator "$.genres.*"
     ] ;
     rr:subjectMap [
         rr:template "http://example.org/data/tmdb/tv-genre/{$.id}" ;
@@ -103,7 +103,7 @@
     rml:logicalSource [
         rml:source "tv.json" ;
         rml:referenceFormulation ql:JSONPath ;
-        rml:iterator "$[*]"
+        rml:iterator "$.*"
     ] ;
     rr:subjectMap [
         rr:template "http://example.org/data/tmdb/tv/{$.id}" ;
@@ -116,16 +116,16 @@
     rr:predicateObjectMap [
         rr:predicate schema:genre ;
         rr:objectMap [
-            rr:template "http://example.org/data/tmdb/tv-genre/{$.genres[*].id}"
+            rr:template "http://example.org/data/tmdb/tv-genre/{$.genres.*.id}"
         ]
     ] ;
     # Mots-clés des séries : libellés comparés aux mots-clés IGDB dans la requête.
     rr:predicateObjectMap [
         rr:predicate schema:keywords ;
-        rr:objectMap [ rml:reference "$.keywords.results[*].name" ]
+        rr:objectMap [ rml:reference "$.keywords.results.*.name" ]
     ] ;
     # Personnages des séries : libellés du casting comparés aux noms IGDB dans la requête.
     rr:predicateObjectMap [
         rr:predicate ex:characterRole ;
-        rr:objectMap [ rml:reference "$.aggregate_credits.cast[*].roles[*].character" ]
+        rr:objectMap [ rml:reference "$.aggregate_credits.cast.*.roles.*.character" ]
     ] .
