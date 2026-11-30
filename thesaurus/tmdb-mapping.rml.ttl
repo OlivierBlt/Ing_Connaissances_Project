@@ -64,13 +64,21 @@
     rr:predicateObjectMap [
         rr:predicate schema:genre ;
         rr:objectMap [
-            rr:template "http://example.org/data/tmdb/movie-genre/{$.genres.*.id}"
+            rr:parentTriplesMap <http://example.org/mapping/tmdb#TMDBMovieGenre> ;
+            rr:joinCondition [
+                rr:child "$.genres.*.id" ;
+                rr:parent "$.id"
+            ]
         ]
     ] ;
     rr:predicateObjectMap [
         rr:predicate schema:isPartOf ;
         rr:objectMap [
-            rr:template "http://example.org/data/tmdb/collection/{$.belongs_to_collection.id}"
+            rr:parentTriplesMap <http://example.org/mapping/tmdb#TMDBMovieCollection> ;
+            rr:joinCondition [
+                rr:child "$.belongs_to_collection.id" ;
+                rr:parent "$.belongs_to_collection.id"
+            ]
         ]
     ] ;
     # Personnages : libellés du casting comparés aux noms IGDB dans la requête.
@@ -116,7 +124,11 @@
     rr:predicateObjectMap [
         rr:predicate schema:genre ;
         rr:objectMap [
-            rr:template "http://example.org/data/tmdb/tv-genre/{$.genres.*.id}"
+            rr:parentTriplesMap <http://example.org/mapping/tmdb#TMDBTVGenre> ;
+            rr:joinCondition [
+                rr:child "$.genres.*.id" ;
+                rr:parent "$.id"
+            ]
         ]
     ] ;
     # Mots-clés des séries : libellés comparés aux mots-clés IGDB dans la requête.

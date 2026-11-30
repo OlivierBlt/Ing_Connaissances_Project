@@ -214,7 +214,7 @@ def write_default_exports(games_output, headers):
             ("characters.xml", games_output.with_name("characters.xml"),
              write_xml(staging / "characters.xml", "characters", "character", characters)),
         ]
-        for endpoint, tag in (("genres", "genre"), ("themes", "theme")):
+        for endpoint, tag in (("genres", "genre"), ("themes", "theme"), ("franchises", "franchise")):
             filename = f"{endpoint}.xml"
             record_count = write_xml(staging / filename, endpoint, tag, iter_catalog(endpoint, headers))
             exports.append((filename, games_output.with_name(filename), record_count))
@@ -245,9 +245,11 @@ def main():
     args = parser.parse_args()
     if args.query is None and any(
         args.output.resolve() == args.output.with_name(filename).resolve()
-        for filename in ("characters.xml", "genres.xml", "themes.xml")
+        for filename in ("characters.xml", "genres.xml", "themes.xml", "franchises.xml")
     ):
-        parser.error("--output doit être distinct de characters.xml, genres.xml et themes.xml.")
+        parser.error(
+            "--output doit être distinct de characters.xml, genres.xml, themes.xml et franchises.xml."
+        )
     try:
         credentials = load_credentials()
         token = post_json(

@@ -34,7 +34,11 @@
     rr:predicateObjectMap [
         rr:predicate schema:character ;
         rr:objectMap [
-            rr:template "http://example.org/data/igdb/character/{id}"
+            rr:parentTriplesMap <http://example.org/mapping/igdb#Character> ;
+            rr:joinCondition [
+                rr:child "id" ;
+                rr:parent "id"
+            ]
         ]
     ] .
 
@@ -70,9 +74,9 @@
 
 <#Franchise> a rr:TriplesMap ;
     rml:logicalSource [
-        rml:source "games.xml" ;
+        rml:source "franchises.xml" ;
         rml:referenceFormulation ql:XPath ;
-        rml:iterator "/games/game/franchise | /games/game/franchises/item"
+        rml:iterator "/franchises/franchise"
     ] ;
     rr:subjectMap [
         rr:template "http://example.org/data/igdb/franchise/{id}" ;
@@ -115,24 +119,50 @@
     rr:predicateObjectMap [
         rr:predicate schema:genre ;
         rr:objectMap [
-            rr:template "http://example.org/data/igdb/theme/{themes/item}"
+            rr:parentTriplesMap <http://example.org/mapping/igdb#IGDBTheme> ;
+            rr:joinCondition [
+                rr:child "themes/item" ;
+                rr:parent "id"
+            ]
         ]
     ] ;
     rr:predicateObjectMap [
         rr:predicate schema:genre ;
         rr:objectMap [
-            rr:template "http://example.org/data/igdb/genre/{genres/item}"
+            rr:parentTriplesMap <http://example.org/mapping/igdb#IGDBGenre> ;
+            rr:joinCondition [
+                rr:child "genres/item" ;
+                rr:parent "id"
+            ]
         ]
     ] ;
     rr:predicateObjectMap [
         rr:predicate schema:isPartOf ;
-        rr:objectMap [ rr:template "http://example.org/data/igdb/franchise/{franchise/id}" ]
+        rr:objectMap [
+            rr:parentTriplesMap <http://example.org/mapping/igdb#Franchise> ;
+            rr:joinCondition [
+                rr:child "franchise/id" ;
+                rr:parent "id"
+            ]
+        ]
     ] ;
     rr:predicateObjectMap [
         rr:predicate schema:isPartOf ;
-        rr:objectMap [ rr:template "http://example.org/data/igdb/franchise/{franchises/item/id}" ]
+        rr:objectMap [
+            rr:parentTriplesMap <http://example.org/mapping/igdb#Franchise> ;
+            rr:joinCondition [
+                rr:child "franchises/item" ;
+                rr:parent "id"
+            ]
+        ]
     ] ;
     rr:predicateObjectMap [
         rr:predicate schema:keywords ;
-        rr:objectMap [ rr:template "http://example.org/data/igdb/keyword/{keywords/item/id}" ]
+        rr:objectMap [
+            rr:parentTriplesMap <http://example.org/mapping/igdb#Keyword> ;
+            rr:joinCondition [
+                rr:child "keywords/item/id" ;
+                rr:parent "id"
+            ]
+        ]
     ] .

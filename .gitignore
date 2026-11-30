@@ -6,3 +6,4 @@ characters.xml
 genres.xml
 themes.xml
 .github
+__pycache__

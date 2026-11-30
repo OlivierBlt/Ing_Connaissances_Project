@@ -108,16 +108,18 @@ The following relations contain game records with fields returned by `/games`. [
 - `parent_game`, `version_parent`, `ports`, `remakes`, `remasters`
 - `forks`, `similar_games`
 
-### Genre and theme catalogs
+### Genre, theme and franchise catalogs
 
-The default export writes `genres.xml` and `themes.xml` beside `games.xml`. The catalogs contain the IDs and names returned by IGDB's `/genres` and `/themes` endpoints.
+The default export writes `genres.xml`, `themes.xml` and `franchises.xml` beside `games.xml`. The catalogs contain the IDs and names returned by IGDB's `/genres`, `/themes` and `/franchises` endpoints.
 
 | Game reference | Catalog ID | Catalog label |
 | --- | --- | --- |
 | `/games/game/genres/item` | `/genres/genre/id` | `/genres/genre/name` |
 | `/games/game/themes/item` | `/themes/theme/id` | `/themes/theme/name` |
+| `/games/game/franchise/id` | `/franchises/franchise/id` | `/franchises/franchise/name` |
+| `/games/game/franchises/item` | `/franchises/franchise/id` | `/franchises/franchise/name` |
 
-Use these paths for RML joins. Keep genre and theme IDs in distinct namespaces. The catalogs supply source labels, and the RML mapping can link the resulting IGDB resources to the corresponding SKOS concepts.
+Use these paths for RML joins. Keep genre and theme IDs in distinct namespaces. The catalogs supply source labels, and the RML mappings can link the resulting IGDB resources to the corresponding SKOS concepts or other mapped resources.
 
 ### Characters
 
