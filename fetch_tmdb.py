@@ -40,7 +40,7 @@ def movie(d):
     coll = d["belongs_to_collection"]
     return pick(d, MOVIE) | {
         "genres": [pick(g, ["id", "name"]) for g in d["genres"]],
-        "belongs_to_collection": pick(coll, ["id", "name"]) if coll else None,
+        "belongs_to_collection": {"id": coll["id"], "name": coll["name"].removesuffix(" Collection")} if coll else None,
         "credits": {
             "cast": [pick(c, ["name", "character", "order"]) for c in d["credits"]["cast"]],
             "crew": [pick(c, ["name", "job"]) for c in d["credits"]["crew"]],
