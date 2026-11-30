@@ -1,0 +1,16 @@
+PREFIX ex: <http://example.org/data/>
+PREFIX schema: <http://schema.org/>
+
+SELECT DISTINCT ?characterName ?gameName ?workName ?mediaType
+WHERE {
+  VALUES ?mediaType { schema:Movie schema:TVSeries }
+  ?game a schema:VideoGame ;
+        schema:name ?gameName ;
+        schema:character ?character .
+  ?character schema:name ?characterName .
+  ?work a ?mediaType ;
+        schema:name ?workName ;
+        ex:characterRole ?role .
+  FILTER(LCASE(STR(?characterName)) = LCASE(STR(?role)))
+}
+LIMIT 100

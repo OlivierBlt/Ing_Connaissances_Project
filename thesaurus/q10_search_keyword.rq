@@ -1,0 +1,13 @@
+PREFIX schema: <http://schema.org/>
+
+SELECT DISTINCT ?type ?title ?keyword
+WHERE {
+  VALUES ?type { schema:Movie schema:TVSeries schema:VideoGame }
+  ?work a ?type ;
+        schema:name ?title ;
+        schema:keywords ?rawKeyword .
+  OPTIONAL { ?rawKeyword schema:name ?keywordName . }
+  BIND(LCASE(STR(COALESCE(?keywordName, ?rawKeyword))) AS ?keyword)
+  FILTER(CONTAINS(?keyword, "zombie"))
+}
+ORDER BY ?type ?title

@@ -1,9 +1,13 @@
 movie.json
 tv.json
+genres_movie.json
+genres_tv.json
 .env
 games.xml
 characters.xml
 genres.xml
 themes.xml
+franchises.xml
 .github
+data.ttl
 __pycache__

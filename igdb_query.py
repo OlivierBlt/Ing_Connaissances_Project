@@ -241,7 +241,10 @@ def write_default_exports(games_output, headers):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--query", help="Requête APICalypse IGDB (une seule requête)")
-    parser.add_argument("--output", type=Path, default=Path("games.xml"), help="Fichier XML de sortie")
+    parser.add_argument(
+        "--output", type=Path, default=Path("thesaurus") / "games.xml",
+        help="Fichier XML de sortie",
+    )
     args = parser.parse_args()
     if args.query is None and any(
         args.output.resolve() == args.output.with_name(filename).resolve()

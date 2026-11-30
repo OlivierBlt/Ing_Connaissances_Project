@@ -1,0 +1,15 @@
+PREFIX schema: <http://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+
+# Requires alignments.ttl and thesaurus.ttl loaded alongside data.ttl.
+SELECT DISTINCT ?type ?title
+WHERE {
+  VALUES ?type { schema:Movie schema:TVSeries schema:VideoGame }
+  ?work a ?type ;
+        schema:name ?title ;
+        schema:genre ?sourceGenre .
+  ?sourceGenre skos:closeMatch ?concept .
+  ?concept skos:prefLabel ?conceptLabel .
+  FILTER(LCASE(STR(?conceptLabel)) = "horror")
+}
+ORDER BY ?type ?title

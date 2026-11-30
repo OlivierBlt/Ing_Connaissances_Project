@@ -1,0 +1,11 @@
+PREFIX schema: <http://schema.org/>
+
+SELECT ?franchiseName (COUNT(DISTINCT ?game) AS ?nbJeux)
+WHERE {
+  ?game a schema:VideoGame ;
+        schema:isPartOf ?franchise .
+  ?franchise schema:name ?franchiseName .
+}
+GROUP BY ?franchiseName
+ORDER BY DESC(?nbJeux)
+LIMIT 30

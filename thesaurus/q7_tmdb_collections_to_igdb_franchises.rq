@@ -1,0 +1,17 @@
+PREFIX ex: <http://example.org/data/>
+PREFIX schema: <http://schema.org/>
+
+SELECT ?collectionName ?franchiseName
+       (COUNT(DISTINCT ?movie) AS ?nbFilms)
+WHERE {
+  ?collection a schema:Collection ;
+              schema:name ?collectionName ;
+              ex:candidateFranchise ?franchise .
+  ?franchise schema:name ?franchiseName .
+  OPTIONAL {
+    ?movie a schema:Movie ;
+           schema:isPartOf ?collection .
+  }
+}
+GROUP BY ?collectionName ?franchiseName
+ORDER BY DESC(?nbFilms)

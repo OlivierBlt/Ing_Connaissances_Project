@@ -1,0 +1,12 @@
+PREFIX schema: <http://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+
+SELECT ?type ?genreLabel (COUNT(DISTINCT ?work) AS ?nbOeuvres)
+WHERE {
+  VALUES ?type { schema:Movie schema:TVSeries schema:VideoGame }
+  ?work a ?type ;
+        schema:genre ?genre .
+  ?genre skos:prefLabel ?genreLabel .
+}
+GROUP BY ?type ?genreLabel
+ORDER BY ?type DESC(?nbOeuvres)

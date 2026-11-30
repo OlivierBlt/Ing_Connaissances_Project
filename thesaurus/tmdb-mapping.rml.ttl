@@ -8,7 +8,7 @@
 
 <#TMDBMovieGenre> a rr:TriplesMap ;
     rml:logicalSource [
-        rml:source "genres_movie.json" ;
+        rml:source "thesaurus/genres_movie.json" ;
         rml:referenceFormulation ql:JSONPath ;
         rml:iterator "$.genres.*"
     ] ;
@@ -23,7 +23,7 @@
 
 <#TMDBMovieCollection> a rr:TriplesMap ;
     rml:logicalSource [
-        rml:source "movie.json" ;
+        rml:source "thesaurus/movie.json" ;
         rml:referenceFormulation ql:JSONPath ;
         rml:iterator "$.*"
     ] ;
@@ -49,7 +49,7 @@
 
 <#TMDBMovie> a rr:TriplesMap ;
     rml:logicalSource [
-        rml:source "movie.json" ;
+        rml:source "thesaurus/movie.json" ;
         rml:referenceFormulation ql:JSONPath ;
         rml:iterator "$.*"
     ] ;
@@ -94,7 +94,7 @@
 
 <#TMDBTVGenre> a rr:TriplesMap ;
     rml:logicalSource [
-        rml:source "genres_tv.json" ;
+        rml:source "thesaurus/genres_tv.json" ;
         rml:referenceFormulation ql:JSONPath ;
         rml:iterator "$.genres.*"
     ] ;
@@ -109,7 +109,7 @@
 
 <#TMDBTVSeries> a rr:TriplesMap ;
     rml:logicalSource [
-        rml:source "tv.json" ;
+        rml:source "thesaurus/tv.json" ;
         rml:referenceFormulation ql:JSONPath ;
         rml:iterator "$.*"
     ] ;

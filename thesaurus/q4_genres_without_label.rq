@@ -1,0 +1,10 @@
+PREFIX rdf:    <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX schema: <http://schema.org/>
+PREFIX skos:   <http://www.w3.org/2004/02/skos/core#>
+PREFIX ex:     <http://example.org/data/>
+PREFIX t:      <http://example.org/thesaurus/>
+
+SELECT ?g (COUNT(?w) AS ?n) WHERE {
+  ?w schema:genre ?g .
+  FILTER NOT EXISTS { ?g skos:prefLabel ?l }
+} GROUP BY ?g ORDER BY DESC(?n) LIMIT 20

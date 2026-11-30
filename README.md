@@ -10,6 +10,8 @@ As IGDB is an english database we will call TMDB in english to have the same lan
 
 We have 3 different calls depending on the data: movies, tv shows and genres. For movies and tv shows, we keep the 1000 most popular (at least 200 votes) plus the ones tagged `based on video game`. ~2800 works in total.
 
+The JSON files produced by `fetch_tmdb.py` are saved in the `thesaurus/` directory.
+
 ### Movie fields
 
 The `movie.json` export contains the fields below, filtered in `fetch_tmdb.py`.
@@ -57,7 +59,7 @@ The `genres_movie.json` and `genres_tv.json` exports contain the genre lists (id
 
 ### Game fields
 
-By default, `games.xml` contains the 3,000 highest-ranked games with available details, ordered by the IGDB Visits PopScore. This score measures visits to game pages on IGDB. The table lists the 51 game fields observed in the export. [IGDB PopScore documentation](https://api-docs.igdb.com/#popscore)
+By default, `thesaurus/games.xml` contains the 3,000 highest-ranked games with available details, ordered by the IGDB Visits PopScore. This score measures visits to game pages on IGDB. The table lists the 51 game fields observed in the export. [IGDB PopScore documentation](https://api-docs.igdb.com/#popscore)
 
 The default export expands direct relationships such as platforms and release dates with `field.*`. Genres and themes remain ID references. It excludes covers, artwork, screenshots, videos, logos, and character portraits from games and linked records. The export also omits checksums, executable records, and slugs. [IGDB field expansion documentation](https://api-docs.igdb.com/#expander)
 
@@ -81,7 +83,7 @@ The default export expands direct relationships such as platforms and release da
 
 ### Linked record fields
 
-This table lists the fields observed inside linked records in `games.xml`. Field availability varies by record.
+This table lists the fields observed inside linked records in `thesaurus/games.xml`. Field availability varies by record.
 
 | Game field | Fields inside the linked record |
 | --- | --- |
@@ -110,7 +112,7 @@ The following relations contain game records with fields returned by `/games`. [
 
 ### Genre, theme and franchise catalogs
 
-The default export writes `genres.xml`, `themes.xml` and `franchises.xml` beside `games.xml`. The catalogs contain the IDs and names returned by IGDB's `/genres`, `/themes` and `/franchises` endpoints.
+The default export writes `thesaurus/genres.xml`, `thesaurus/themes.xml` and `thesaurus/franchises.xml` beside `thesaurus/games.xml`. The catalogs contain the IDs and names returned by IGDB's `/genres`, `/themes` and `/franchises` endpoints.
 
 | Game reference | Catalog ID | Catalog label |
 | --- | --- | --- |
@@ -123,7 +125,7 @@ Use these paths for RML joins. Keep genre and theme IDs in distinct namespaces. 
 
 ### Characters
 
-The default export writes `characters.xml` beside `games.xml`. It contains one record per character returned by `/characters` for the selected games. Match IDs in `characters/character/games/item` to `games/game/id` to join the files. The query expands character gender and species records when available. [IGDB character documentation](https://api-docs.igdb.com/#character)
+The default export writes `thesaurus/characters.xml` beside `thesaurus/games.xml`. It contains one record per character returned by `/characters` for the selected games. Match IDs in `characters/character/games/item` to `games/game/id` to join the files. The query expands character gender and species records when available. [IGDB character documentation](https://api-docs.igdb.com/#character)
 
 Each character entry starts with `<id>` and `<name>`. An empty `<name />` indicates that IGDB supplied no name for that character.
 

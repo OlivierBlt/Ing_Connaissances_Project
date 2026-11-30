@@ -9,7 +9,7 @@
 
 <#Character> a rr:TriplesMap ;
     rml:logicalSource [
-        rml:source "characters.xml" ;
+        rml:source "thesaurus/characters.xml" ;
         rml:referenceFormulation ql:XPath ;
         rml:iterator "/characters/character"
     ] ;
@@ -24,7 +24,7 @@
 
 <#IGDBGameCharacter> a rr:TriplesMap ;
     rml:logicalSource [
-        rml:source "characters.xml" ;
+        rml:source "thesaurus/characters.xml" ;
         rml:referenceFormulation ql:XPath ;
         rml:iterator "/characters/character"
     ] ;
@@ -44,7 +44,7 @@
 
 <#IGDBTheme> a rr:TriplesMap ;
     rml:logicalSource [
-        rml:source "themes.xml" ;
+        rml:source "thesaurus/themes.xml" ;
         rml:referenceFormulation ql:XPath ;
         rml:iterator "/themes/theme" ;
     ] ;
@@ -59,7 +59,7 @@
 
 <#IGDBGenre> a rr:TriplesMap ;
     rml:logicalSource [
-        rml:source "genres.xml" ;
+        rml:source "thesaurus/genres.xml" ;
         rml:referenceFormulation ql:XPath ;
         rml:iterator "/genres/genre" ;
     ] ;
@@ -74,7 +74,7 @@
 
 <#Franchise> a rr:TriplesMap ;
     rml:logicalSource [
-        rml:source "franchises.xml" ;
+        rml:source "thesaurus/franchises.xml" ;
         rml:referenceFormulation ql:XPath ;
         rml:iterator "/franchises/franchise"
     ] ;
@@ -89,7 +89,7 @@
 
 <#Keyword> a rr:TriplesMap ;
     rml:logicalSource [
-        rml:source "games.xml" ;
+        rml:source "thesaurus/games.xml" ;
         rml:referenceFormulation ql:XPath ;
         rml:iterator "/games/game/keywords/item"
     ] ;
@@ -104,7 +104,7 @@
 
 <#IGDBGame> a rr:TriplesMap ;
     rml:logicalSource [
-        rml:source "games.xml" ;
+        rml:source "thesaurus/games.xml" ;
         rml:referenceFormulation ql:XPath ;
         rml:iterator "/games/game"
     ] ;

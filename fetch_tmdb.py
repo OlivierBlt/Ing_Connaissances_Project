@@ -1,8 +1,10 @@
 import json
+from pathlib import Path
 import urllib.request
 
 TOKEN = "eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkZmIyMGVmMmRlMDlmZjkwZDZhYzc0MjcyYWQ1ZjYyMCIsIm5iZiI6MTc5NDgyMzcxNS4wMjEsInN1YiI6IjZhZmFkNjIzMzRlNDkzNjZmMzZkMDNkOCIsInNjb3BlcyI6WyJhcGlfcmVhZCJdLCJ2ZXJzaW9uIjoxfQ.I6cX3FgTZmEsLMIF-iCJzy_CkEnJ5XFHzAzoF76a8Vo"
 API = "https://api.themoviedb.org/3"
+DATA_DIR = Path(__file__).resolve().with_name("thesaurus")
 
 
 MOVIE = ["id", "title", "original_title", "original_language", "release_date", "runtime", "status",
@@ -67,7 +69,8 @@ def tv(d):
 
 
 def save(name, data):
-    with open(name, "w", encoding="utf-8") as f:
+    DATA_DIR.mkdir(exist_ok=True)
+    with (DATA_DIR / name).open("w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=2)
 
 

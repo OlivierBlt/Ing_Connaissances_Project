@@ -1,0 +1,11 @@
+PREFIX rdf:    <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX schema: <http://schema.org/>
+PREFIX skos:   <http://www.w3.org/2004/02/skos/core#>
+PREFIX ex:     <http://example.org/data/>
+PREFIX t:      <http://example.org/thesaurus/>
+
+SELECT ?type (COUNT(?w) AS ?sansGenre) WHERE {
+  ?w a ?type .
+  VALUES ?type { schema:Movie schema:TVSeries schema:VideoGame }
+  FILTER NOT EXISTS { ?w schema:genre ?g }
+} GROUP BY ?type
