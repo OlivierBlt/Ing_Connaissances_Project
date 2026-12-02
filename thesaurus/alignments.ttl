@@ -70,3 +70,14 @@
 # Music → Music (films).
 <http://example.org/data/igdb/genre/7> skos:closeMatch t:music .
 <http://example.org/data/tmdb/movie-genre/10402> skos:closeMatch t:music .
+
+
+<http://example.org/data/tmdb/movie-genre/16> skos:closeMatch t:animation.
+<http://example.org/data/tmdb/movie-genre/80> skos:closeMatch t:crime.       
+<http://example.org/data/tmdb/movie-genre/37> skos:closeMatch t:western.  
+<http://example.org/data/tmdb/tv-genre/10759> skos:closeMatch t:action_and_adventure .  
+<http://example.org/data/tmdb/tv-genre/10765> skos:closeMatch t:fiction .              
+<http://example.org/data/tmdb/tv-genre/16> skos:closeMatch t:animation .                
+<http://example.org/data/tmdb/tv-genre/80> skos:closeMatch t:crime .                  
+<http://example.org/data/tmdb/tv-genre/10751> skos:closeMatch t:family_and_kids .      
+<http://example.org/data/tmdb/tv-genre/37> skos:closeMatch t:western . 
