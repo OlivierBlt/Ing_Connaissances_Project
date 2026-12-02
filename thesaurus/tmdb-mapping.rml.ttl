@@ -21,6 +21,21 @@
         rr:objectMap [ rml:reference "$.name" ]
     ] .
 
+<#TMDBMovieGenreFromMovies> a rr:TriplesMap ;
+    rml:logicalSource [
+        rml:source "thesaurus/movie.json" ;
+        rml:referenceFormulation ql:JSONPath ;
+        rml:iterator "$.*.genres.*"
+    ] ;
+    rr:subjectMap [
+        rr:template "http://example.org/data/tmdb/movie-genre/{$.id}" ;
+        rr:class skos:Concept
+    ] ;
+    rr:predicateObjectMap [
+        rr:predicate skos:prefLabel ;
+        rr:objectMap [ rml:reference "$.name" ]
+    ] .
+
 <#TMDBMovieCollection> a rr:TriplesMap ;
     rml:logicalSource [
         rml:source "thesaurus/movie.json" ;
@@ -63,7 +78,7 @@
     ] ;
     rr:predicateObjectMap [
         rr:predicate schema:genre ;
-        rr:objectMap [ rr:template "http://example.org/data/tmdb/movie-genre/{$.genres.*}" ]
+        rr:objectMap [ rr:template "http://example.org/data/tmdb/movie-genre/{$.genres.*.id}" ]
     ] ;
     rr:predicateObjectMap [
         rr:predicate schema:isPartOf ;
@@ -101,6 +116,21 @@
         rr:objectMap [ rml:reference "$.name" ]
     ] .
 
+<#TMDBTVGenreFromSeries> a rr:TriplesMap ;
+    rml:logicalSource [
+        rml:source "thesaurus/tv.json" ;
+        rml:referenceFormulation ql:JSONPath ;
+        rml:iterator "$.*.genres.*"
+    ] ;
+    rr:subjectMap [
+        rr:template "http://example.org/data/tmdb/tv-genre/{$.id}" ;
+        rr:class skos:Concept
+    ] ;
+    rr:predicateObjectMap [
+        rr:predicate skos:prefLabel ;
+        rr:objectMap [ rml:reference "$.name" ]
+    ] .
+
 <#TMDBTVSeries> a rr:TriplesMap ;
     rml:logicalSource [
         rml:source "thesaurus/tv.json" ;
@@ -117,7 +147,7 @@
     ] ;
     rr:predicateObjectMap [
         rr:predicate schema:genre ;
-        rr:objectMap [ rr:template "http://example.org/data/tmdb/tv-genre/{$.genres.*}" ]
+        rr:objectMap [ rr:template "http://example.org/data/tmdb/tv-genre/{$.genres.*.id}" ]
     ] ;
     # Mots-clés des séries : libellés comparés aux mots-clés IGDB dans la requête.
     rr:predicateObjectMap [

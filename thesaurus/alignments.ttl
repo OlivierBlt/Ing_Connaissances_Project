@@ -58,9 +58,10 @@
 <http://example.org/data/tmdb/movie-genre/9648> skos:closeMatch t:mystery .
 <http://example.org/data/tmdb/tv-genre/9648> skos:closeMatch t:mystery .
 
-# Romance → Romance (films).
+# Romance → Romance (films et séries).
 <http://example.org/data/igdb/theme/44> skos:closeMatch t:romance .
 <http://example.org/data/tmdb/movie-genre/10749> skos:closeMatch t:romance .
+<http://example.org/data/tmdb/tv-genre/10749> skos:closeMatch t:romance .
 
 # Documentary → Non-Fiction (films).
 <http://example.org/data/igdb/theme/32> skos:closeMatch t:non_fiction .
