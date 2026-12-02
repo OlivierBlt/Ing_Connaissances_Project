@@ -1,134 +1,138 @@
-| ?collectionName                                                             | ?franchiseName                                                              | ?nbFilms                                        |
-| --------------------------------------------------------------------------- | --------------------------------------------------------------------------- | ----------------------------------------------- |
-| "James Bond"^^<http://www.w3.org/2001/XMLSchema#string>                     | "James Bond"^^<http://www.w3.org/2001/XMLSchema#string>                     | "9"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "Star Wars"^^<http://www.w3.org/2001/XMLSchema#string>                      | "Star Wars"^^<http://www.w3.org/2001/XMLSchema#string>                      | "9"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "Harry Potter"^^<http://www.w3.org/2001/XMLSchema#string>                   | "Harry Potter"^^<http://www.w3.org/2001/XMLSchema#string>                   | "8"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "Yo-kai Watch"^^<http://www.w3.org/2001/XMLSchema#string>                   | "Yo-kai Watch"^^<http://www.w3.org/2001/XMLSchema#string>                   | "8"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "Inazuma Eleven"^^<http://www.w3.org/2001/XMLSchema#string>                 | "Inazuma Eleven"^^<http://www.w3.org/2001/XMLSchema#string>                 | "6"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "Mission: Impossible"^^<http://www.w3.org/2001/XMLSchema#string>            | "Mission: Impossible"^^<http://www.w3.org/2001/XMLSchema#string>            | "6"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "Resident Evil"^^<http://www.w3.org/2001/XMLSchema#string>                  | "Resident Evil"^^<http://www.w3.org/2001/XMLSchema#string>                  | "6"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "Ice Age"^^<http://www.w3.org/2001/XMLSchema#string>                        | "Ice Age"^^<http://www.w3.org/2001/XMLSchema#string>                        | "5"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "Indiana Jones"^^<http://www.w3.org/2001/XMLSchema#string>                  | "Indiana Jones"^^<http://www.w3.org/2001/XMLSchema#string>                  | "5"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "Jurassic Park"^^<http://www.w3.org/2001/XMLSchema#string>                  | "Jurassic Park"^^<http://www.w3.org/2001/XMLSchema#string>                  | "5"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "Pirates of the Caribbean"^^<http://www.w3.org/2001/XMLSchema#string>       | "Pirates of the Caribbean"^^<http://www.w3.org/2001/XMLSchema#string>       | "5"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "Predator"^^<http://www.w3.org/2001/XMLSchema#string>                       | "Predator"^^<http://www.w3.org/2001/XMLSchema#string>                       | "5"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "Toy Story"^^<http://www.w3.org/2001/XMLSchema#string>                      | "Toy Story"^^<http://www.w3.org/2001/XMLSchema#string>                      | "5"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "Captain America"^^<http://www.w3.org/2001/XMLSchema#string>                | "Captain America"^^<http://www.w3.org/2001/XMLSchema#string>                | "4"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "John Wick"^^<http://www.w3.org/2001/XMLSchema#string>                      | "John Wick"^^<http://www.w3.org/2001/XMLSchema#string>                      | "4"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "Kung Fu Panda"^^<http://www.w3.org/2001/XMLSchema#string>                  | "Kung Fu Panda"^^<http://www.w3.org/2001/XMLSchema#string>                  | "4"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "Pokémon"^^<http://www.w3.org/2001/XMLSchema#string>                        | "Pokémon"^^<http://www.w3.org/2001/XMLSchema#string>                        | "4"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "Shrek"^^<http://www.w3.org/2001/XMLSchema#string>                          | "Shrek"^^<http://www.w3.org/2001/XMLSchema#string>                          | "4"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "The Avengers"^^<http://www.w3.org/2001/XMLSchema#string>                   | "The Avengers"^^<http://www.w3.org/2001/XMLSchema#string>                   | "4"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "The Hunger Games"^^<http://www.w3.org/2001/XMLSchema#string>               | "The Hunger Games"^^<http://www.w3.org/2001/XMLSchema#string>               | "4"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "The Matrix"^^<http://www.w3.org/2001/XMLSchema#string>                     | "The Matrix"^^<http://www.w3.org/2001/XMLSchema#string>                     | "4"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "Thor"^^<http://www.w3.org/2001/XMLSchema#string>                           | "Thor"^^<http://www.w3.org/2001/XMLSchema#string>                           | "4"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "Twilight"^^<http://www.w3.org/2001/XMLSchema#string>                       | "Twilight"^^<http://www.w3.org/2001/XMLSchema#string>                       | "4"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "Ant-Man"^^<http://www.w3.org/2001/XMLSchema#string>                        | "Ant-Man"^^<http://www.w3.org/2001/XMLSchema#string>                        | "3"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "Bad Boys"^^<http://www.w3.org/2001/XMLSchema#string>                       | "Bad Boys"^^<http://www.w3.org/2001/XMLSchema#string>                       | "3"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "Batman"^^<http://www.w3.org/2001/XMLSchema#string>                         | "Batman"^^<http://www.w3.org/2001/XMLSchema#string>                         | "3"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "BloodRayne"^^<http://www.w3.org/2001/XMLSchema#string>                     | "BloodRayne"^^<http://www.w3.org/2001/XMLSchema#string>                     | "3"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "Cars"^^<http://www.w3.org/2001/XMLSchema#string>                           | "Cars"^^<http://www.w3.org/2001/XMLSchema#string>                           | "3"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "Deadpool"^^<http://www.w3.org/2001/XMLSchema#string>                       | "Deadpool"^^<http://www.w3.org/2001/XMLSchema#string>                       | "3"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "Despicable Me"^^<http://www.w3.org/2001/XMLSchema#string>                  | "Despicable Me"^^<http://www.w3.org/2001/XMLSchema#string>                  | "3"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "Die Hard"^^<http://www.w3.org/2001/XMLSchema#string>                       | "Die Hard"^^<http://www.w3.org/2001/XMLSchema#string>                       | "3"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "Fatal Fury"^^<http://www.w3.org/2001/XMLSchema#string>                     | "Fatal Fury"^^<http://www.w3.org/2001/XMLSchema#string>                     | "3"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "Five Nights at Freddy's"^^<http://www.w3.org/2001/XMLSchema#string>        | "Five Nights at Freddy's"^^<http://www.w3.org/2001/XMLSchema#string>        | "3"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "Godzilla"^^<http://www.w3.org/2001/XMLSchema#string>                       | "Godzilla"^^<http://www.w3.org/2001/XMLSchema#string>                       | "3"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "Guardians of the Galaxy"^^<http://www.w3.org/2001/XMLSchema#string>        | "Guardians of the Galaxy"^^<http://www.w3.org/2001/XMLSchema#string>        | "3"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "Home Alone"^^<http://www.w3.org/2001/XMLSchema#string>                     | "Home Alone"^^<http://www.w3.org/2001/XMLSchema#string>                     | "3"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "Hotel Transylvania"^^<http://www.w3.org/2001/XMLSchema#string>             | "Hotel Transylvania"^^<http://www.w3.org/2001/XMLSchema#string>             | "3"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "How to Train Your Dragon"^^<http://www.w3.org/2001/XMLSchema#string>       | "How to Train Your Dragon"^^<http://www.w3.org/2001/XMLSchema#string>       | "3"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "Iron Man"^^<http://www.w3.org/2001/XMLSchema#string>                       | "Iron Man"^^<http://www.w3.org/2001/XMLSchema#string>                       | "3"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "Madagascar"^^<http://www.w3.org/2001/XMLSchema#string>                     | "Madagascar"^^<http://www.w3.org/2001/XMLSchema#string>                     | "3"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "Men in Black"^^<http://www.w3.org/2001/XMLSchema#string>                   | "Men in Black"^^<http://www.w3.org/2001/XMLSchema#string>                   | "3"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "Samurai Shodown"^^<http://www.w3.org/2001/XMLSchema#string>                | "Samurai Shodown"^^<http://www.w3.org/2001/XMLSchema#string>                | "3"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "Scream"^^<http://www.w3.org/2001/XMLSchema#string>                         | "Scream"^^<http://www.w3.org/2001/XMLSchema#string>                         | "3"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "Silent Hill"^^<http://www.w3.org/2001/XMLSchema#string>                    | "Silent Hill"^^<http://www.w3.org/2001/XMLSchema#string>                    | "3"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "The Fast and the Furious"^^<http://www.w3.org/2001/XMLSchema#string>       | "The Fast and the Furious"^^<http://www.w3.org/2001/XMLSchema#string>       | "3"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "The Godfather"^^<http://www.w3.org/2001/XMLSchema#string>                  | "The Godfather"^^<http://www.w3.org/2001/XMLSchema#string>                  | "3"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "The Hobbit"^^<http://www.w3.org/2001/XMLSchema#string>                     | "The Hobbit"^^<http://www.w3.org/2001/XMLSchema#string>                     | "3"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "The Lord of the Rings"^^<http://www.w3.org/2001/XMLSchema#string>          | "The Lord of the Rings"^^<http://www.w3.org/2001/XMLSchema#string>          | "3"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "Venom"^^<http://www.w3.org/2001/XMLSchema#string>                          | "Venom"^^<http://www.w3.org/2001/XMLSchema#string>                          | "3"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "X-Men"^^<http://www.w3.org/2001/XMLSchema#string>                          | "X-Men"^^<http://www.w3.org/2001/XMLSchema#string>                          | "3"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "Alien"^^<http://www.w3.org/2001/XMLSchema#string>                          | "Alien"^^<http://www.w3.org/2001/XMLSchema#string>                          | "2"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "Alone in the Dark"^^<http://www.w3.org/2001/XMLSchema#string>              | "Alone in the Dark"^^<http://www.w3.org/2001/XMLSchema#string>              | "2"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "Alvin and the Chipmunks"^^<http://www.w3.org/2001/XMLSchema#string>        | "Alvin and the Chipmunks"^^<http://www.w3.org/2001/XMLSchema#string>        | "2"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "Back to the Future"^^<http://www.w3.org/2001/XMLSchema#string>             | "Back to the Future"^^<http://www.w3.org/2001/XMLSchema#string>             | "2"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "Black Panther"^^<http://www.w3.org/2001/XMLSchema#string>                  | "Black Panther"^^<http://www.w3.org/2001/XMLSchema#string>                  | "2"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "Blade Runner"^^<http://www.w3.org/2001/XMLSchema#string>                   | "Blade Runner"^^<http://www.w3.org/2001/XMLSchema#string>                   | "2"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "Dead Rising"^^<http://www.w3.org/2001/XMLSchema#string>                    | "Dead Rising"^^<http://www.w3.org/2001/XMLSchema#string>                    | "2"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "Dead Space"^^<http://www.w3.org/2001/XMLSchema#string>                     | "Dead Space"^^<http://www.w3.org/2001/XMLSchema#string>                     | "2"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "Demon Slayer: Kimetsu no Yaiba"^^<http://www.w3.org/2001/XMLSchema#string> | "Demon Slayer: Kimetsu no Yaiba"^^<http://www.w3.org/2001/XMLSchema#string> | "2"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "Doom"^^<http://www.w3.org/2001/XMLSchema#string>                           | "Doom"^^<http://www.w3.org/2001/XMLSchema#string>                           | "2"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "Fantastic Four"^^<http://www.w3.org/2001/XMLSchema#string>                 | "Fantastic Four"^^<http://www.w3.org/2001/XMLSchema#string>                 | "2"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "Frozen"^^<http://www.w3.org/2001/XMLSchema#string>                         | "Frozen"^^<http://www.w3.org/2001/XMLSchema#string>                         | "2"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "Ghostbusters"^^<http://www.w3.org/2001/XMLSchema#string>                   | "Ghostbusters"^^<http://www.w3.org/2001/XMLSchema#string>                   | "2"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "Gladiator"^^<http://www.w3.org/2001/XMLSchema#string>                      | "Gladiator"^^<http://www.w3.org/2001/XMLSchema#string>                      | "2"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "Hitman"^^<http://www.w3.org/2001/XMLSchema#string>                         | "Hitman"^^<http://www.w3.org/2001/XMLSchema#string>                         | "2"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "Inside Out"^^<http://www.w3.org/2001/XMLSchema#string>                     | "Inside Out"^^<http://www.w3.org/2001/XMLSchema#string>                     | "2"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "Jumanji"^^<http://www.w3.org/2001/XMLSchema#string>                        | "Jumanji"^^<http://www.w3.org/2001/XMLSchema#string>                        | "2"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "Mad Max"^^<http://www.w3.org/2001/XMLSchema#string>                        | "Mad Max"^^<http://www.w3.org/2001/XMLSchema#string>                        | "2"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "Maleficent"^^<http://www.w3.org/2001/XMLSchema#string>                     | "Maleficent"^^<http://www.w3.org/2001/XMLSchema#string>                     | "2"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "Mary Poppins"^^<http://www.w3.org/2001/XMLSchema#string>                   | "Mary Poppins"^^<http://www.w3.org/2001/XMLSchema#string>                   | "2"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "Monsters, Inc."^^<http://www.w3.org/2001/XMLSchema#string>                 | "Monsters, Inc."^^<http://www.w3.org/2001/XMLSchema#string>                 | "2"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "Mortal Kombat"^^<http://www.w3.org/2001/XMLSchema#string>                  | "Mortal Kombat"^^<http://www.w3.org/2001/XMLSchema#string>                  | "2"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "Night at the Museum"^^<http://www.w3.org/2001/XMLSchema#string>            | "Night at the Museum"^^<http://www.w3.org/2001/XMLSchema#string>            | "2"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "Puss in Boots"^^<http://www.w3.org/2001/XMLSchema#string>                  | "Puss in Boots"^^<http://www.w3.org/2001/XMLSchema#string>                  | "2"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "Spider-Man"^^<http://www.w3.org/2001/XMLSchema#string>                     | "Spider-Man"^^<http://www.w3.org/2001/XMLSchema#string>                     | "2"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "Suicide Squad"^^<http://www.w3.org/2001/XMLSchema#string>                  | "Suicide Squad"^^<http://www.w3.org/2001/XMLSchema#string>                  | "2"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "Tekken"^^<http://www.w3.org/2001/XMLSchema#string>                         | "Tekken"^^<http://www.w3.org/2001/XMLSchema#string>                         | "2"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "The Bad Guys"^^<http://www.w3.org/2001/XMLSchema#string>                   | "The Bad Guys"^^<http://www.w3.org/2001/XMLSchema#string>                   | "2"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "The Chronicles of Narnia"^^<http://www.w3.org/2001/XMLSchema#string>       | "The Chronicles of Narnia"^^<http://www.w3.org/2001/XMLSchema#string>       | "2"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "The Croods"^^<http://www.w3.org/2001/XMLSchema#string>                     | "The Croods"^^<http://www.w3.org/2001/XMLSchema#string>                     | "2"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "The Incredibles"^^<http://www.w3.org/2001/XMLSchema#string>                | "The Incredibles"^^<http://www.w3.org/2001/XMLSchema#string>                | "2"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "The Karate Kid"^^<http://www.w3.org/2001/XMLSchema#string>                 | "The Karate Kid"^^<http://www.w3.org/2001/XMLSchema#string>                 | "2"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "The Mummy"^^<http://www.w3.org/2001/XMLSchema#string>                      | "The Mummy"^^<http://www.w3.org/2001/XMLSchema#string>                      | "2"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "Tomb Raider"^^<http://www.w3.org/2001/XMLSchema#string>                    | "Tomb Raider"^^<http://www.w3.org/2001/XMLSchema#string>                    | "2"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "Top Gun"^^<http://www.w3.org/2001/XMLSchema#string>                        | "Top Gun"^^<http://www.w3.org/2001/XMLSchema#string>                        | "2"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "Touken Ranbu"^^<http://www.w3.org/2001/XMLSchema#string>                   | "Touken Ranbu"^^<http://www.w3.org/2001/XMLSchema#string>                   | "2"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "Transformers"^^<http://www.w3.org/2001/XMLSchema#string>                   | "Transformers"^^<http://www.w3.org/2001/XMLSchema#string>                   | "2"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "Uncharted"^^<http://www.w3.org/2001/XMLSchema#string>                      | "Uncharted"^^<http://www.w3.org/2001/XMLSchema#string>                      | "2"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "Wicked"^^<http://www.w3.org/2001/XMLSchema#string>                         | "Wicked"^^<http://www.w3.org/2001/XMLSchema#string>                         | "2"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "Wonder Woman"^^<http://www.w3.org/2001/XMLSchema#string>                   | "Wonder Woman"^^<http://www.w3.org/2001/XMLSchema#string>                   | "2"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "Wreck-It Ralph"^^<http://www.w3.org/2001/XMLSchema#string>                 | "Wreck-It Ralph"^^<http://www.w3.org/2001/XMLSchema#string>                 | "2"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "Zootopia"^^<http://www.w3.org/2001/XMLSchema#string>                       | "Zootopia"^^<http://www.w3.org/2001/XMLSchema#string>                       | "2"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "A Nightmare on Elm Street"^^<http://www.w3.org/2001/XMLSchema#string>      | "A Nightmare on Elm Street"^^<http://www.w3.org/2001/XMLSchema#string>      | "1"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "A Quiet Place"^^<http://www.w3.org/2001/XMLSchema#string>                  | "A Quiet Place"^^<http://www.w3.org/2001/XMLSchema#string>                  | "1"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "Aquaman"^^<http://www.w3.org/2001/XMLSchema#string>                        | "Aquaman"^^<http://www.w3.org/2001/XMLSchema#string>                        | "1"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "Beetlejuice"^^<http://www.w3.org/2001/XMLSchema#string>                    | "Beetlejuice"^^<http://www.w3.org/2001/XMLSchema#string>                    | "1"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "Blade"^^<http://www.w3.org/2001/XMLSchema#string>                          | "Blade"^^<http://www.w3.org/2001/XMLSchema#string>                          | "1"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "Chainsaw Man"^^<http://www.w3.org/2001/XMLSchema#string>                   | "Chainsaw Man"^^<http://www.w3.org/2001/XMLSchema#string>                   | "1"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "Corpse Party"^^<http://www.w3.org/2001/XMLSchema#string>                   | "Corpse Party"^^<http://www.w3.org/2001/XMLSchema#string>                   | "1"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "Crouching Tiger, Hidden Dragon"^^<http://www.w3.org/2001/XMLSchema#string> | "Crouching Tiger, Hidden Dragon"^^<http://www.w3.org/2001/XMLSchema#string> | "1"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "Encanto"^^<http://www.w3.org/2001/XMLSchema#string>                        | "Encanto"^^<http://www.w3.org/2001/XMLSchema#string>                        | "1"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "Finding Nemo"^^<http://www.w3.org/2001/XMLSchema#string>                   | "Finding Nemo"^^<http://www.w3.org/2001/XMLSchema#string>                   | "1"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "Ghost Rider"^^<http://www.w3.org/2001/XMLSchema#string>                    | "Ghost Rider"^^<http://www.w3.org/2001/XMLSchema#string>                    | "1"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "Ghost in the Shell"^^<http://www.w3.org/2001/XMLSchema#string>             | "Ghost in the Shell"^^<http://www.w3.org/2001/XMLSchema#string>             | "1"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "Grease"^^<http://www.w3.org/2001/XMLSchema#string>                         | "Grease"^^<http://www.w3.org/2001/XMLSchema#string>                         | "1"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "Halloween"^^<http://www.w3.org/2001/XMLSchema#string>                      | "Halloween"^^<http://www.w3.org/2001/XMLSchema#string>                      | "1"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "Independence Day"^^<http://www.w3.org/2001/XMLSchema#string>               | "Independence Day"^^<http://www.w3.org/2001/XMLSchema#string>               | "1"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "Jaws"^^<http://www.w3.org/2001/XMLSchema#string>                           | "Jaws"^^<http://www.w3.org/2001/XMLSchema#string>                           | "1"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "Jujutsu Kaisen"^^<http://www.w3.org/2001/XMLSchema#string>                 | "Jujutsu Kaisen"^^<http://www.w3.org/2001/XMLSchema#string>                 | "1"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "KPop Demon Hunters"^^<http://www.w3.org/2001/XMLSchema#string>             | "KPop Demon Hunters"^^<http://www.w3.org/2001/XMLSchema#string>             | "1"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "Mean Girls"^^<http://www.w3.org/2001/XMLSchema#string>                     | "Mean Girls"^^<http://www.w3.org/2001/XMLSchema#string>                     | "1"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "Megamind"^^<http://www.w3.org/2001/XMLSchema#string>                       | "Megamind"^^<http://www.w3.org/2001/XMLSchema#string>                       | "1"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "Moana"^^<http://www.w3.org/2001/XMLSchema#string>                          | "Moana"^^<http://www.w3.org/2001/XMLSchema#string>                          | "1"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "Neon Genesis Evangelion"^^<http://www.w3.org/2001/XMLSchema#string>        | "Neon Genesis Evangelion"^^<http://www.w3.org/2001/XMLSchema#string>        | "1"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "Pacific Rim"^^<http://www.w3.org/2001/XMLSchema#string>                    | "Pacific Rim"^^<http://www.w3.org/2001/XMLSchema#string>                    | "1"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "Rambo"^^<http://www.w3.org/2001/XMLSchema#string>                          | "Rambo"^^<http://www.w3.org/2001/XMLSchema#string>                          | "1"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "Rio"^^<http://www.w3.org/2001/XMLSchema#string>                            | "Rio"^^<http://www.w3.org/2001/XMLSchema#string>                            | "1"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "Rocky"^^<http://www.w3.org/2001/XMLSchema#string>                          | "Rocky"^^<http://www.w3.org/2001/XMLSchema#string>                          | "1"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "Sherlock Holmes"^^<http://www.w3.org/2001/XMLSchema#string>                | "Sherlock Holmes"^^<http://www.w3.org/2001/XMLSchema#string>                | "1"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "Spirit"^^<http://www.w3.org/2001/XMLSchema#string>                         | "Spirit"^^<http://www.w3.org/2001/XMLSchema#string>                         | "1"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "Starship Troopers"^^<http://www.w3.org/2001/XMLSchema#string>              | "Starship Troopers"^^<http://www.w3.org/2001/XMLSchema#string>              | "1"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "Superman"^^<http://www.w3.org/2001/XMLSchema#string>                       | "Superman"^^<http://www.w3.org/2001/XMLSchema#string>                       | "1"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "Tamagotchi"^^<http://www.w3.org/2001/XMLSchema#string>                     | "Tamagotchi"^^<http://www.w3.org/2001/XMLSchema#string>                     | "1"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "Tangled"^^<http://www.w3.org/2001/XMLSchema#string>                        | "Tangled"^^<http://www.w3.org/2001/XMLSchema#string>                        | "1"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "The Lego Movie"^^<http://www.w3.org/2001/XMLSchema#string>                 | "The Lego Movie"^^<http://www.w3.org/2001/XMLSchema#string>                 | "1"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "The Mask"^^<http://www.w3.org/2001/XMLSchema#string>                       | "The Mask"^^<http://www.w3.org/2001/XMLSchema#string>                       | "1"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "The Polar Express"^^<http://www.w3.org/2001/XMLSchema#string>              | "The Polar Express"^^<http://www.w3.org/2001/XMLSchema#string>              | "1"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "The Santa Clause"^^<http://www.w3.org/2001/XMLSchema#string>               | "The Santa Clause"^^<http://www.w3.org/2001/XMLSchema#string>               | "1"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "The Secret Life of Pets"^^<http://www.w3.org/2001/XMLSchema#string>        | "The Secret Life of Pets"^^<http://www.w3.org/2001/XMLSchema#string>        | "1"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "The Thing"^^<http://www.w3.org/2001/XMLSchema#string>                      | "The Thing"^^<http://www.w3.org/2001/XMLSchema#string>                      | "1"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "Wonka"^^<http://www.w3.org/2001/XMLSchema#string>                          | "Wonka"^^<http://www.w3.org/2001/XMLSchema#string>                          | "1"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| "World War Z"^^<http://www.w3.org/2001/XMLSchema#string>                    | "World War Z"^^<http://www.w3.org/2001/XMLSchema#string>                    | "1"^^<http://www.w3.org/2001/XMLSchema#integer> |
+# Q7 ? q7_tmdb_collections_to_igdb_franchises
+
+132 ligne(s).
+
+| ?collectionName | ?franchiseName | ?nbFilms |
+| --- | --- | --- |
+| "Star Wars" | "Star Wars" | "9"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "James Bond" | "James Bond" | "9"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "Yo-kai Watch" | "Yo-kai Watch" | "8"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "Harry Potter" | "Harry Potter" | "8"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "Mission: Impossible" | "Mission: Impossible" | "6"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "Inazuma Eleven" | "Inazuma Eleven" | "6"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "Resident Evil" | "Resident Evil" | "6"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "Predator" | "Predator" | "5"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "Toy Story" | "Toy Story" | "5"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "Ice Age" | "Ice Age" | "5"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "Jurassic Park" | "Jurassic Park" | "5"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "Pirates of the Caribbean" | "Pirates of the Caribbean" | "5"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "Indiana Jones" | "Indiana Jones" | "5"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "John Wick" | "John Wick" | "4"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "Pokémon" | "Pokémon" | "4"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "The Hunger Games" | "The Hunger Games" | "4"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "Shrek" | "Shrek" | "4"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "Kung Fu Panda" | "Kung Fu Panda" | "4"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "Thor" | "Thor" | "4"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "The Avengers" | "The Avengers" | "4"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "Twilight" | "Twilight" | "4"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "Captain America" | "Captain America" | "4"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "The Matrix" | "The Matrix" | "4"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "Guardians of the Galaxy" | "Guardians of the Galaxy" | "3"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "X-Men" | "X-Men" | "3"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "Godzilla" | "Godzilla" | "3"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "Scream" | "Scream" | "3"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "Bad Boys" | "Bad Boys" | "3"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "Silent Hill" | "Silent Hill" | "3"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "Iron Man" | "Iron Man" | "3"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "Samurai Shodown" | "Samurai Shodown" | "3"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "How to Train Your Dragon" | "How to Train Your Dragon" | "3"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "Hotel Transylvania" | "Hotel Transylvania" | "3"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "Venom" | "Venom" | "3"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "Ant-Man" | "Ant-Man" | "3"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "Five Nights at Freddy's" | "Five Nights at Freddy's" | "3"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "Die Hard" | "Die Hard" | "3"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "Madagascar" | "Madagascar" | "3"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "The Hobbit" | "The Hobbit" | "3"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "The Godfather" | "The Godfather" | "3"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "BloodRayne" | "BloodRayne" | "3"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "The Fast and the Furious" | "The Fast and the Furious" | "3"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "The Lord of the Rings" | "The Lord of the Rings" | "3"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "Men in Black" | "Men in Black" | "3"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "Batman" | "Batman" | "3"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "Cars" | "Cars" | "3"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "Fatal Fury" | "Fatal Fury" | "3"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "Despicable Me" | "Despicable Me" | "3"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "Home Alone" | "Home Alone" | "3"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "Deadpool" | "Deadpool" | "3"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "Dead Space" | "Dead Space" | "2"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "Suicide Squad" | "Suicide Squad" | "2"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "Top Gun" | "Top Gun" | "2"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "Dead Rising" | "Dead Rising" | "2"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "Mortal Kombat" | "Mortal Kombat" | "2"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "Inside Out" | "Inside Out" | "2"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "Alone in the Dark" | "Alone in the Dark" | "2"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "Puss in Boots" | "Puss in Boots" | "2"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "Tomb Raider" | "Tomb Raider" | "2"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "Fantastic Four" | "Fantastic Four" | "2"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "Frozen" | "Frozen" | "2"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "Hitman" | "Hitman" | "2"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "Demon Slayer: Kimetsu no Yaiba" | "Demon Slayer: Kimetsu no Yaiba" | "2"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "Night at the Museum" | "Night at the Museum" | "2"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "Wonder Woman" | "Wonder Woman" | "2"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "Ghostbusters" | "Ghostbusters" | "2"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "Alvin and the Chipmunks" | "Alvin and the Chipmunks" | "2"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "Wicked" | "Wicked" | "2"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "Doom" | "Doom" | "2"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "Gladiator" | "Gladiator" | "2"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "Transformers" | "Transformers" | "2"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "Wreck-It Ralph" | "Wreck-It Ralph" | "2"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "Zootopia" | "Zootopia" | "2"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "The Incredibles" | "The Incredibles" | "2"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "Touken Ranbu" | "Touken Ranbu" | "2"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "Maleficent" | "Maleficent" | "2"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "Monsters, Inc." | "Monsters, Inc." | "2"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "The Bad Guys" | "The Bad Guys" | "2"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "Alien" | "Alien" | "2"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "Uncharted" | "Uncharted" | "2"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "Mad Max" | "Mad Max" | "2"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "The Karate Kid" | "The Karate Kid" | "2"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "The Mummy" | "The Mummy" | "2"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "The Chronicles of Narnia" | "The Chronicles of Narnia" | "2"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "Back to the Future" | "Back to the Future" | "2"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "Spider-Man" | "Spider-Man" | "2"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "Jumanji" | "Jumanji" | "2"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "The Croods" | "The Croods" | "2"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "Mary Poppins" | "Mary Poppins" | "2"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "Black Panther" | "Black Panther" | "2"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "Blade Runner" | "Blade Runner" | "2"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "Tekken" | "Tekken" | "2"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "World War Z" | "World War Z" | "1"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "Aquaman" | "Aquaman" | "1"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "Finding Nemo" | "Finding Nemo" | "1"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "Beetlejuice" | "Beetlejuice" | "1"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "Tamagotchi" | "Tamagotchi" | "1"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "Starship Troopers" | "Starship Troopers" | "1"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "The Thing" | "The Thing" | "1"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "Jujutsu Kaisen" | "Jujutsu Kaisen" | "1"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "Neon Genesis Evangelion" | "Neon Genesis Evangelion" | "1"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "The Polar Express" | "The Polar Express" | "1"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "Superman" | "Superman" | "1"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "Ghost Rider" | "Ghost Rider" | "1"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "Grease" | "Grease" | "1"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "Rio" | "Rio" | "1"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "KPop Demon Hunters" | "KPop Demon Hunters" | "1"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "Rambo" | "Rambo" | "1"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "Wonka" | "Wonka" | "1"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "Sherlock Holmes" | "Sherlock Holmes" | "1"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "Chainsaw Man" | "Chainsaw Man" | "1"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "Jaws" | "Jaws" | "1"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "Megamind" | "Megamind" | "1"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "The Santa Clause" | "The Santa Clause" | "1"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "Independence Day" | "Independence Day" | "1"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "A Nightmare on Elm Street" | "A Nightmare on Elm Street" | "1"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "The Mask" | "The Mask" | "1"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "The Lego Movie" | "The Lego Movie" | "1"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "Crouching Tiger, Hidden Dragon" | "Crouching Tiger, Hidden Dragon" | "1"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "Halloween" | "Halloween" | "1"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "Corpse Party" | "Corpse Party" | "1"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "Pacific Rim" | "Pacific Rim" | "1"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "Tangled" | "Tangled" | "1"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "Ghost in the Shell" | "Ghost in the Shell" | "1"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "Moana" | "Moana" | "1"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "A Quiet Place" | "A Quiet Place" | "1"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "Mean Girls" | "Mean Girls" | "1"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "Blade" | "Blade" | "1"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "Rocky" | "Rocky" | "1"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "Encanto" | "Encanto" | "1"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "The Secret Life of Pets" | "The Secret Life of Pets" | "1"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| "Spirit" | "Spirit" | "1"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |

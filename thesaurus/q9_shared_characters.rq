@@ -6,11 +6,15 @@ WHERE {
   VALUES ?mediaType { schema:Movie schema:TVSeries }
   ?game a schema:VideoGame ;
         schema:name ?gameName ;
-        schema:character ?character .
+        schema:character ?character ;
+        schema:isPartOf ?franchise .
+  ?franchise a schema:CreativeWorkSeries .
   ?character schema:name ?characterName .
   ?work a ?mediaType ;
         schema:name ?workName ;
-        ex:characterRole ?role .
+        ex:characterRole ?role ;
+        schema:isPartOf/ex:candidateFranchise ?franchise .
   FILTER(LCASE(STR(?characterName)) = LCASE(STR(?role)))
 }
+ORDER BY ?characterName ?gameName ?workName ?mediaType
 LIMIT 100

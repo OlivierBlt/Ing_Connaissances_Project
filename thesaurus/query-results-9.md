@@ -1,102 +1,106 @@
-| ?characterName                                       | ?gameName                                                   | ?workName                                                                                      | ?mediaType                |
-| ---------------------------------------------------- | ----------------------------------------------------------- | ---------------------------------------------------------------------------------------------- | ------------------------- |
-| "Maria"^^<http://www.w3.org/2001/XMLSchema#string>   | "The Last of Us"^^<http://www.w3.org/2001/XMLSchema#string> | "Crime 101"^^<http://www.w3.org/2001/XMLSchema#string>                                         | <http://schema.org/Movie> |
-| "Maria"^^<http://www.w3.org/2001/XMLSchema#string>   | "The Last of Us"^^<http://www.w3.org/2001/XMLSchema#string> | "Assassin's Creed"^^<http://www.w3.org/2001/XMLSchema#string>                                  | <http://schema.org/Movie> |
-| "Maria"^^<http://www.w3.org/2001/XMLSchema#string>   | "The Last of Us"^^<http://www.w3.org/2001/XMLSchema#string> | "Dracula"^^<http://www.w3.org/2001/XMLSchema#string>                                           | <http://schema.org/Movie> |
-| "Maria"^^<http://www.w3.org/2001/XMLSchema#string>   | "The Last of Us"^^<http://www.w3.org/2001/XMLSchema#string> | "Lee Cronin's The Mummy"^^<http://www.w3.org/2001/XMLSchema#string>                            | <http://schema.org/Movie> |
-| "Maria"^^<http://www.w3.org/2001/XMLSchema#string>   | "The Last of Us"^^<http://www.w3.org/2001/XMLSchema#string> | "The Boy in the Striped Pyjamas"^^<http://www.w3.org/2001/XMLSchema#string>                    | <http://schema.org/Movie> |
-| "Maria"^^<http://www.w3.org/2001/XMLSchema#string>   | "The Last of Us"^^<http://www.w3.org/2001/XMLSchema#string> | "The Sound of Music"^^<http://www.w3.org/2001/XMLSchema#string>                                | <http://schema.org/Movie> |
-| "Maria"^^<http://www.w3.org/2001/XMLSchema#string>   | "The Last of Us"^^<http://www.w3.org/2001/XMLSchema#string> | "White Lion"^^<http://www.w3.org/2001/XMLSchema#string>                                        | <http://schema.org/Movie> |
-| "Maria"^^<http://www.w3.org/2001/XMLSchema#string>   | "The Last of Us"^^<http://www.w3.org/2001/XMLSchema#string> | "Logan"^^<http://www.w3.org/2001/XMLSchema#string>                                             | <http://schema.org/Movie> |
-| "Maria"^^<http://www.w3.org/2001/XMLSchema#string>   | "The Last of Us"^^<http://www.w3.org/2001/XMLSchema#string> | "Onechanbara: Bikini Samurai Squad"^^<http://www.w3.org/2001/XMLSchema#string>                 | <http://schema.org/Movie> |
-| "Maria"^^<http://www.w3.org/2001/XMLSchema#string>   | "The Last of Us"^^<http://www.w3.org/2001/XMLSchema#string> | "The Good, the Bad and the Ugly"^^<http://www.w3.org/2001/XMLSchema#string>                    | <http://schema.org/Movie> |
-| "Maria"^^<http://www.w3.org/2001/XMLSchema#string>   | "The Last of Us"^^<http://www.w3.org/2001/XMLSchema#string> | "Memoir of a Murderer"^^<http://www.w3.org/2001/XMLSchema#string>                              | <http://schema.org/Movie> |
-| "Maria"^^<http://www.w3.org/2001/XMLSchema#string>   | "The Last of Us"^^<http://www.w3.org/2001/XMLSchema#string> | "The Day After Tomorrow"^^<http://www.w3.org/2001/XMLSchema#string>                            | <http://schema.org/Movie> |
-| "Maria"^^<http://www.w3.org/2001/XMLSchema#string>   | "The Last of Us"^^<http://www.w3.org/2001/XMLSchema#string> | "The Passion of the Christ"^^<http://www.w3.org/2001/XMLSchema#string>                         | <http://schema.org/Movie> |
-| "Maria"^^<http://www.w3.org/2001/XMLSchema#string>   | "The Last of Us"^^<http://www.w3.org/2001/XMLSchema#string> | "Bullet Train"^^<http://www.w3.org/2001/XMLSchema#string>                                      | <http://schema.org/Movie> |
-| "Maria"^^<http://www.w3.org/2001/XMLSchema#string>   | "The Last of Us"^^<http://www.w3.org/2001/XMLSchema#string> | "The Substance"^^<http://www.w3.org/2001/XMLSchema#string>                                     | <http://schema.org/Movie> |
-| "Maria"^^<http://www.w3.org/2001/XMLSchema#string>   | "The Last of Us"^^<http://www.w3.org/2001/XMLSchema#string> | "Sonic the Hedgehog 3"^^<http://www.w3.org/2001/XMLSchema#string>                              | <http://schema.org/Movie> |
-| "Maria"^^<http://www.w3.org/2001/XMLSchema#string>   | "The Last of Us"^^<http://www.w3.org/2001/XMLSchema#string> | "Man on Fire"^^<http://www.w3.org/2001/XMLSchema#string>                                       | <http://schema.org/Movie> |
-| "David"^^<http://www.w3.org/2001/XMLSchema#string>   | "The Last of Us"^^<http://www.w3.org/2001/XMLSchema#string> | "Iron Lung"^^<http://www.w3.org/2001/XMLSchema#string>                                         | <http://schema.org/Movie> |
-| "David"^^<http://www.w3.org/2001/XMLSchema#string>   | "The Last of Us"^^<http://www.w3.org/2001/XMLSchema#string> | "I Swear"^^<http://www.w3.org/2001/XMLSchema#string>                                           | <http://schema.org/Movie> |
-| "David"^^<http://www.w3.org/2001/XMLSchema#string>   | "The Last of Us"^^<http://www.w3.org/2001/XMLSchema#string> | "The Conjuring"^^<http://www.w3.org/2001/XMLSchema#string>                                     | <http://schema.org/Movie> |
-| "David"^^<http://www.w3.org/2001/XMLSchema#string>   | "The Last of Us"^^<http://www.w3.org/2001/XMLSchema#string> | "Donnie Darko"^^<http://www.w3.org/2001/XMLSchema#string>                                      | <http://schema.org/Movie> |
-| "David"^^<http://www.w3.org/2001/XMLSchema#string>   | "The Last of Us"^^<http://www.w3.org/2001/XMLSchema#string> | "The Fifth Element"^^<http://www.w3.org/2001/XMLSchema#string>                                 | <http://schema.org/Movie> |
-| "David"^^<http://www.w3.org/2001/XMLSchema#string>   | "The Last of Us"^^<http://www.w3.org/2001/XMLSchema#string> | "Maze Runner: The Scorch Trials"^^<http://www.w3.org/2001/XMLSchema#string>                    | <http://schema.org/Movie> |
-| "David"^^<http://www.w3.org/2001/XMLSchema#string>   | "The Last of Us"^^<http://www.w3.org/2001/XMLSchema#string> | "La La Land"^^<http://www.w3.org/2001/XMLSchema#string>                                        | <http://schema.org/Movie> |
-| "David"^^<http://www.w3.org/2001/XMLSchema#string>   | "The Last of Us"^^<http://www.w3.org/2001/XMLSchema#string> | "Bohemian Rhapsody"^^<http://www.w3.org/2001/XMLSchema#string>                                 | <http://schema.org/Movie> |
-| "David"^^<http://www.w3.org/2001/XMLSchema#string>   | "The Last of Us"^^<http://www.w3.org/2001/XMLSchema#string> | "The Curious Case of Benjamin Button"^^<http://www.w3.org/2001/XMLSchema#string>               | <http://schema.org/Movie> |
-| "David"^^<http://www.w3.org/2001/XMLSchema#string>   | "The Last of Us"^^<http://www.w3.org/2001/XMLSchema#string> | "Casino"^^<http://www.w3.org/2001/XMLSchema#string>                                            | <http://schema.org/Movie> |
-| "David"^^<http://www.w3.org/2001/XMLSchema#string>   | "The Last of Us"^^<http://www.w3.org/2001/XMLSchema#string> | "M3GAN"^^<http://www.w3.org/2001/XMLSchema#string>                                             | <http://schema.org/Movie> |
-| "David"^^<http://www.w3.org/2001/XMLSchema#string>   | "The Last of Us"^^<http://www.w3.org/2001/XMLSchema#string> | "Lilo & Stitch"^^<http://www.w3.org/2001/XMLSchema#string>                                     | <http://schema.org/Movie> |
-| "David"^^<http://www.w3.org/2001/XMLSchema#string>   | "The Last of Us"^^<http://www.w3.org/2001/XMLSchema#string> | "A.I. Artificial Intelligence"^^<http://www.w3.org/2001/XMLSchema#string>                      | <http://schema.org/Movie> |
-| "David"^^<http://www.w3.org/2001/XMLSchema#string>   | "The Last of Us"^^<http://www.w3.org/2001/XMLSchema#string> | "Prometheus"^^<http://www.w3.org/2001/XMLSchema#string>                                        | <http://schema.org/Movie> |
-| "David"^^<http://www.w3.org/2001/XMLSchema#string>   | "The Last of Us"^^<http://www.w3.org/2001/XMLSchema#string> | "Shaun of the Dead"^^<http://www.w3.org/2001/XMLSchema#string>                                 | <http://schema.org/Movie> |
-| "David"^^<http://www.w3.org/2001/XMLSchema#string>   | "The Last of Us"^^<http://www.w3.org/2001/XMLSchema#string> | "A Few Good Men"^^<http://www.w3.org/2001/XMLSchema#string>                                    | <http://schema.org/Movie> |
-| "David"^^<http://www.w3.org/2001/XMLSchema#string>   | "The Last of Us"^^<http://www.w3.org/2001/XMLSchema#string> | "Spider-Man: Brand New Day"^^<http://www.w3.org/2001/XMLSchema#string>                         | <http://schema.org/Movie> |
-| "Ellie"^^<http://www.w3.org/2001/XMLSchema#string>   | "The Last of Us"^^<http://www.w3.org/2001/XMLSchema#string> | "Dawn of the Planet of the Apes"^^<http://www.w3.org/2001/XMLSchema#string>                    | <http://schema.org/Movie> |
-| "Ellie"^^<http://www.w3.org/2001/XMLSchema#string>   | "The Last of Us"^^<http://www.w3.org/2001/XMLSchema#string> | "Evil Dead Burn"^^<http://www.w3.org/2001/XMLSchema#string>                                    | <http://schema.org/Movie> |
-| "Ellie"^^<http://www.w3.org/2001/XMLSchema#string>   | "The Last of Us"^^<http://www.w3.org/2001/XMLSchema#string> | "Jurassic Park"^^<http://www.w3.org/2001/XMLSchema#string>                                     | <http://schema.org/Movie> |
-| "Ellie"^^<http://www.w3.org/2001/XMLSchema#string>   | "The Last of Us"^^<http://www.w3.org/2001/XMLSchema#string> | "Road House"^^<http://www.w3.org/2001/XMLSchema#string>                                        | <http://schema.org/Movie> |
-| "Ellie"^^<http://www.w3.org/2001/XMLSchema#string>   | "The Last of Us"^^<http://www.w3.org/2001/XMLSchema#string> | "Borderlands"^^<http://www.w3.org/2001/XMLSchema#string>                                       | <http://schema.org/Movie> |
-| "Ellie"^^<http://www.w3.org/2001/XMLSchema#string>   | "The Last of Us"^^<http://www.w3.org/2001/XMLSchema#string> | "Havoc"^^<http://www.w3.org/2001/XMLSchema#string>                                             | <http://schema.org/Movie> |
-| "Ellie"^^<http://www.w3.org/2001/XMLSchema#string>   | "The Last of Us"^^<http://www.w3.org/2001/XMLSchema#string> | "Evil Dead Rise"^^<http://www.w3.org/2001/XMLSchema#string>                                    | <http://schema.org/Movie> |
-| "Ellie"^^<http://www.w3.org/2001/XMLSchema#string>   | "The Last of Us"^^<http://www.w3.org/2001/XMLSchema#string> | "Mission: Impossible III"^^<http://www.w3.org/2001/XMLSchema#string>                           | <http://schema.org/Movie> |
-| "Joel"^^<http://www.w3.org/2001/XMLSchema#string>    | "The Last of Us"^^<http://www.w3.org/2001/XMLSchema#string> | "Scott Pilgrim vs. the World"^^<http://www.w3.org/2001/XMLSchema#string>                       | <http://schema.org/Movie> |
-| "Joel"^^<http://www.w3.org/2001/XMLSchema#string>    | "The Last of Us"^^<http://www.w3.org/2001/XMLSchema#string> | "Smile"^^<http://www.w3.org/2001/XMLSchema#string>                                             | <http://schema.org/Movie> |
-| "Sarah"^^<http://www.w3.org/2001/XMLSchema#string>   | "The Last of Us"^^<http://www.w3.org/2001/XMLSchema#string> | "The Prestige"^^<http://www.w3.org/2001/XMLSchema#string>                                      | <http://schema.org/Movie> |
-| "Sarah"^^<http://www.w3.org/2001/XMLSchema#string>   | "The Last of Us"^^<http://www.w3.org/2001/XMLSchema#string> | "Five Nights at Freddy's 2"^^<http://www.w3.org/2001/XMLSchema#string>                         | <http://schema.org/Movie> |
-| "Sarah"^^<http://www.w3.org/2001/XMLSchema#string>   | "The Last of Us"^^<http://www.w3.org/2001/XMLSchema#string> | "The Death of Robin Hood"^^<http://www.w3.org/2001/XMLSchema#string>                           | <http://schema.org/Movie> |
-| "Sarah"^^<http://www.w3.org/2001/XMLSchema#string>   | "The Last of Us"^^<http://www.w3.org/2001/XMLSchema#string> | "The Drama"^^<http://www.w3.org/2001/XMLSchema#string>                                         | <http://schema.org/Movie> |
-| "Sarah"^^<http://www.w3.org/2001/XMLSchema#string>   | "The Last of Us"^^<http://www.w3.org/2001/XMLSchema#string> | "Obsession"^^<http://www.w3.org/2001/XMLSchema#string>                                         | <http://schema.org/Movie> |
-| "Sarah"^^<http://www.w3.org/2001/XMLSchema#string>   | "The Last of Us"^^<http://www.w3.org/2001/XMLSchema#string> | "American Sniper"^^<http://www.w3.org/2001/XMLSchema#string>                                   | <http://schema.org/Movie> |
-| "Sarah"^^<http://www.w3.org/2001/XMLSchema#string>   | "The Last of Us"^^<http://www.w3.org/2001/XMLSchema#string> | "Love Actually"^^<http://www.w3.org/2001/XMLSchema#string>                                     | <http://schema.org/Movie> |
-| "Sarah"^^<http://www.w3.org/2001/XMLSchema#string>   | "The Last of Us"^^<http://www.w3.org/2001/XMLSchema#string> | "V for Vendetta"^^<http://www.w3.org/2001/XMLSchema#string>                                    | <http://schema.org/Movie> |
-| "Tommy"^^<http://www.w3.org/2001/XMLSchema#string>   | "The Last of Us"^^<http://www.w3.org/2001/XMLSchema#string> | "Snatch"^^<http://www.w3.org/2001/XMLSchema#string>                                            | <http://schema.org/Movie> |
-| "Tommy"^^<http://www.w3.org/2001/XMLSchema#string>   | "The Last of Us"^^<http://www.w3.org/2001/XMLSchema#string> | "I Swear"^^<http://www.w3.org/2001/XMLSchema#string>                                           | <http://schema.org/Movie> |
-| "Tommy"^^<http://www.w3.org/2001/XMLSchema#string>   | "The Last of Us"^^<http://www.w3.org/2001/XMLSchema#string> | "Apex"^^<http://www.w3.org/2001/XMLSchema#string>                                              | <http://schema.org/Movie> |
-| "Tommy"^^<http://www.w3.org/2001/XMLSchema#string>   | "The Last of Us"^^<http://www.w3.org/2001/XMLSchema#string> | "Ice Cream Man"^^<http://www.w3.org/2001/XMLSchema#string>                                     | <http://schema.org/Movie> |
-| "Tommy"^^<http://www.w3.org/2001/XMLSchema#string>   | "The Last of Us"^^<http://www.w3.org/2001/XMLSchema#string> | "The Shawshank Redemption"^^<http://www.w3.org/2001/XMLSchema#string>                          | <http://schema.org/Movie> |
-| "Tommy"^^<http://www.w3.org/2001/XMLSchema#string>   | "The Last of Us"^^<http://www.w3.org/2001/XMLSchema#string> | "A Star Is Born"^^<http://www.w3.org/2001/XMLSchema#string>                                    | <http://schema.org/Movie> |
-| "Tommy"^^<http://www.w3.org/2001/XMLSchema#string>   | "The Last of Us"^^<http://www.w3.org/2001/XMLSchema#string> | "Dunkirk"^^<http://www.w3.org/2001/XMLSchema#string>                                           | <http://schema.org/Movie> |
-| "Tommy"^^<http://www.w3.org/2001/XMLSchema#string>   | "The Last of Us"^^<http://www.w3.org/2001/XMLSchema#string> | "Scary Movie 2"^^<http://www.w3.org/2001/XMLSchema#string>                                     | <http://schema.org/Movie> |
-| "Tommy"^^<http://www.w3.org/2001/XMLSchema#string>   | "The Last of Us"^^<http://www.w3.org/2001/XMLSchema#string> | "The Day After Tomorrow"^^<http://www.w3.org/2001/XMLSchema#string>                            | <http://schema.org/Movie> |
-| "Tommy"^^<http://www.w3.org/2001/XMLSchema#string>   | "The Last of Us"^^<http://www.w3.org/2001/XMLSchema#string> | "Trainspotting"^^<http://www.w3.org/2001/XMLSchema#string>                                     | <http://schema.org/Movie> |
-| "Tommy"^^<http://www.w3.org/2001/XMLSchema#string>   | "The Last of Us"^^<http://www.w3.org/2001/XMLSchema#string> | "Halloween"^^<http://www.w3.org/2001/XMLSchema#string>                                         | <http://schema.org/Movie> |
-| "Tommy"^^<http://www.w3.org/2001/XMLSchema#string>   | "The Last of Us"^^<http://www.w3.org/2001/XMLSchema#string> | "Armageddon"^^<http://www.w3.org/2001/XMLSchema#string>                                        | <http://schema.org/Movie> |
-| "Tess"^^<http://www.w3.org/2001/XMLSchema#string>    | "The Last of Us"^^<http://www.w3.org/2001/XMLSchema#string> | "Fast X"^^<http://www.w3.org/2001/XMLSchema#string>                                            | <http://schema.org/Movie> |
-| "Tess"^^<http://www.w3.org/2001/XMLSchema#string>    | "The Last of Us"^^<http://www.w3.org/2001/XMLSchema#string> | "M3GAN"^^<http://www.w3.org/2001/XMLSchema#string>                                             | <http://schema.org/Movie> |
-| "Tess"^^<http://www.w3.org/2001/XMLSchema#string>    | "The Last of Us"^^<http://www.w3.org/2001/XMLSchema#string> | "Barbarian"^^<http://www.w3.org/2001/XMLSchema#string>                                         | <http://schema.org/Movie> |
-| "Robert"^^<http://www.w3.org/2001/XMLSchema#string>  | "The Last of Us"^^<http://www.w3.org/2001/XMLSchema#string> | "Five Nights at Freddy's 2"^^<http://www.w3.org/2001/XMLSchema#string>                         | <http://schema.org/Movie> |
-| "Robert"^^<http://www.w3.org/2001/XMLSchema#string>  | "The Last of Us"^^<http://www.w3.org/2001/XMLSchema#string> | "Marty Supreme"^^<http://www.w3.org/2001/XMLSchema#string>                                     | <http://schema.org/Movie> |
-| "Robert"^^<http://www.w3.org/2001/XMLSchema#string>  | "The Last of Us"^^<http://www.w3.org/2001/XMLSchema#string> | "Drawn Together"^^<http://www.w3.org/2001/XMLSchema#string>                                    | <http://schema.org/Movie> |
-| "Robert"^^<http://www.w3.org/2001/XMLSchema#string>  | "The Last of Us"^^<http://www.w3.org/2001/XMLSchema#string> | "Past Lives"^^<http://www.w3.org/2001/XMLSchema#string>                                        | <http://schema.org/Movie> |
-| "Robert"^^<http://www.w3.org/2001/XMLSchema#string>  | "The Last of Us"^^<http://www.w3.org/2001/XMLSchema#string> | "Ted"^^<http://www.w3.org/2001/XMLSchema#string>                                               | <http://schema.org/Movie> |
-| "Robert"^^<http://www.w3.org/2001/XMLSchema#string>  | "The Last of Us"^^<http://www.w3.org/2001/XMLSchema#string> | "12 Years a Slave"^^<http://www.w3.org/2001/XMLSchema#string>                                  | <http://schema.org/Movie> |
-| "Robert"^^<http://www.w3.org/2001/XMLSchema#string>  | "The Last of Us"^^<http://www.w3.org/2001/XMLSchema#string> | "Barbarian"^^<http://www.w3.org/2001/XMLSchema#string>                                         | <http://schema.org/Movie> |
-| "Marlene"^^<http://www.w3.org/2001/XMLSchema#string> | "The Last of Us"^^<http://www.w3.org/2001/XMLSchema#string> | "Insurgent"^^<http://www.w3.org/2001/XMLSchema#string>                                         | <http://schema.org/Movie> |
-| "Marlene"^^<http://www.w3.org/2001/XMLSchema#string> | "The Last of Us"^^<http://www.w3.org/2001/XMLSchema#string> | "Ocean's Eight"^^<http://www.w3.org/2001/XMLSchema#string>                                     | <http://schema.org/Movie> |
-| "Bill"^^<http://www.w3.org/2001/XMLSchema#string>    | "The Last of Us"^^<http://www.w3.org/2001/XMLSchema#string> | "Leviticus"^^<http://www.w3.org/2001/XMLSchema#string>                                         | <http://schema.org/Movie> |
-| "Bill"^^<http://www.w3.org/2001/XMLSchema#string>    | "The Last of Us"^^<http://www.w3.org/2001/XMLSchema#string> | "Edward Scissorhands"^^<http://www.w3.org/2001/XMLSchema#string>                               | <http://schema.org/Movie> |
-| "Bill"^^<http://www.w3.org/2001/XMLSchema#string>    | "The Last of Us"^^<http://www.w3.org/2001/XMLSchema#string> | "Kill Bill: Vol. 1"^^<http://www.w3.org/2001/XMLSchema#string>                                 | <http://schema.org/Movie> |
-| "Bill"^^<http://www.w3.org/2001/XMLSchema#string>    | "The Last of Us"^^<http://www.w3.org/2001/XMLSchema#string> | "Bruce Almighty"^^<http://www.w3.org/2001/XMLSchema#string>                                    | <http://schema.org/Movie> |
-| "Bill"^^<http://www.w3.org/2001/XMLSchema#string>    | "The Last of Us"^^<http://www.w3.org/2001/XMLSchema#string> | "La La Land"^^<http://www.w3.org/2001/XMLSchema#string>                                        | <http://schema.org/Movie> |
-| "Bill"^^<http://www.w3.org/2001/XMLSchema#string>    | "The Last of Us"^^<http://www.w3.org/2001/XMLSchema#string> | "Tomb Raider"^^<http://www.w3.org/2001/XMLSchema#string>                                       | <http://schema.org/Movie> |
-| "Bill"^^<http://www.w3.org/2001/XMLSchema#string>    | "The Last of Us"^^<http://www.w3.org/2001/XMLSchema#string> | "National Lampoon's Christmas Vacation"^^<http://www.w3.org/2001/XMLSchema#string>             | <http://schema.org/Movie> |
-| "Bill"^^<http://www.w3.org/2001/XMLSchema#string>    | "The Last of Us"^^<http://www.w3.org/2001/XMLSchema#string> | "The Goonies"^^<http://www.w3.org/2001/XMLSchema#string>                                       | <http://schema.org/Movie> |
-| "Bill"^^<http://www.w3.org/2001/XMLSchema#string>    | "The Last of Us"^^<http://www.w3.org/2001/XMLSchema#string> | "Air"^^<http://www.w3.org/2001/XMLSchema#string>                                               | <http://schema.org/Movie> |
-| "Henry"^^<http://www.w3.org/2001/XMLSchema#string>   | "The Last of Us"^^<http://www.w3.org/2001/XMLSchema#string> | "Good Luck, Have Fun, Don't Die"^^<http://www.w3.org/2001/XMLSchema#string>                    | <http://schema.org/Movie> |
-| "Henry"^^<http://www.w3.org/2001/XMLSchema#string>   | "The Last of Us"^^<http://www.w3.org/2001/XMLSchema#string> | "Five Nights at Freddy's 2"^^<http://www.w3.org/2001/XMLSchema#string>                         | <http://schema.org/Movie> |
-| "Henry"^^<http://www.w3.org/2001/XMLSchema#string>   | "The Last of Us"^^<http://www.w3.org/2001/XMLSchema#string> | "A Minecraft Movie Squared"^^<http://www.w3.org/2001/XMLSchema#string>                         | <http://schema.org/Movie> |
-| "Henry"^^<http://www.w3.org/2001/XMLSchema#string>   | "The Last of Us"^^<http://www.w3.org/2001/XMLSchema#string> | "Five Nights at Freddy's 3"^^<http://www.w3.org/2001/XMLSchema#string>                         | <http://schema.org/Movie> |
-| "Henry"^^<http://www.w3.org/2001/XMLSchema#string>   | "The Last of Us"^^<http://www.w3.org/2001/XMLSchema#string> | "The Town"^^<http://www.w3.org/2001/XMLSchema#string>                                          | <http://schema.org/Movie> |
-| "Henry"^^<http://www.w3.org/2001/XMLSchema#string>   | "The Last of Us"^^<http://www.w3.org/2001/XMLSchema#string> | "The Social Network"^^<http://www.w3.org/2001/XMLSchema#string>                                | <http://schema.org/Movie> |
-| "Henry"^^<http://www.w3.org/2001/XMLSchema#string>   | "The Last of Us"^^<http://www.w3.org/2001/XMLSchema#string> | "Wonder"^^<http://www.w3.org/2001/XMLSchema#string>                                            | <http://schema.org/Movie> |
-| "Henry"^^<http://www.w3.org/2001/XMLSchema#string>   | "The Last of Us"^^<http://www.w3.org/2001/XMLSchema#string> | "There Will Be Blood"^^<http://www.w3.org/2001/XMLSchema#string>                               | <http://schema.org/Movie> |
-| "Henry"^^<http://www.w3.org/2001/XMLSchema#string>   | "The Last of Us"^^<http://www.w3.org/2001/XMLSchema#string> | "The Running Man"^^<http://www.w3.org/2001/XMLSchema#string>                                   | <http://schema.org/Movie> |
-| "Henry"^^<http://www.w3.org/2001/XMLSchema#string>   | "The Last of Us"^^<http://www.w3.org/2001/XMLSchema#string> | "A Minecraft Movie"^^<http://www.w3.org/2001/XMLSchema#string>                                 | <http://schema.org/Movie> |
-| "Sam"^^<http://www.w3.org/2001/XMLSchema#string>     | "The Last of Us"^^<http://www.w3.org/2001/XMLSchema#string> | "28 Years Later"^^<http://www.w3.org/2001/XMLSchema#string>                                    | <http://schema.org/Movie> |
-| "Sam"^^<http://www.w3.org/2001/XMLSchema#string>     | "The Last of Us"^^<http://www.w3.org/2001/XMLSchema#string> | "The Lord of the Rings: The Fellowship of the Ring"^^<http://www.w3.org/2001/XMLSchema#string> | <http://schema.org/Movie> |
-| "Sam"^^<http://www.w3.org/2001/XMLSchema#string>     | "The Last of Us"^^<http://www.w3.org/2001/XMLSchema#string> | "The Lord of the Rings: The Two Towers"^^<http://www.w3.org/2001/XMLSchema#string>             | <http://schema.org/Movie> |
-| "Sam"^^<http://www.w3.org/2001/XMLSchema#string>     | "The Last of Us"^^<http://www.w3.org/2001/XMLSchema#string> | "The Lord of the Rings: The Return of the King"^^<http://www.w3.org/2001/XMLSchema#string>     | <http://schema.org/Movie> |
-| "Sam"^^<http://www.w3.org/2001/XMLSchema#string>     | "The Last of Us"^^<http://www.w3.org/2001/XMLSchema#string> | "28 Years Later: The Bone Temple"^^<http://www.w3.org/2001/XMLSchema#string>                   | <http://schema.org/Movie> |
+# Q9 ? Personnages de m?me nom dans une franchise commune
+
+100 ligne(s).
+
+| ?characterName | ?gameName | ?workName | ?mediaType |
+| --- | --- | --- | --- |
+| "Ada Wong" | "Resident Evil 2" | "Resident Evil: Retribution" | &lt;http://schema.org/Movie&gt; |
+| "Ada Wong" | "Resident Evil 4" | "Resident Evil: Retribution" | &lt;http://schema.org/Movie&gt; |
+| "Additional Voices" | "Star Wars: Knights of the Old Republic" | "Star Wars: The Last Jedi" | &lt;http://schema.org/Movie&gt; |
+| "Admiral Ackbar" | "Star Wars: Battlefront" | "Return of the Jedi" | &lt;http://schema.org/Movie&gt; |
+| "Admiral Ackbar" | "Star Wars: Battlefront" | "Star Wars: The Force Awakens" | &lt;http://schema.org/Movie&gt; |
+| "Admiral Ackbar" | "Star Wars: Battlefront" | "Star Wars: The Last Jedi" | &lt;http://schema.org/Movie&gt; |
+| "Agent 47" | "Hitman 2" | "Hitman" | &lt;http://schema.org/Movie&gt; |
+| "Agent 47" | "Hitman 2" | "Hitman: Agent 47" | &lt;http://schema.org/Movie&gt; |
+| "Albert Wesker" | "Resident Evil 4" | "Resident Evil: Afterlife" | &lt;http://schema.org/Movie&gt; |
+| "Albert Wesker" | "Resident Evil 4" | "Resident Evil: Extinction" | &lt;http://schema.org/Movie&gt; |
+| "Albert Wesker" | "Resident Evil 4" | "Resident Evil: Retribution" | &lt;http://schema.org/Movie&gt; |
+| "Ash" | "Alien: Isolation" | "Alien" | &lt;http://schema.org/Movie&gt; |
+| "Bane" | "Batman: Arkham Asylum" | "Batman &amp; Robin" | &lt;http://schema.org/Movie&gt; |
+| "Baraka" | "Mortal Kombat X" | "Mortal Kombat: Annihilation" | &lt;http://schema.org/Movie&gt; |
+| "Ben Parker" | "The Amazing Spider-Man 2" | "Spider-Man" | &lt;http://schema.org/Movie&gt; |
+| "Ben Parker" | "The Amazing Spider-Man 2" | "Spider-Man 3" | &lt;http://schema.org/Movie&gt; |
+| "Brett" | "Alien: Isolation" | "Alien" | &lt;http://schema.org/Movie&gt; |
+| "Cable" | "Deadpool" | "Deadpool 2" | &lt;http://schema.org/Movie&gt; |
+| "Chloe Frazer" | "Uncharted 2: Among Thieves" | "Uncharted" | &lt;http://schema.org/Movie&gt; |
+| "Chloe Frazer" | "Uncharted 3: Drake's Deception" | "Uncharted" | &lt;http://schema.org/Movie&gt; |
+| "Chris Redfield" | "Resident Evil 7: Biohazard" | "Resident Evil: Afterlife" | &lt;http://schema.org/Movie&gt; |
+| "Claire Redfield" | "Resident Evil 2" | "Resident Evil: Afterlife" | &lt;http://schema.org/Movie&gt; |
+| "Claire Redfield" | "Resident Evil 2" | "Resident Evil: The Final Chapter" | &lt;http://schema.org/Movie&gt; |
+| "Cybil Bennett" | "Silent Hill" | "Silent Hill" | &lt;http://schema.org/Movie&gt; |
+| "Dahlia Gillespie" | "Silent Hill" | "Silent Hill" | &lt;http://schema.org/Movie&gt; |
+| "Dahlia Gillespie" | "Silent Hill" | "Silent Hill: Revelation 3D" | &lt;http://schema.org/Movie&gt; |
+| "Domino" | "Deadpool" | "Deadpool 2" | &lt;http://schema.org/Movie&gt; |
+| "Emperor Palpatine" | "Star Wars: Battlefront" | "Star Wars: The Rise of Skywalker" | &lt;http://schema.org/Movie&gt; |
+| "Ermac" | "Mortal Kombat X" | "Mortal Kombat: Annihilation" | &lt;http://schema.org/Movie&gt; |
+| "Galadriel" | "Middle-earth: Shadow of Mordor" | "The Lord of the Rings: The Fellowship of the Ring" | &lt;http://schema.org/Movie&gt; |
+| "Galadriel" | "Middle-earth: Shadow of Mordor" | "The Lord of the Rings: The Return of the King" | &lt;http://schema.org/Movie&gt; |
+| "Galadriel" | "Middle-earth: Shadow of Mordor" | "The Lord of the Rings: The Two Towers" | &lt;http://schema.org/Movie&gt; |
+| "Gollum" | "Middle-earth: Shadow of Mordor" | "The Lord of the Rings: The Fellowship of the Ring" | &lt;http://schema.org/Movie&gt; |
+| "Gollum" | "Middle-earth: Shadow of Mordor" | "The Lord of the Rings: The Two Towers" | &lt;http://schema.org/Movie&gt; |
+| "Harry Osborn" | "Marvel's Spider-Man" | "Spider-Man" | &lt;http://schema.org/Movie&gt; |
+| "Harry Osborn" | "The Amazing Spider-Man 2" | "Spider-Man" | &lt;http://schema.org/Movie&gt; |
+| "Indiana Jones" | "Indiana Jones and the Fate of Atlantis" | "Indiana Jones and the Dial of Destiny" | &lt;http://schema.org/Movie&gt; |
+| "Indiana Jones" | "Indiana Jones and the Fate of Atlantis" | "Indiana Jones and the Kingdom of the Crystal Skull" | &lt;http://schema.org/Movie&gt; |
+| "Indiana Jones" | "Indiana Jones and the Fate of Atlantis" | "Indiana Jones and the Last Crusade" | &lt;http://schema.org/Movie&gt; |
+| "Indiana Jones" | "Indiana Jones and the Fate of Atlantis" | "Indiana Jones and the Temple of Doom" | &lt;http://schema.org/Movie&gt; |
+| "Indiana Jones" | "Indiana Jones and the Fate of Atlantis" | "Raiders of the Lost Ark" | &lt;http://schema.org/Movie&gt; |
+| "J. Jonah Jameson" | "Marvel's Spider-Man" | "Spider-Man" | &lt;http://schema.org/Movie&gt; |
+| "J. Jonah Jameson" | "Marvel's Spider-Man" | "Spider-Man 3" | &lt;http://schema.org/Movie&gt; |
+| "J. Jonah Jameson" | "Spider-Man" | "Spider-Man" | &lt;http://schema.org/Movie&gt; |
+| "J. Jonah Jameson" | "Spider-Man" | "Spider-Man 3" | &lt;http://schema.org/Movie&gt; |
+| "J. Jonah Jameson" | "The Amazing Spider-Man 2" | "Spider-Man" | &lt;http://schema.org/Movie&gt; |
+| "J. Jonah Jameson" | "The Amazing Spider-Man 2" | "Spider-Man 3" | &lt;http://schema.org/Movie&gt; |
+| "James Bond" | "James Bond 007: Blood Stone" | "Casino Royale" | &lt;http://schema.org/Movie&gt; |
+| "James Bond" | "James Bond 007: Blood Stone" | "Die Another Day" | &lt;http://schema.org/Movie&gt; |
+| "James Bond" | "James Bond 007: Blood Stone" | "Dr. No" | &lt;http://schema.org/Movie&gt; |
+| "James Bond" | "James Bond 007: Blood Stone" | "GoldenEye" | &lt;http://schema.org/Movie&gt; |
+| "James Bond" | "James Bond 007: Blood Stone" | "No Time to Die" | &lt;http://schema.org/Movie&gt; |
+| "James Bond" | "James Bond 007: Blood Stone" | "Quantum of Solace" | &lt;http://schema.org/Movie&gt; |
+| "James Bond" | "James Bond 007: Blood Stone" | "Skyfall" | &lt;http://schema.org/Movie&gt; |
+| "James Bond" | "James Bond 007: Blood Stone" | "Spectre" | &lt;http://schema.org/Movie&gt; |
+| "James Bond" | "James Bond 007: Blood Stone" | "Tomorrow Never Dies" | &lt;http://schema.org/Movie&gt; |
+| "James Sunderland" | "Silent Hill 2" | "Return to Silent Hill" | &lt;http://schema.org/Movie&gt; |
+| "Jax" | "Mortal Kombat X" | "Mortal Kombat: Annihilation" | &lt;http://schema.org/Movie&gt; |
+| "Jill Valentine" | "Resident Evil 3" | "Resident Evil: Afterlife" | &lt;http://schema.org/Movie&gt; |
+| "Jill Valentine" | "Resident Evil 3" | "Resident Evil: Apocalypse" | &lt;http://schema.org/Movie&gt; |
+| "Jill Valentine" | "Resident Evil 3" | "Resident Evil: Retribution" | &lt;http://schema.org/Movie&gt; |
+| "Johnny Cage" | "Mortal Kombat X" | "Mortal Kombat" | &lt;http://schema.org/Movie&gt; |
+| "Johnny Cage" | "Mortal Kombat X" | "Mortal Kombat: Annihilation" | &lt;http://schema.org/Movie&gt; |
+| "Kano" | "Mortal Kombat X" | "Mortal Kombat" | &lt;http://schema.org/Movie&gt; |
+| "Kitana" | "Mortal Kombat X" | "Mortal Kombat" | &lt;http://schema.org/Movie&gt; |
+| "Kitana" | "Mortal Kombat X" | "Mortal Kombat: Annihilation" | &lt;http://schema.org/Movie&gt; |
+| "Lambert" | "Alien: Isolation" | "Alien" | &lt;http://schema.org/Movie&gt; |
+| "Lara Croft" | "Lara Croft and the Guardian of Light" | "Lara Croft: Tomb Raider" | &lt;http://schema.org/Movie&gt; |
+| "Lara Croft" | "Lara Croft and the Guardian of Light" | "Lara Croft: Tomb Raider - The Cradle of Life" | &lt;http://schema.org/Movie&gt; |
+| "Lara Croft" | "Shadow of the Tomb Raider" | "Lara Croft: Tomb Raider" | &lt;http://schema.org/Movie&gt; |
+| "Lara Croft" | "Shadow of the Tomb Raider" | "Lara Croft: Tomb Raider - The Cradle of Life" | &lt;http://schema.org/Movie&gt; |
+| "Lara Croft" | "Tomb Raider" | "Lara Croft: Tomb Raider" | &lt;http://schema.org/Movie&gt; |
+| "Lara Croft" | "Tomb Raider" | "Lara Croft: Tomb Raider - The Cradle of Life" | &lt;http://schema.org/Movie&gt; |
+| "Lara Croft" | "Tomb Raider: Legend" | "Lara Croft: Tomb Raider" | &lt;http://schema.org/Movie&gt; |
+| "Lara Croft" | "Tomb Raider: Legend" | "Lara Croft: Tomb Raider - The Cradle of Life" | &lt;http://schema.org/Movie&gt; |
+| "Laura" | "Silent Hill 2" | "Return to Silent Hill" | &lt;http://schema.org/Movie&gt; |
+| "Leon S. Kennedy" | "Resident Evil 2" | "Resident Evil: Retribution" | &lt;http://schema.org/Movie&gt; |
+| "Leon S. Kennedy" | "Resident Evil 4" | "Resident Evil: Retribution" | &lt;http://schema.org/Movie&gt; |
+| "Liu Kang" | "Mortal Kombat X" | "Mortal Kombat" | &lt;http://schema.org/Movie&gt; |
+| "Liu Kang" | "Mortal Kombat X" | "Mortal Kombat: Annihilation" | &lt;http://schema.org/Movie&gt; |
+| "M" | "James Bond 007: Blood Stone" | "Casino Royale" | &lt;http://schema.org/Movie&gt; |
+| "M" | "James Bond 007: Blood Stone" | "Die Another Day" | &lt;http://schema.org/Movie&gt; |
+| "M" | "James Bond 007: Blood Stone" | "Dr. No" | &lt;http://schema.org/Movie&gt; |
+| "M" | "James Bond 007: Blood Stone" | "GoldenEye" | &lt;http://schema.org/Movie&gt; |
+| "M" | "James Bond 007: Blood Stone" | "No Time to Die" | &lt;http://schema.org/Movie&gt; |
+| "M" | "James Bond 007: Blood Stone" | "Quantum of Solace" | &lt;http://schema.org/Movie&gt; |
+| "M" | "James Bond 007: Blood Stone" | "Skyfall" | &lt;http://schema.org/Movie&gt; |
+| "M" | "James Bond 007: Blood Stone" | "Spectre" | &lt;http://schema.org/Movie&gt; |
+| "M" | "James Bond 007: Blood Stone" | "Tomorrow Never Dies" | &lt;http://schema.org/Movie&gt; |
+| "Mary Jane Watson" | "Marvel's Spider-Man" | "Spider-Man" | &lt;http://schema.org/Movie&gt; |
+| "Mary Jane Watson" | "Marvel's Spider-Man" | "Spider-Man 3" | &lt;http://schema.org/Movie&gt; |
+| "May Parker" | "Marvel's Spider-Man" | "Spider-Man" | &lt;http://schema.org/Movie&gt; |
+| "May Parker" | "Marvel's Spider-Man" | "Spider-Man 3" | &lt;http://schema.org/Movie&gt; |
+| "May Parker" | "The Amazing Spider-Man 2" | "Spider-Man" | &lt;http://schema.org/Movie&gt; |
+| "May Parker" | "The Amazing Spider-Man 2" | "Spider-Man 3" | &lt;http://schema.org/Movie&gt; |
+| "Mileena" | "Mortal Kombat X" | "Mortal Kombat: Annihilation" | &lt;http://schema.org/Movie&gt; |
+| "Nathan Drake" | "Uncharted 2: Among Thieves" | "Uncharted" | &lt;http://schema.org/Movie&gt; |
+| "Nathan Drake" | "Uncharted 3: Drake's Deception" | "Uncharted" | &lt;http://schema.org/Movie&gt; |
+| "Nathan Drake" | "Uncharted: Drake's Fortune" | "Uncharted" | &lt;http://schema.org/Movie&gt; |
+| "Nemesis" | "Resident Evil 3" | "Resident Evil: Apocalypse" | &lt;http://schema.org/Movie&gt; |

@@ -1,11 +1,15 @@
-| ?type                                               | ?n                                                 |
-| --------------------------------------------------- | -------------------------------------------------- |
-| <http://schema.org/Person>                          | "7025"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| <http://schema.org/DefinedTerm>                     | "3556"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| <http://schema.org/VideoGame>                       | "3000"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| <http://schema.org/CreativeWorkSeries>              | "2860"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| <http://schema.org/Movie>                           | "1402"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| <http://schema.org/TVSeries>                        | "1359"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| <http://schema.org/Collection>                      | "324"^^<http://www.w3.org/2001/XMLSchema#integer>  |
-| <http://www.w3.org/2004/02/skos/core#Concept>       | "144"^^<http://www.w3.org/2001/XMLSchema#integer>  |
-| <http://www.w3.org/2004/02/skos/core#ConceptScheme> | "1"^^<http://www.w3.org/2001/XMLSchema#integer>    |
+# Q1 ? q1_resource_counts_by_type
+
+9 ligne(s).
+
+| ?type | ?n |
+| --- | --- |
+| &lt;http://schema.org/Person&gt; | "7080"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| &lt;http://schema.org/DefinedTerm&gt; | "3566"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| &lt;http://schema.org/VideoGame&gt; | "3000"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| &lt;http://schema.org/CreativeWorkSeries&gt; | "2868"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| &lt;http://schema.org/Movie&gt; | "1402"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| &lt;http://schema.org/TVSeries&gt; | "1359"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| &lt;http://schema.org/Collection&gt; | "324"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| &lt;http://www.w3.org/2004/02/skos/core#Concept&gt; | "145"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| &lt;http://www.w3.org/2004/02/skos/core#ConceptScheme&gt; | "1"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |

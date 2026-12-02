@@ -1,70 +1,87 @@
-| ?type                         | ?genreLabel                                                                                 | ?nbOeuvres                                        |
-| ----------------------------- | ------------------------------------------------------------------------------------------- | ------------------------------------------------- |
-| <http://schema.org/Movie>     | "Horror"^^<http://www.w3.org/2001/XMLSchema#string>                                         | "36"^^<http://www.w3.org/2001/XMLSchema#integer>  |
-| <http://schema.org/Movie>     | "Drama"^^<http://www.w3.org/2001/XMLSchema#string>                                          | "24"^^<http://www.w3.org/2001/XMLSchema#integer>  |
-| <http://schema.org/Movie>     | "Comedy"^^<http://www.w3.org/2001/XMLSchema#string>                                         | "14"^^<http://www.w3.org/2001/XMLSchema#integer>  |
-| <http://schema.org/Movie>     | "Animation"^^<http://www.w3.org/2001/XMLSchema#string>                                      | "8"^^<http://www.w3.org/2001/XMLSchema#integer>   |
-| <http://schema.org/Movie>     | "Science Fiction"^^<http://www.w3.org/2001/XMLSchema#string>                                | "8"^^<http://www.w3.org/2001/XMLSchema#integer>   |
-| <http://schema.org/Movie>     | "Action"^^<http://www.w3.org/2001/XMLSchema#string>                                         | "5"^^<http://www.w3.org/2001/XMLSchema#integer>   |
-| <http://schema.org/Movie>     | "Music"^^<http://www.w3.org/2001/XMLSchema#string>                                          | "5"^^<http://www.w3.org/2001/XMLSchema#integer>   |
-| <http://schema.org/Movie>     | "Documentary"^^<http://www.w3.org/2001/XMLSchema#string>                                    | "4"^^<http://www.w3.org/2001/XMLSchema#integer>   |
-| <http://schema.org/Movie>     | "Adventure"^^<http://www.w3.org/2001/XMLSchema#string>                                      | "3"^^<http://www.w3.org/2001/XMLSchema#integer>   |
-| <http://schema.org/Movie>     | "Thriller"^^<http://www.w3.org/2001/XMLSchema#string>                                       | "3"^^<http://www.w3.org/2001/XMLSchema#integer>   |
-| <http://schema.org/Movie>     | "Mystery"^^<http://www.w3.org/2001/XMLSchema#string>                                        | "2"^^<http://www.w3.org/2001/XMLSchema#integer>   |
-| <http://schema.org/Movie>     | "Western"^^<http://www.w3.org/2001/XMLSchema#string>                                        | "2"^^<http://www.w3.org/2001/XMLSchema#integer>   |
-| <http://schema.org/Movie>     | "Fantasy"^^<http://www.w3.org/2001/XMLSchema#string>                                        | "1"^^<http://www.w3.org/2001/XMLSchema#integer>   |
-| <http://schema.org/Movie>     | "Romance"^^<http://www.w3.org/2001/XMLSchema#string>                                        | "1"^^<http://www.w3.org/2001/XMLSchema#integer>   |
-| <http://schema.org/Movie>     | "War"^^<http://www.w3.org/2001/XMLSchema#string>                                            | "1"^^<http://www.w3.org/2001/XMLSchema#integer>   |
-| <http://schema.org/TVSeries>  | "Comedy"^^<http://www.w3.org/2001/XMLSchema#string>                                         | "66"^^<http://www.w3.org/2001/XMLSchema#integer>  |
-| <http://schema.org/TVSeries>  | "Drama"^^<http://www.w3.org/2001/XMLSchema#string>                                          | "65"^^<http://www.w3.org/2001/XMLSchema#integer>  |
-| <http://schema.org/TVSeries>  | "Animation"^^<http://www.w3.org/2001/XMLSchema#string>                                      | "32"^^<http://www.w3.org/2001/XMLSchema#integer>  |
-| <http://schema.org/TVSeries>  | "Reality"^^<http://www.w3.org/2001/XMLSchema#string>                                        | "16"^^<http://www.w3.org/2001/XMLSchema#integer>  |
-| <http://schema.org/TVSeries>  | "Action & Adventure"^^<http://www.w3.org/2001/XMLSchema#string>                             | "5"^^<http://www.w3.org/2001/XMLSchema#integer>   |
-| <http://schema.org/TVSeries>  | "Documentary"^^<http://www.w3.org/2001/XMLSchema#string>                                    | "2"^^<http://www.w3.org/2001/XMLSchema#integer>   |
-| <http://schema.org/TVSeries>  | "Mystery"^^<http://www.w3.org/2001/XMLSchema#string>                                        | "2"^^<http://www.w3.org/2001/XMLSchema#integer>   |
-| <http://schema.org/TVSeries>  | "Sci-Fi & Fantasy"^^<http://www.w3.org/2001/XMLSchema#string>                               | "2"^^<http://www.w3.org/2001/XMLSchema#integer>   |
-| <http://schema.org/TVSeries>  | "Soap"^^<http://www.w3.org/2001/XMLSchema#string>                                           | "2"^^<http://www.w3.org/2001/XMLSchema#integer>   |
-| <http://schema.org/TVSeries>  | "News"^^<http://www.w3.org/2001/XMLSchema#string>                                           | "1"^^<http://www.w3.org/2001/XMLSchema#integer>   |
-| <http://schema.org/VideoGame> | "Action"^^<http://www.w3.org/2001/XMLSchema#string>                                         | "320"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| <http://schema.org/VideoGame> | "Erotic"^^<http://www.w3.org/2001/XMLSchema#string>                                         | "240"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| <http://schema.org/VideoGame> | "Shooter"^^<http://www.w3.org/2001/XMLSchema#string>                                        | "125"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| <http://schema.org/VideoGame> | "Simulator"^^<http://www.w3.org/2001/XMLSchema#string>                                      | "104"^^<http://www.w3.org/2001/XMLSchema#integer> |
-| <http://schema.org/VideoGame> | "Fantasy"^^<http://www.w3.org/2001/XMLSchema#string>                                        | "80"^^<http://www.w3.org/2001/XMLSchema#integer>  |
-| <http://schema.org/VideoGame> | "Adventure"^^<http://www.w3.org/2001/XMLSchema#string>                                      | "69"^^<http://www.w3.org/2001/XMLSchema#integer>  |
-| <http://schema.org/VideoGame> | "Visual Novel"^^<http://www.w3.org/2001/XMLSchema#string>                                   | "63"^^<http://www.w3.org/2001/XMLSchema#integer>  |
-| <http://schema.org/VideoGame> | "Horror"^^<http://www.w3.org/2001/XMLSchema#string>                                         | "58"^^<http://www.w3.org/2001/XMLSchema#integer>  |
-| <http://schema.org/VideoGame> | "Indie"^^<http://www.w3.org/2001/XMLSchema#string>                                          | "56"^^<http://www.w3.org/2001/XMLSchema#integer>  |
-| <http://schema.org/VideoGame> | "Non-fiction"^^<http://www.w3.org/2001/XMLSchema#string>                                    | "48"^^<http://www.w3.org/2001/XMLSchema#integer>  |
-| <http://schema.org/VideoGame> | "Platform"^^<http://www.w3.org/2001/XMLSchema#string>                                       | "44"^^<http://www.w3.org/2001/XMLSchema#integer>  |
-| <http://schema.org/VideoGame> | "Fighting"^^<http://www.w3.org/2001/XMLSchema#string>                                       | "42"^^<http://www.w3.org/2001/XMLSchema#integer>  |
-| <http://schema.org/VideoGame> | "Role-playing (RPG)"^^<http://www.w3.org/2001/XMLSchema#string>                             | "38"^^<http://www.w3.org/2001/XMLSchema#integer>  |
-| <http://schema.org/VideoGame> | "Racing"^^<http://www.w3.org/2001/XMLSchema#string>                                         | "26"^^<http://www.w3.org/2001/XMLSchema#integer>  |
-| <http://schema.org/VideoGame> | "Sandbox"^^<http://www.w3.org/2001/XMLSchema#string>                                        | "25"^^<http://www.w3.org/2001/XMLSchema#integer>  |
-| <http://schema.org/VideoGame> | "Puzzle"^^<http://www.w3.org/2001/XMLSchema#string>                                         | "23"^^<http://www.w3.org/2001/XMLSchema#integer>  |
-| <http://schema.org/VideoGame> | "Kids"^^<http://www.w3.org/2001/XMLSchema#string>                                           | "22"^^<http://www.w3.org/2001/XMLSchema#integer>  |
-| <http://schema.org/VideoGame> | "Sport"^^<http://www.w3.org/2001/XMLSchema#string>                                          | "22"^^<http://www.w3.org/2001/XMLSchema#integer>  |
-| <http://schema.org/VideoGame> | "Arcade"^^<http://www.w3.org/2001/XMLSchema#string>                                         | "21"^^<http://www.w3.org/2001/XMLSchema#integer>  |
-| <http://schema.org/VideoGame> | "Party"^^<http://www.w3.org/2001/XMLSchema#string>                                          | "20"^^<http://www.w3.org/2001/XMLSchema#integer>  |
-| <http://schema.org/VideoGame> | "Comedy"^^<http://www.w3.org/2001/XMLSchema#string>                                         | "19"^^<http://www.w3.org/2001/XMLSchema#integer>  |
-| <http://schema.org/VideoGame> | "Hack and slash/Beat 'em up"^^<http://www.w3.org/2001/XMLSchema#string>                     | "13"^^<http://www.w3.org/2001/XMLSchema#integer>  |
-| <http://schema.org/VideoGame> | "Science fiction"^^<http://www.w3.org/2001/XMLSchema#string>                                | "13"^^<http://www.w3.org/2001/XMLSchema#integer>  |
-| <http://schema.org/VideoGame> | "Open world"^^<http://www.w3.org/2001/XMLSchema#string>                                     | "12"^^<http://www.w3.org/2001/XMLSchema#integer>  |
-| <http://schema.org/VideoGame> | "Business"^^<http://www.w3.org/2001/XMLSchema#string>                                       | "11"^^<http://www.w3.org/2001/XMLSchema#integer>  |
-| <http://schema.org/VideoGame> | "Strategy"^^<http://www.w3.org/2001/XMLSchema#string>                                       | "11"^^<http://www.w3.org/2001/XMLSchema#integer>  |
-| <http://schema.org/VideoGame> | "Quiz/Trivia"^^<http://www.w3.org/2001/XMLSchema#string>                                    | "10"^^<http://www.w3.org/2001/XMLSchema#integer>  |
-| <http://schema.org/VideoGame> | "Romance"^^<http://www.w3.org/2001/XMLSchema#string>                                        | "10"^^<http://www.w3.org/2001/XMLSchema#integer>  |
-| <http://schema.org/VideoGame> | "Music"^^<http://www.w3.org/2001/XMLSchema#string>                                          | "9"^^<http://www.w3.org/2001/XMLSchema#integer>   |
-| <http://schema.org/VideoGame> | "Educational"^^<http://www.w3.org/2001/XMLSchema#string>                                    | "8"^^<http://www.w3.org/2001/XMLSchema#integer>   |
-| <http://schema.org/VideoGame> | "Mystery"^^<http://www.w3.org/2001/XMLSchema#string>                                        | "8"^^<http://www.w3.org/2001/XMLSchema#integer>   |
-| <http://schema.org/VideoGame> | "Warfare"^^<http://www.w3.org/2001/XMLSchema#string>                                        | "8"^^<http://www.w3.org/2001/XMLSchema#integer>   |
-| <http://schema.org/VideoGame> | "Card & Board Game"^^<http://www.w3.org/2001/XMLSchema#string>                              | "7"^^<http://www.w3.org/2001/XMLSchema#integer>   |
-| <http://schema.org/VideoGame> | "Historical"^^<http://www.w3.org/2001/XMLSchema#string>                                     | "7"^^<http://www.w3.org/2001/XMLSchema#integer>   |
-| <http://schema.org/VideoGame> | "Survival"^^<http://www.w3.org/2001/XMLSchema#string>                                       | "6"^^<http://www.w3.org/2001/XMLSchema#integer>   |
-| <http://schema.org/VideoGame> | "Drama"^^<http://www.w3.org/2001/XMLSchema#string>                                          | "5"^^<http://www.w3.org/2001/XMLSchema#integer>   |
-| <http://schema.org/VideoGame> | "Point-and-click"^^<http://www.w3.org/2001/XMLSchema#string>                                | "5"^^<http://www.w3.org/2001/XMLSchema#integer>   |
-| <http://schema.org/VideoGame> | "Real Time Strategy (RTS)"^^<http://www.w3.org/2001/XMLSchema#string>                       | "3"^^<http://www.w3.org/2001/XMLSchema#integer>   |
-| <http://schema.org/VideoGame> | "Turn-based strategy (TBS)"^^<http://www.w3.org/2001/XMLSchema#string>                      | "3"^^<http://www.w3.org/2001/XMLSchema#integer>   |
-| <http://schema.org/VideoGame> | "4X (explore, expand, exploit, and exterminate)"^^<http://www.w3.org/2001/XMLSchema#string> | "2"^^<http://www.w3.org/2001/XMLSchema#integer>   |
-| <http://schema.org/VideoGame> | "Thriller"^^<http://www.w3.org/2001/XMLSchema#string>                                       | "2"^^<http://www.w3.org/2001/XMLSchema#integer>   |
-| <http://schema.org/VideoGame> | "MOBA"^^<http://www.w3.org/2001/XMLSchema#string>                                           | "1"^^<http://www.w3.org/2001/XMLSchema#integer>   |
-| <http://schema.org/VideoGame> | "Pinball"^^<http://www.w3.org/2001/XMLSchema#string>                                        | "1"^^<http://www.w3.org/2001/XMLSchema#integer>   |
+# Q5 ? q5_genre_counts_by_type
+
+81 ligne(s).
+
+| ?type | ?genreLabel | ?nbOeuvres |
+| --- | --- | --- |
+| &lt;http://schema.org/Movie&gt; | "Action" | "598"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| &lt;http://schema.org/Movie&gt; | "Adventure" | "492"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| &lt;http://schema.org/Movie&gt; | "Animation" | "366"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| &lt;http://schema.org/Movie&gt; | "Science Fiction" | "349"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| &lt;http://schema.org/Movie&gt; | "Drama" | "341"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| &lt;http://schema.org/Movie&gt; | "Fantasy" | "331"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| &lt;http://schema.org/Movie&gt; | "Comedy" | "327"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| &lt;http://schema.org/Movie&gt; | "Thriller" | "271"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| &lt;http://schema.org/Movie&gt; | "Family" | "244"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| &lt;http://schema.org/Movie&gt; | "Horror" | "186"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| &lt;http://schema.org/Movie&gt; | "Crime" | "141"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| &lt;http://schema.org/Movie&gt; | "Romance" | "125"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| &lt;http://schema.org/Movie&gt; | "Mystery" | "101"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| &lt;http://schema.org/Movie&gt; | "History" | "38"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| &lt;http://schema.org/Movie&gt; | "Music" | "35"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| &lt;http://schema.org/Movie&gt; | "War" | "35"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| &lt;http://schema.org/Movie&gt; | "Western" | "12"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| &lt;http://schema.org/Movie&gt; | "Documentary" | "5"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| &lt;http://schema.org/Movie&gt; | "TV Movie" | "3"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| &lt;http://schema.org/TVSeries&gt; | "Animation" | "630"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| &lt;http://schema.org/TVSeries&gt; | "Drama" | "621"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| &lt;http://schema.org/TVSeries&gt; | "Sci-Fi &amp; Fantasy" | "583"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| &lt;http://schema.org/TVSeries&gt; | "Action &amp; Adventure" | "570"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| &lt;http://schema.org/TVSeries&gt; | "Comedy" | "489"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| &lt;http://schema.org/TVSeries&gt; | "Crime" | "199"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| &lt;http://schema.org/TVSeries&gt; | "Mystery" | "180"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| &lt;http://schema.org/TVSeries&gt; | "Kids" | "140"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| &lt;http://schema.org/TVSeries&gt; | "Family" | "130"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| &lt;http://schema.org/TVSeries&gt; | "War &amp; Politics" | "30"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| &lt;http://schema.org/TVSeries&gt; | "Soap" | "23"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| &lt;http://schema.org/TVSeries&gt; | "Reality" | "20"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| &lt;http://schema.org/TVSeries&gt; | "Western" | "12"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| &lt;http://schema.org/TVSeries&gt; | "Talk" | "9"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| &lt;http://schema.org/TVSeries&gt; | "News" | "6"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| &lt;http://schema.org/TVSeries&gt; | "Documentary" | "4"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| &lt;http://schema.org/TVSeries&gt; | "Romance" | "1"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| &lt;http://schema.org/VideoGame&gt; | "Action" | "1688"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| &lt;http://schema.org/VideoGame&gt; | "Adventure" | "1382"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| &lt;http://schema.org/VideoGame&gt; | "Indie" | "905"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| &lt;http://schema.org/VideoGame&gt; | "Simulator" | "739"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| &lt;http://schema.org/VideoGame&gt; | "Role-playing (RPG)" | "715"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| &lt;http://schema.org/VideoGame&gt; | "Fantasy" | "697"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| &lt;http://schema.org/VideoGame&gt; | "Shooter" | "552"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| &lt;http://schema.org/VideoGame&gt; | "Erotic" | "450"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| &lt;http://schema.org/VideoGame&gt; | "Open world" | "436"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| &lt;http://schema.org/VideoGame&gt; | "Strategy" | "408"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| &lt;http://schema.org/VideoGame&gt; | "Science fiction" | "407"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| &lt;http://schema.org/VideoGame&gt; | "Horror" | "402"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| &lt;http://schema.org/VideoGame&gt; | "Puzzle" | "346"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| &lt;http://schema.org/VideoGame&gt; | "Platform" | "327"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| &lt;http://schema.org/VideoGame&gt; | "Comedy" | "284"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| &lt;http://schema.org/VideoGame&gt; | "Sandbox" | "274"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| &lt;http://schema.org/VideoGame&gt; | "Survival" | "269"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| &lt;http://schema.org/VideoGame&gt; | "Visual Novel" | "264"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| &lt;http://schema.org/VideoGame&gt; | "Arcade" | "215"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| &lt;http://schema.org/VideoGame&gt; | "Stealth" | "186"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| &lt;http://schema.org/VideoGame&gt; | "Warfare" | "175"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| &lt;http://schema.org/VideoGame&gt; | "Historical" | "171"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| &lt;http://schema.org/VideoGame&gt; | "Racing" | "167"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| &lt;http://schema.org/VideoGame&gt; | "Hack and slash/Beat 'em up" | "160"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| &lt;http://schema.org/VideoGame&gt; | "Romance" | "152"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| &lt;http://schema.org/VideoGame&gt; | "Sport" | "148"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| &lt;http://schema.org/VideoGame&gt; | "Fighting" | "135"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| &lt;http://schema.org/VideoGame&gt; | "Mystery" | "130"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| &lt;http://schema.org/VideoGame&gt; | "Kids" | "126"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| &lt;http://schema.org/VideoGame&gt; | "Drama" | "119"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| &lt;http://schema.org/VideoGame&gt; | "Tactical" | "118"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| &lt;http://schema.org/VideoGame&gt; | "Turn-based strategy (TBS)" | "105"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| &lt;http://schema.org/VideoGame&gt; | "Point-and-click" | "102"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| &lt;http://schema.org/VideoGame&gt; | "Party" | "84"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| &lt;http://schema.org/VideoGame&gt; | "Real Time Strategy (RTS)" | "81"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| &lt;http://schema.org/VideoGame&gt; | "Thriller" | "66"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| &lt;http://schema.org/VideoGame&gt; | "Non-fiction" | "64"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| &lt;http://schema.org/VideoGame&gt; | "Business" | "45"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| &lt;http://schema.org/VideoGame&gt; | "Card &amp; Board Game" | "39"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| &lt;http://schema.org/VideoGame&gt; | "Music" | "37"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| &lt;http://schema.org/VideoGame&gt; | "Educational" | "32"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| &lt;http://schema.org/VideoGame&gt; | "Quiz/Trivia" | "23"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| &lt;http://schema.org/VideoGame&gt; | "4X (explore, expand, exploit, and exterminate)" | "14"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| &lt;http://schema.org/VideoGame&gt; | "MOBA" | "9"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| &lt;http://schema.org/VideoGame&gt; | "Pinball" | "3"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |

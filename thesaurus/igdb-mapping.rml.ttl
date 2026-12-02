@@ -33,13 +33,7 @@
     ] ;
     rr:predicateObjectMap [
         rr:predicate schema:character ;
-        rr:objectMap [
-            rr:parentTriplesMap <http://example.org/mapping/igdb#Character> ;
-            rr:joinCondition [
-                rr:child "id" ;
-                rr:parent "id"
-            ]
-        ]
+        rr:objectMap [ rr:template "http://example.org/data/igdb/character/{id}" ]
     ] .
 
 <#IGDBTheme> a rr:TriplesMap ;
@@ -115,36 +109,40 @@
     rr:predicateObjectMap [
         rr:predicate schema:name ;
         rr:objectMap [ rml:reference "name" ]
+    ] .
+
+<#IGDBGameFranchiseLink> a rr:TriplesMap ;
+    rml:logicalSource [
+        rml:source "thesaurus/games.xml" ;
+        rml:referenceFormulation ql:XPath ;
+        rml:iterator "/games/game/franchise/id | /games/game/franchises/item"
+    ] ;
+    rr:subjectMap [
+        rr:template "http://example.org/data/igdb/game/{../../id}"
     ] ;
     rr:predicateObjectMap [
         rr:predicate schema:isPartOf ;
         rr:objectMap [
             rr:parentTriplesMap <http://example.org/mapping/igdb#Franchise> ;
             rr:joinCondition [
-                rr:child "franchise/id" ;
+                rr:child "." ;
                 rr:parent "id"
             ]
         ]
+    ] .
+
+<#IGDBGameKeywordLink> a rr:TriplesMap ;
+    rml:logicalSource [
+        rml:source "thesaurus/games.xml" ;
+        rml:referenceFormulation ql:XPath ;
+        rml:iterator "/games/game/keywords/item"
     ] ;
-    rr:predicateObjectMap [
-        rr:predicate schema:isPartOf ;
-        rr:objectMap [
-            rr:parentTriplesMap <http://example.org/mapping/igdb#Franchise> ;
-            rr:joinCondition [
-                rr:child "franchises/item" ;
-                rr:parent "id"
-            ]
-        ]
+    rr:subjectMap [
+        rr:template "http://example.org/data/igdb/game/{../../id}"
     ] ;
     rr:predicateObjectMap [
         rr:predicate schema:keywords ;
-        rr:objectMap [
-            rr:parentTriplesMap <http://example.org/mapping/igdb#Keyword> ;
-            rr:joinCondition [
-                rr:child "keywords/item/id" ;
-                rr:parent "id"
-            ]
-        ]
+        rr:objectMap [ rr:template "http://example.org/data/igdb/keyword/{id}" ]
     ] .
 
 <#IGDBGameThemeLink> a rr:TriplesMap ;

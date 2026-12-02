@@ -15,22 +15,15 @@ from urllib.request import Request, urlopen
 import xml.etree.ElementTree as ET
 
 
-GAME_RELATIONS = (
-    "age_ratings", "alternative_names", "bundles", "collection", "collections",
-    "dlcs", "expanded_games", "expansions",
-    "external_games", "forks", "franchise", "franchises", "game_engines",
-    "game_localizations", "game_modes", "game_status", "game_type",
-    "involved_companies", "keywords", "language_supports", "multiplayer_modes",
-    "parent_game", "platforms", "player_perspectives", "ports", "release_dates",
-    "remakes", "remasters", "similar_games", "standalone_expansions",
-    "version_parent", "websites",
-)
-GAME_EXCLUDED_FIELDS = ("artworks", "checksum", "cover", "executables", "screenshots", "slug", "videos")
-CHARACTER_EXCLUDED_FIELDS = ("checksum", "mug_shot", "slug")
-EXCLUDED_FIELDS = {*GAME_EXCLUDED_FIELDS, *CHARACTER_EXCLUDED_FIELDS, "logo", "platform_logo"}
+CHARACTER_EXCLUDED_FIELDS = {
+    "artworks", "checksum", "cover", "executables", "logo", "mug_shot",
+    "platform_logo", "screenshots", "slug", "videos",
+}
 GAME_FIELDS = (
-    "fields *," + ",".join(f"{relation}.*" for relation in GAME_RELATIONS)
-    + "; exclude " + ",".join(GAME_EXCLUDED_FIELDS) + ";"
+    "fields id,name,genres,themes,franchise.id,franchises,keywords.id,keywords.name,"
+    "summary,storyline,first_release_date,url,game_type.type,"
+    "platforms.name,game_modes.name,player_perspectives.name,"
+    "involved_companies.company.name,involved_companies.developer,involved_companies.publisher;"
 )
 CHARACTER_FIELDS = (
     "fields id,name,akas,country_name,description,games,created_at,updated_at,url,"
@@ -103,7 +96,7 @@ def iter_characters(game_ids, headers):
 
 def remove_excluded_fields(value):
     if isinstance(value, dict):
-        for field in EXCLUDED_FIELDS & value.keys():
+        for field in CHARACTER_EXCLUDED_FIELDS & value.keys():
             del value[field]
         for child in value.values():
             remove_excluded_fields(child)
@@ -141,9 +134,7 @@ def iter_games(query, headers):
             for game_id in batch:
                 if game_id in by_id:
                     exported_ids.add(game_id)
-                    game = by_id[game_id]
-                    remove_excluded_fields(game)
-                    yield game
+                    yield by_id[game_id]
                     if len(exported_ids) == DEFAULT_LIMIT:
                         return
         if len(ranking) < PAGE_SIZE:
