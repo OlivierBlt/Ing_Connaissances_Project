@@ -64,13 +64,13 @@
     rr:predicateObjectMap [
         rr:predicate schema:genre ;
         rr:objectMap [
-            rr:parentTriplesMap <http://example.org/mapping/tmdb#TMDBMovieGenre> ;
+            rr:parentTriplesMap <#TMDBMovieGenre> ;
             rr:joinCondition [
                 rr:child "$.genres.*.id" ;
                 rr:parent "$.id"
             ]
         ]
-    ] ;
+    ];
     rr:predicateObjectMap [
         rr:predicate schema:isPartOf ;
         rr:objectMap [
