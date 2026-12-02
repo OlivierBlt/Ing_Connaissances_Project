@@ -63,14 +63,8 @@
     ] ;
     rr:predicateObjectMap [
         rr:predicate schema:genre ;
-        rr:objectMap [
-            rr:parentTriplesMap <#TMDBMovieGenre> ;
-            rr:joinCondition [
-                rr:child "$.genres.*.id" ;
-                rr:parent "$.id"
-            ]
-        ]
-    ];
+        rr:objectMap [ rr:template "http://example.org/data/tmdb/movie-genre/{$.genres.*}" ]
+    ] ;
     rr:predicateObjectMap [
         rr:predicate schema:isPartOf ;
         rr:objectMap [
@@ -123,13 +117,7 @@
     ] ;
     rr:predicateObjectMap [
         rr:predicate schema:genre ;
-        rr:objectMap [
-            rr:parentTriplesMap <http://example.org/mapping/tmdb#TMDBTVGenre> ;
-            rr:joinCondition [
-                rr:child "$.genres.*.id" ;
-                rr:parent "$.id"
-            ]
-        ]
+        rr:objectMap [ rr:template "http://example.org/data/tmdb/tv-genre/{$.genres.*}" ]
     ] ;
     # Mots-clés des séries : libellés comparés aux mots-clés IGDB dans la requête.
     rr:predicateObjectMap [
