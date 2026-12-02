@@ -1,0 +1,11 @@
+| ?type                                               | ?n                                                 |
+| --------------------------------------------------- | -------------------------------------------------- |
+| <http://schema.org/Person>                          | "7025"^^<http://www.w3.org/2001/XMLSchema#integer> |
+| <http://schema.org/DefinedTerm>                     | "3556"^^<http://www.w3.org/2001/XMLSchema#integer> |
+| <http://schema.org/VideoGame>                       | "3000"^^<http://www.w3.org/2001/XMLSchema#integer> |
+| <http://schema.org/CreativeWorkSeries>              | "2860"^^<http://www.w3.org/2001/XMLSchema#integer> |
+| <http://schema.org/Movie>                           | "1402"^^<http://www.w3.org/2001/XMLSchema#integer> |
+| <http://schema.org/TVSeries>                        | "1359"^^<http://www.w3.org/2001/XMLSchema#integer> |
+| <http://schema.org/Collection>                      | "324"^^<http://www.w3.org/2001/XMLSchema#integer>  |
+| <http://www.w3.org/2004/02/skos/core#Concept>       | "144"^^<http://www.w3.org/2001/XMLSchema#integer>  |
+| <http://www.w3.org/2004/02/skos/core#ConceptScheme> | "1"^^<http://www.w3.org/2001/XMLSchema#integer>    |

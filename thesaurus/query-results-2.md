@@ -1,0 +1,16 @@
+| ?p                                                  | ?n                                                   |
+| --------------------------------------------------- | ---------------------------------------------------- |
+| <http://example.org/data/characterRole>             | "419196"^^<http://www.w3.org/2001/XMLSchema#integer> |
+| <http://schema.org/keywords>                        | "33435"^^<http://www.w3.org/2001/XMLSchema#integer>  |
+| <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>   | "19671"^^<http://www.w3.org/2001/XMLSchema#integer>  |
+| <http://schema.org/name>                            | "19525"^^<http://www.w3.org/2001/XMLSchema#integer>  |
+| <http://schema.org/character>                       | "9725"^^<http://www.w3.org/2001/XMLSchema#integer>   |
+| <http://schema.org/genre>                           | "1930"^^<http://www.w3.org/2001/XMLSchema#integer>   |
+| <http://schema.org/isPartOf>                        | "762"^^<http://www.w3.org/2001/XMLSchema#integer>    |
+| <http://www.w3.org/2004/02/skos/core#prefLabel>     | "145"^^<http://www.w3.org/2001/XMLSchema#integer>    |
+| <http://example.org/data/candidateFranchise>        | "132"^^<http://www.w3.org/2001/XMLSchema#integer>    |
+| <http://www.w3.org/2004/02/skos/core#inScheme>      | "64"^^<http://www.w3.org/2001/XMLSchema#integer>     |
+| <http://www.w3.org/2004/02/skos/core#broader>       | "59"^^<http://www.w3.org/2001/XMLSchema#integer>     |
+| <http://www.w3.org/2004/02/skos/core#closeMatch>    | "40"^^<http://www.w3.org/2001/XMLSchema#integer>     |
+| <http://www.w3.org/2004/02/skos/core#hasTopConcept> | "5"^^<http://www.w3.org/2001/XMLSchema#integer>      |
+| <http://www.w3.org/2004/02/skos/core#topConceptOf>  | "5"^^<http://www.w3.org/2001/XMLSchema#integer>      |

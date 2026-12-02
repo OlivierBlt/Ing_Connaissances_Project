@@ -11,3 +11,4 @@ franchises.xml
 .github
 data.ttl
 __pycache__
+.vscode
