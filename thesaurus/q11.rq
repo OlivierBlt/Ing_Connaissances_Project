@@ -1,0 +1,13 @@
+PREFIX rdf:    <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX schema: <http://schema.org/>
+PREFIX skos:   <http://www.w3.org/2004/02/skos/core#>
+PREFIX ex:     <http://example.org/data/>
+PREFIX t:      <http://example.org/thesaurus/>
+
+SELECT ?type ?nbGenres (COUNT(?w) AS ?nbOeuvres) WHERE {
+  { SELECT ?w ?type (COUNT(?g) AS ?nbGenres) WHERE {
+      VALUES ?type { schema:Movie schema:TVSeries schema:VideoGame }
+      ?w a ?type .
+      OPTIONAL { ?w schema:genre ?g }
+    } GROUP BY ?w ?type }
+} GROUP BY ?type ?nbGenres ORDER BY ?type ?nbGenres

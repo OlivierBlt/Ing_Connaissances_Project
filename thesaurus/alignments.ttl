@@ -82,3 +82,35 @@
 <http://example.org/data/tmdb/tv-genre/80> skos:closeMatch t:crime .                  
 <http://example.org/data/tmdb/tv-genre/10751> skos:closeMatch t:family_and_kids .      
 <http://example.org/data/tmdb/tv-genre/37> skos:closeMatch t:western . 
+# Genres IGDB - Gameplay.
+<http://example.org/data/igdb/genre/5> skos:closeMatch t:shooter .
+<http://example.org/data/igdb/genre/4> skos:closeMatch t:fighting .
+<http://example.org/data/igdb/genre/25> skos:closeMatch t:hack_and_slash .
+<http://example.org/data/igdb/genre/8> skos:closeMatch t:platformer .
+<http://example.org/data/igdb/genre/33> skos:closeMatch t:arcade .
+<http://example.org/data/igdb/genre/30> skos:closeMatch t:pinball .
+<http://example.org/data/igdb/genre/15> skos:closeMatch t:strategy_game .
+<http://example.org/data/igdb/genre/11> skos:closeMatch t:real_time_strategy .
+<http://example.org/data/igdb/genre/16> skos:closeMatch t:turn_based_strategy .
+<http://example.org/data/igdb/genre/24> skos:closeMatch t:tactical .
+<http://example.org/data/igdb/genre/36> skos:closeMatch t:moba .
+<http://example.org/data/igdb/genre/12> skos:closeMatch t:role_playing_game .
+<http://example.org/data/igdb/genre/13> skos:closeMatch t:simulator .
+<http://example.org/data/igdb/genre/14> skos:closeMatch t:sport .
+<http://example.org/data/igdb/genre/10> skos:closeMatch t:racing .
+<http://example.org/data/igdb/genre/9> skos:closeMatch t:puzzle .
+<http://example.org/data/igdb/genre/26> skos:closeMatch t:quiz .
+<http://example.org/data/igdb/genre/35> skos:closeMatch t:card_and_board_game .
+<http://example.org/data/igdb/genre/2> skos:closeMatch t:point_and_click .
+<http://example.org/data/igdb/genre/34> skos:closeMatch t:visual_novel .
+
+# Themes IGDB - Gameplay.
+<http://example.org/data/igdb/theme/41> skos:closeMatch t:four_x .
+<http://example.org/data/igdb/theme/28> skos:closeMatch t:business .
+<http://example.org/data/igdb/theme/40> skos:closeMatch t:party .
+<http://example.org/data/igdb/theme/33> skos:closeMatch t:sandbox .
+<http://example.org/data/igdb/theme/38> skos:closeMatch t:open_world .
+
+# Themes IGDB - Genre et Theme.
+<http://example.org/data/igdb/theme/21> skos:closeMatch t:survival .
+<http://example.org/data/igdb/theme/23> skos:closeMatch t:stealth .
