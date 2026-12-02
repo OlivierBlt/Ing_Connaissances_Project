@@ -117,26 +117,6 @@
         rr:objectMap [ rml:reference "name" ]
     ] ;
     rr:predicateObjectMap [
-        rr:predicate schema:genre ;
-        rr:objectMap [
-            rr:parentTriplesMap <http://example.org/mapping/igdb#IGDBTheme> ;
-            rr:joinCondition [
-                rr:child "themes/item" ;
-                rr:parent "id"
-            ]
-        ]
-    ] ;
-    rr:predicateObjectMap [
-        rr:predicate schema:genre ;
-        rr:objectMap [
-            rr:parentTriplesMap <http://example.org/mapping/igdb#IGDBGenre> ;
-            rr:joinCondition [
-                rr:child "genres/item" ;
-                rr:parent "id"
-            ]
-        ]
-    ] ;
-    rr:predicateObjectMap [
         rr:predicate schema:isPartOf ;
         rr:objectMap [
             rr:parentTriplesMap <http://example.org/mapping/igdb#Franchise> ;
@@ -162,6 +142,46 @@
             rr:parentTriplesMap <http://example.org/mapping/igdb#Keyword> ;
             rr:joinCondition [
                 rr:child "keywords/item/id" ;
+                rr:parent "id"
+            ]
+        ]
+    ] .
+
+<#IGDBGameThemeLink> a rr:TriplesMap ;
+    rml:logicalSource [
+        rml:source "thesaurus/games.xml" ;
+        rml:referenceFormulation ql:XPath ;
+        rml:iterator "/games/game/themes/item"
+    ] ;
+    rr:subjectMap [
+        rr:template "http://example.org/data/igdb/game/{../../id}"
+    ] ;
+    rr:predicateObjectMap [
+        rr:predicate schema:genre ;
+        rr:objectMap [
+            rr:parentTriplesMap <http://example.org/mapping/igdb#IGDBTheme> ;
+            rr:joinCondition [
+                rr:child "." ;
+                rr:parent "id"
+            ]
+        ]
+    ] .
+
+<#IGDBGameGenreLink> a rr:TriplesMap ;
+    rml:logicalSource [
+        rml:source "thesaurus/games.xml" ;
+        rml:referenceFormulation ql:XPath ;
+        rml:iterator "/games/game/genres/item"
+    ] ;
+    rr:subjectMap [
+        rr:template "http://example.org/data/igdb/game/{../../id}"
+    ] ;
+    rr:predicateObjectMap [
+        rr:predicate schema:genre ;
+        rr:objectMap [
+            rr:parentTriplesMap <http://example.org/mapping/igdb#IGDBGenre> ;
+            rr:joinCondition [
+                rr:child "." ;
                 rr:parent "id"
             ]
         ]
