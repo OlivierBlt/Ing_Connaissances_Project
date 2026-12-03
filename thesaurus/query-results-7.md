@@ -1,4 +1,4 @@
-# Q7 ? q7_tmdb_collections_to_igdb_franchises
+# Q7 — q7_tmdb_collections_to_igdb_franchises
 
 132 ligne(s).
 

@@ -1,4 +1,4 @@
-# Q9 ? Personnages de m?me nom dans une franchise commune
+# Q9 — Personnages de même nom dans une franchise commune
 
 100 ligne(s).
 
@@ -31,20 +31,24 @@
 | "Dahlia Gillespie" | "Silent Hill" | "Silent Hill" | &lt;http://schema.org/Movie&gt; |
 | "Dahlia Gillespie" | "Silent Hill" | "Silent Hill: Revelation 3D" | &lt;http://schema.org/Movie&gt; |
 | "Domino" | "Deadpool" | "Deadpool 2" | &lt;http://schema.org/Movie&gt; |
+| "Dr. Smolder Bravestone" | "Jumanji: The Video Game" | "Jumanji: The Next Level" | &lt;http://schema.org/Movie&gt; |
 | "Emperor Palpatine" | "Star Wars: Battlefront" | "Star Wars: The Rise of Skywalker" | &lt;http://schema.org/Movie&gt; |
 | "Ermac" | "Mortal Kombat X" | "Mortal Kombat: Annihilation" | &lt;http://schema.org/Movie&gt; |
+| "Franklin 'Mouse' Finbar" | "Jumanji: The Video Game" | "Jumanji: The Next Level" | &lt;http://schema.org/Movie&gt; |
 | "Galadriel" | "Middle-earth: Shadow of Mordor" | "The Lord of the Rings: The Fellowship of the Ring" | &lt;http://schema.org/Movie&gt; |
 | "Galadriel" | "Middle-earth: Shadow of Mordor" | "The Lord of the Rings: The Return of the King" | &lt;http://schema.org/Movie&gt; |
 | "Galadriel" | "Middle-earth: Shadow of Mordor" | "The Lord of the Rings: The Two Towers" | &lt;http://schema.org/Movie&gt; |
+| "Gandalf" | "The Lord of the Rings: The Battle for Middle-earth" | "The Lord of the Rings: The Fellowship of the Ring" | &lt;http://schema.org/Movie&gt; |
+| "Gandalf" | "The Lord of the Rings: The Battle for Middle-earth" | "The Lord of the Rings: The Return of the King" | &lt;http://schema.org/Movie&gt; |
+| "Gandalf" | "The Lord of the Rings: The Battle for Middle-earth" | "The Lord of the Rings: The Two Towers" | &lt;http://schema.org/Movie&gt; |
+| "Gimli" | "The Lord of the Rings: The Battle for Middle-earth" | "The Lord of the Rings: The Fellowship of the Ring" | &lt;http://schema.org/Movie&gt; |
+| "Gimli" | "The Lord of the Rings: The Battle for Middle-earth" | "The Lord of the Rings: The Return of the King" | &lt;http://schema.org/Movie&gt; |
 | "Gollum" | "Middle-earth: Shadow of Mordor" | "The Lord of the Rings: The Fellowship of the Ring" | &lt;http://schema.org/Movie&gt; |
 | "Gollum" | "Middle-earth: Shadow of Mordor" | "The Lord of the Rings: The Two Towers" | &lt;http://schema.org/Movie&gt; |
+| "Gollum" | "The Lord of the Rings: The Battle for Middle-earth" | "The Lord of the Rings: The Fellowship of the Ring" | &lt;http://schema.org/Movie&gt; |
+| "Gollum" | "The Lord of the Rings: The Battle for Middle-earth" | "The Lord of the Rings: The Two Towers" | &lt;http://schema.org/Movie&gt; |
 | "Harry Osborn" | "Marvel's Spider-Man" | "Spider-Man" | &lt;http://schema.org/Movie&gt; |
 | "Harry Osborn" | "The Amazing Spider-Man 2" | "Spider-Man" | &lt;http://schema.org/Movie&gt; |
-| "Indiana Jones" | "Indiana Jones and the Fate of Atlantis" | "Indiana Jones and the Dial of Destiny" | &lt;http://schema.org/Movie&gt; |
-| "Indiana Jones" | "Indiana Jones and the Fate of Atlantis" | "Indiana Jones and the Kingdom of the Crystal Skull" | &lt;http://schema.org/Movie&gt; |
-| "Indiana Jones" | "Indiana Jones and the Fate of Atlantis" | "Indiana Jones and the Last Crusade" | &lt;http://schema.org/Movie&gt; |
-| "Indiana Jones" | "Indiana Jones and the Fate of Atlantis" | "Indiana Jones and the Temple of Doom" | &lt;http://schema.org/Movie&gt; |
-| "Indiana Jones" | "Indiana Jones and the Fate of Atlantis" | "Raiders of the Lost Ark" | &lt;http://schema.org/Movie&gt; |
 | "J. Jonah Jameson" | "Marvel's Spider-Man" | "Spider-Man" | &lt;http://schema.org/Movie&gt; |
 | "J. Jonah Jameson" | "Marvel's Spider-Man" | "Spider-Man 3" | &lt;http://schema.org/Movie&gt; |
 | "J. Jonah Jameson" | "Spider-Man" | "Spider-Man" | &lt;http://schema.org/Movie&gt; |
@@ -71,8 +75,6 @@
 | "Kitana" | "Mortal Kombat X" | "Mortal Kombat" | &lt;http://schema.org/Movie&gt; |
 | "Kitana" | "Mortal Kombat X" | "Mortal Kombat: Annihilation" | &lt;http://schema.org/Movie&gt; |
 | "Lambert" | "Alien: Isolation" | "Alien" | &lt;http://schema.org/Movie&gt; |
-| "Lara Croft" | "Lara Croft and the Guardian of Light" | "Lara Croft: Tomb Raider" | &lt;http://schema.org/Movie&gt; |
-| "Lara Croft" | "Lara Croft and the Guardian of Light" | "Lara Croft: Tomb Raider - The Cradle of Life" | &lt;http://schema.org/Movie&gt; |
 | "Lara Croft" | "Shadow of the Tomb Raider" | "Lara Croft: Tomb Raider" | &lt;http://schema.org/Movie&gt; |
 | "Lara Croft" | "Shadow of the Tomb Raider" | "Lara Croft: Tomb Raider - The Cradle of Life" | &lt;http://schema.org/Movie&gt; |
 | "Lara Croft" | "Tomb Raider" | "Lara Croft: Tomb Raider" | &lt;http://schema.org/Movie&gt; |
@@ -102,5 +104,3 @@
 | "Mileena" | "Mortal Kombat X" | "Mortal Kombat: Annihilation" | &lt;http://schema.org/Movie&gt; |
 | "Nathan Drake" | "Uncharted 2: Among Thieves" | "Uncharted" | &lt;http://schema.org/Movie&gt; |
 | "Nathan Drake" | "Uncharted 3: Drake's Deception" | "Uncharted" | &lt;http://schema.org/Movie&gt; |
-| "Nathan Drake" | "Uncharted: Drake's Fortune" | "Uncharted" | &lt;http://schema.org/Movie&gt; |
-| "Nemesis" | "Resident Evil 3" | "Resident Evil: Apocalypse" | &lt;http://schema.org/Movie&gt; |

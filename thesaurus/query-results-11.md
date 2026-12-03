@@ -1,4 +1,4 @@
-# Q11 ? q11
+# Q11 — q11
 
 31 ligne(s).
 
@@ -19,18 +19,18 @@
 | &lt;http://schema.org/TVSeries&gt; | "5"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; | "53"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
 | &lt;http://schema.org/TVSeries&gt; | "6"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; | "12"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
 | &lt;http://schema.org/TVSeries&gt; | "7"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; | "1"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
-| &lt;http://schema.org/VideoGame&gt; | "0"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; | "26"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
-| &lt;http://schema.org/VideoGame&gt; | "1"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; | "116"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
-| &lt;http://schema.org/VideoGame&gt; | "2"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; | "387"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
-| &lt;http://schema.org/VideoGame&gt; | "3"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; | "517"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
-| &lt;http://schema.org/VideoGame&gt; | "4"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; | "629"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
-| &lt;http://schema.org/VideoGame&gt; | "5"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; | "477"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
-| &lt;http://schema.org/VideoGame&gt; | "6"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; | "394"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
-| &lt;http://schema.org/VideoGame&gt; | "7"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; | "262"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
-| &lt;http://schema.org/VideoGame&gt; | "8"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; | "100"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| &lt;http://schema.org/VideoGame&gt; | "0"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; | "27"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| &lt;http://schema.org/VideoGame&gt; | "1"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; | "111"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| &lt;http://schema.org/VideoGame&gt; | "2"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; | "412"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| &lt;http://schema.org/VideoGame&gt; | "3"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; | "526"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| &lt;http://schema.org/VideoGame&gt; | "4"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; | "598"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| &lt;http://schema.org/VideoGame&gt; | "5"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; | "479"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| &lt;http://schema.org/VideoGame&gt; | "6"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; | "397"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| &lt;http://schema.org/VideoGame&gt; | "7"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; | "263"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| &lt;http://schema.org/VideoGame&gt; | "8"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; | "101"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
 | &lt;http://schema.org/VideoGame&gt; | "9"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; | "46"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
-| &lt;http://schema.org/VideoGame&gt; | "10"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; | "29"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
-| &lt;http://schema.org/VideoGame&gt; | "11"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; | "10"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| &lt;http://schema.org/VideoGame&gt; | "10"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; | "22"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
+| &lt;http://schema.org/VideoGame&gt; | "11"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; | "11"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
 | &lt;http://schema.org/VideoGame&gt; | "12"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; | "1"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
 | &lt;http://schema.org/VideoGame&gt; | "13"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; | "3"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |
 | &lt;http://schema.org/VideoGame&gt; | "14"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; | "1"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt; |

@@ -1,6 +1,6 @@
-# Q10 ? q10_search_keyword
+# Q10 — q10_search_keyword
 
-149 ligne(s).
+152 ligne(s).
 
 | ?type | ?title | ?keyword |
 | --- | --- | --- |
@@ -82,6 +82,7 @@
 | &lt;http://schema.org/VideoGame&gt; | "Call of Duty: World at War" | "nazi zombies" |
 | &lt;http://schema.org/VideoGame&gt; | "Call of Duty: World at War" | "zombies" |
 | &lt;http://schema.org/VideoGame&gt; | "Cataclysm: Dark Days Ahead" | "zombies" |
+| &lt;http://schema.org/VideoGame&gt; | "Cold Fear" | "zombies" |
 | &lt;http://schema.org/VideoGame&gt; | "CrisisX" | "zombie shooter" |
 | &lt;http://schema.org/VideoGame&gt; | "DayZ" | "zombies" |
 | &lt;http://schema.org/VideoGame&gt; | "Days Gone" | "zombies" |
@@ -91,23 +92,26 @@
 | &lt;http://schema.org/VideoGame&gt; | "Diablo II" | "zombies" |
 | &lt;http://schema.org/VideoGame&gt; | "Dying Light" | "zombie protagonist" |
 | &lt;http://schema.org/VideoGame&gt; | "Dying Light" | "zombies" |
+| &lt;http://schema.org/VideoGame&gt; | "Dying Light: The Beast" | "zombies" |
 | &lt;http://schema.org/VideoGame&gt; | "Earn To Die 3" | "zombies" |
 | &lt;http://schema.org/VideoGame&gt; | "Guns, Gore &amp; Cannoli" | "zombies" |
 | &lt;http://schema.org/VideoGame&gt; | "Half-Life 2" | "zombies" |
+| &lt;http://schema.org/VideoGame&gt; | "Half-Life 2: Episode Two" | "zombies" |
 | &lt;http://schema.org/VideoGame&gt; | "Halo 3" | "zombies" |
 | &lt;http://schema.org/VideoGame&gt; | "Halo 4" | "zombies" |
 | &lt;http://schema.org/VideoGame&gt; | "Halo: Reach" | "zombies" |
-| &lt;http://schema.org/VideoGame&gt; | "Heaven Dust" | "zombies" |
 | &lt;http://schema.org/VideoGame&gt; | "Here Comes the Horde" | "zombies" |
+| &lt;http://schema.org/VideoGame&gt; | "HumanitZ" | "zombies" |
 | &lt;http://schema.org/VideoGame&gt; | "Infection Free Zone" | "zombies" |
-| &lt;http://schema.org/VideoGame&gt; | "Killing Floor 2" | "zombies" |
+| &lt;http://schema.org/VideoGame&gt; | "Killing Floor III" | "zombies" |
+| &lt;http://schema.org/VideoGame&gt; | "Last Day on Earth: Survival" | "zombies" |
 | &lt;http://schema.org/VideoGame&gt; | "Left 4 Dead" | "zombie protagonist" |
 | &lt;http://schema.org/VideoGame&gt; | "Left 4 Dead" | "zombies" |
 | &lt;http://schema.org/VideoGame&gt; | "Left 4 Dead" | "zombie virus" |
-| &lt;http://schema.org/VideoGame&gt; | "Left 4 Dead 2" | "zombie protagonist" |
 | &lt;http://schema.org/VideoGame&gt; | "Left 4 Dead 2" | "zombies" |
-| &lt;http://schema.org/VideoGame&gt; | "Love is Undead" | "zombies" |
+| &lt;http://schema.org/VideoGame&gt; | "Left 4 Dead 2" | "zombie protagonist" |
 | &lt;http://schema.org/VideoGame&gt; | "Love is Undead" | "zombie virus" |
+| &lt;http://schema.org/VideoGame&gt; | "Love is Undead" | "zombies" |
 | &lt;http://schema.org/VideoGame&gt; | "MemeticBox" | "zombies" |
 | &lt;http://schema.org/VideoGame&gt; | "Minecraft" | "zombies" |
 | &lt;http://schema.org/VideoGame&gt; | "Minecraft: Java Edition" | "zombies" |
@@ -122,10 +126,9 @@
 | &lt;http://schema.org/VideoGame&gt; | "Prototype" | "zombie virus" |
 | &lt;http://schema.org/VideoGame&gt; | "Resident Evil" | "zombies" |
 | &lt;http://schema.org/VideoGame&gt; | "Resident Evil" | "zombie virus" |
-| &lt;http://schema.org/VideoGame&gt; | "Resident Evil 0" | "zombies" |
 | &lt;http://schema.org/VideoGame&gt; | "Resident Evil 2" | "zombies" |
-| &lt;http://schema.org/VideoGame&gt; | "Resident Evil 3" | "zombie virus" |
 | &lt;http://schema.org/VideoGame&gt; | "Resident Evil 3" | "zombies" |
+| &lt;http://schema.org/VideoGame&gt; | "Resident Evil 3" | "zombie virus" |
 | &lt;http://schema.org/VideoGame&gt; | "Resident Evil 3: Nemesis" | "zombies" |
 | &lt;http://schema.org/VideoGame&gt; | "Resident Evil 4" | "zombies" |
 | &lt;http://schema.org/VideoGame&gt; | "Resident Evil 4" | "zombie shooter" |
@@ -135,9 +138,8 @@
 | &lt;http://schema.org/VideoGame&gt; | "Resident Evil Requiem" | "zombies" |
 | &lt;http://schema.org/VideoGame&gt; | "Resident Evil Veronica" | "zombies" |
 | &lt;http://schema.org/VideoGame&gt; | "Resident Evil Village" | "zombies" |
-| &lt;http://schema.org/VideoGame&gt; | "Resident Evil: Revelations 2" | "zombies" |
-| &lt;http://schema.org/VideoGame&gt; | "Sailor Zombie: AKB48 Arcade Edition" | "zombie shooter" |
 | &lt;http://schema.org/VideoGame&gt; | "Sailor Zombie: AKB48 Arcade Edition" | "zombies" |
+| &lt;http://schema.org/VideoGame&gt; | "Sailor Zombie: AKB48 Arcade Edition" | "zombie shooter" |
 | &lt;http://schema.org/VideoGame&gt; | "Saints Row: The Third" | "zombies" |
 | &lt;http://schema.org/VideoGame&gt; | "South Park: The Stick of Truth" | "nazi zombies" |
 | &lt;http://schema.org/VideoGame&gt; | "Super Smash Bros. Ultimate" | "zombies" |
@@ -146,10 +148,11 @@
 | &lt;http://schema.org/VideoGame&gt; | "The Last of Us Part I" | "zombies" |
 | &lt;http://schema.org/VideoGame&gt; | "The Last of Us Part II" | "zombies" |
 | &lt;http://schema.org/VideoGame&gt; | "The Walking Dead" | "zombies" |
+| &lt;http://schema.org/VideoGame&gt; | "Unturned" | "zombies" |
 | &lt;http://schema.org/VideoGame&gt; | "Wolfenstein" | "nazi zombies" |
 | &lt;http://schema.org/VideoGame&gt; | "Wolfenstein: The New Order" | "nazi zombies" |
 | &lt;http://schema.org/VideoGame&gt; | "World War Z" | "zombies" |
-| &lt;http://schema.org/VideoGame&gt; | "World War Z: Aftermath" | "zombies" |
 | &lt;http://schema.org/VideoGame&gt; | "Z Route: Redemption" | "zombies" |
+| &lt;http://schema.org/VideoGame&gt; | "Zombie Army 4: Dead War" | "zombies" |
 | &lt;http://schema.org/VideoGame&gt; | "Zombie Diary" | "zombies" |
 | &lt;http://schema.org/VideoGame&gt; | "Zombies Aren't Real" | "zombies" |
