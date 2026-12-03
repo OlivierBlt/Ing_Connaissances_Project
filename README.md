@@ -181,3 +181,70 @@ Each character entry starts with `<id>` and `<name>`. An empty `<name />` indica
 ### Schema 
 
 The schema was created with Canva and you can access by this link : https://canva.link/u2lwrfb3x28ui00
+
+## 4. Competency questions
+
+The 3 questions are about recommendations between video games and movies or tv shows. The queries are in the `thesaurus/` directory. To run them, load `data.ttl`, `thesaurus/thesaurus.ttl`, `thesaurus/alignments.ttl` and `thesaurus/keywords.ttl` in Corese.
+
+All the links between TMDB and IGDB use `skos:closeMatch`:
+
+| Link | TMDB | IGDB |
+| --- | --- | --- |
+| Genre | genre `skos:closeMatch` thesaurus concept | genre or theme `skos:closeMatch` same concept |
+| Keyword | keyword `skos:closeMatch` IGDB keyword | keyword |
+| Franchise | collection `skos:closeMatch` IGDB franchise | franchise |
+
+### Question 1
+
+**I like the Resident Evil games, which movies could I like?**
+
+File: `cq1_resident_evil_films.rq`
+
+The query first gets what describes Resident Evil on the IGDB side: the franchise, the keywords of its games and the thesaurus concepts of their genres. Then it gets the movies linked to the same resources with `skos:closeMatch`, through their collection, keywords or genres.
+
+Each movie gets a score:
+
+| Common point | Points |
+| --- | --- |
+| Same franchise | 10 |
+| Each common genre or keyword | 1 |
+
+The franchise is worth 10 so the movies of the franchise are always first.
+
+| Movie | Common points | Score |
+| --- | --- | --- |
+| Resident Evil: Apocalypse | Resident Evil, Science-Fiction, Action, Horror, martial arts, conspiracy | 15 |
+| Resident Evil | Resident Evil, Science-Fiction, Action, Horror, conspiracy | 14 |
+| Dawn of the Planet of the Apes | Science-Fiction, Action, explosion, anthropomorphism, betrayal, tank, revenge | 7 |
+
+### Question 2
+
+**I like action and adventure video games, which tv shows could be good for me?**
+
+File: `cq2_action_adventure_series.rq`
+
+The query uses the thesaurus group `t:action_and_adventure` and its children (Action, Adventure, Survival, Stealth) with `skos:broader*`. It gets the tv shows with a genre in this group. Then it keeps the keywords of these tv shows that are in the same group in `keywords.ttl` and also in action and adventure games.
+
+The score is the number of different keywords shared with these games.
+
+| Tv show | Keywords | Score |
+| --- | --- | --- |
+| SPY x FAMILY | assassin, espionage, spy | 3 |
+| Naruto | martial arts, ninja | 2 |
+| Black Lagoon | mercenary, pirate | 2 |
+
+### Question 3
+
+**I like horror movies, which video games could I play?**
+
+File: `cq3_horror_films_games.rq`
+
+The query starts from the keywords under `t:horror` in `keywords.ttl` (survival horror, psychological horror, gore, vampire, monster). It gets the horror games with these keywords, and the horror movies with the same keywords on the TMDB side.
+
+The score is the number of horror keywords shared between the game and horror movies. `nbFilmsLies` is the number of horror movies sharing these keywords.
+
+| Game | Keywords | Score |
+| --- | --- | --- |
+| Silent Hill | monster, gore, psychological horror, survival horror | 4 |
+| Alien: Isolation | gore, psychological horror, survival horror | 3 |
+| Resident Evil 4 | gore, psychological horror, survival horror | 3 |

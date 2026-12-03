@@ -1,0 +1,20 @@
+PREFIX schema: <http://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX t: <http://example.org/thesaurus/>
+
+SELECT ?jeu (COUNT(DISTINCT ?motCle) AS ?score)
+       (GROUP_CONCAT(DISTINCT ?motCle; separator=", ") AS ?motsCles)
+       (COUNT(DISTINCT ?m) AS ?nbFilmsLies)
+WHERE {
+  ?igdbKeyword skos:broader t:horror ; skos:prefLabel ?motCle .
+  ?tmdbKeyword skos:closeMatch ?igdbKeyword .
+  ?g schema:keywords ?igdbKeyword ; a schema:VideoGame ; schema:name ?jeu ;
+     schema:genre ?gameGenre .
+  ?gameGenre skos:closeMatch t:horror .
+  ?m schema:keywords ?tmdbKeyword ; a schema:Movie ;
+     schema:genre ?movieGenre .
+  ?movieGenre skos:closeMatch t:horror .
+}
+GROUP BY ?jeu
+ORDER BY DESC(?score) ?jeu
+LIMIT 15

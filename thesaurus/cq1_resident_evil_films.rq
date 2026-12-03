@@ -1,0 +1,23 @@
+PREFIX schema: <http://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX t: <http://example.org/thesaurus/>
+
+SELECT ?film (SUM(?pts) AS ?score) (GROUP_CONCAT(?point; separator=", ") AS ?pointsCommuns)
+WHERE {
+  {
+    SELECT DISTINCT ?x WHERE {
+      { ?x skos:broader t:franchise ; skos:prefLabel "Resident Evil" }
+      UNION
+      { ?f skos:broader t:franchise ; skos:prefLabel "Resident Evil" .
+        ?game schema:isPartOf ?f ;
+              schema:keywords|(schema:genre/skos:closeMatch) ?x }
+    }
+  }
+  ?movie a schema:Movie ; schema:name ?film ;
+         (schema:isPartOf|schema:keywords|schema:genre)/skos:closeMatch ?x .
+  ?x skos:prefLabel ?point .
+  BIND(IF(EXISTS { ?x skos:broader t:franchise }, 10, 1) AS ?pts)
+}
+GROUP BY ?movie ?film
+ORDER BY DESC(?score) ?film
+LIMIT 15
