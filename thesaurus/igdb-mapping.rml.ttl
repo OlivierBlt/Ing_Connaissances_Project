@@ -74,11 +74,20 @@
     ] ;
     rr:subjectMap [
         rr:template "http://example.org/data/igdb/franchise/{id}" ;
-        rr:class schema:CreativeWorkSeries
+        rr:class schema:CreativeWorkSeries, skos:Concept
     ] ;
     rr:predicateObjectMap [
         rr:predicate schema:name ;
         rr:objectMap [ rml:reference "name" ]
+    ] ;
+    # Thésaurus : la franchise est un concept rangé sous la branche Franchise.
+    rr:predicateObjectMap [
+        rr:predicate skos:prefLabel ;
+        rr:objectMap [ rml:reference "name" ]
+    ] ;
+    rr:predicateObjectMap [
+        rr:predicate skos:broader ;
+        rr:objectMap [ rr:constant t:franchise ]
     ] .
 
 <#Keyword> a rr:TriplesMap ;
@@ -183,4 +192,43 @@
                 rr:parent "id"
             ]
         ]
+    ] .
+
+# Sociétés IGDB (développeurs et éditeurs) : concepts rangés sous t:company.
+<#IGDBCompany> a rr:TriplesMap ;
+    rml:logicalSource [
+        rml:source "thesaurus/games.xml" ;
+        rml:referenceFormulation ql:XPath ;
+        rml:iterator "/games/game/involved_companies/item/company"
+    ] ;
+    rr:subjectMap [
+        rr:template "http://example.org/data/igdb/company/{id}" ;
+        rr:class schema:Organization, skos:Concept
+    ] ;
+    rr:predicateObjectMap [
+        rr:predicate schema:name ;
+        rr:objectMap [ rml:reference "name" ]
+    ] ;
+    rr:predicateObjectMap [
+        rr:predicate skos:prefLabel ;
+        rr:objectMap [ rml:reference "name" ]
+    ] ;
+    rr:predicateObjectMap [
+        rr:predicate skos:broader ;
+        rr:objectMap [ rr:constant t:company ]
+    ] .
+
+# Jeu -> sociétés impliquées.
+<#IGDBGameCompanyLink> a rr:TriplesMap ;
+    rml:logicalSource [
+        rml:source "thesaurus/games.xml" ;
+        rml:referenceFormulation ql:XPath ;
+        rml:iterator "/games/game/involved_companies/item"
+    ] ;
+    rr:subjectMap [
+        rr:template "http://example.org/data/igdb/game/{../../id}"
+    ] ;
+    rr:predicateObjectMap [
+        rr:predicate schema:productionCompany ;
+        rr:objectMap [ rr:template "http://example.org/data/igdb/company/{company/id}" ]
     ] .

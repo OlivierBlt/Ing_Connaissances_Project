@@ -5,6 +5,7 @@
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix schema: <http://schema.org/> .
 @prefix ex: <http://example.org/data/> .
+@prefix t: <http://example.org/thesaurus/> .
 
 <#TMDBMovieGenre> a rr:TriplesMap ;
     rml:logicalSource [
@@ -44,13 +45,32 @@
     ] ;
     rr:subjectMap [
         rr:template "http://example.org/data/tmdb/collection/{$.belongs_to_collection.id}" ;
-        rr:class schema:Collection
+        rr:class schema:Collection, skos:Concept
     ] ;
     rr:predicateObjectMap [
         rr:predicate schema:name ;
         rr:objectMap [ rml:reference "$.belongs_to_collection.name" ]
     ] ;
-    # Collections et franchises : nom de collection TMDB = nom de franchise IGDB.
+    rr:predicateObjectMap [
+        rr:predicate skos:prefLabel ;
+        rr:objectMap [ rml:reference "$.belongs_to_collection.name" ]
+    ] ;
+    rr:predicateObjectMap [
+        rr:predicate skos:broader ;
+        rr:objectMap [ rr:constant t:franchise ]
+    ] ;
+    # Alignement SKOS : nom de collection TMDB = nom de franchise IGDB.
+    rr:predicateObjectMap [
+        rr:predicate skos:closeMatch ;
+        rr:objectMap [
+            rr:parentTriplesMap <http://example.org/mapping/igdb#Franchise> ;
+            rr:joinCondition [
+                rr:child "$.belongs_to_collection.name" ;
+                rr:parent "name"
+            ]
+        ]
+    ] ;
+    # Même lien, conservé pour les requêtes q7 et q9.
     rr:predicateObjectMap [
         rr:predicate ex:candidateFranchise ;
         rr:objectMap [
@@ -95,10 +115,15 @@
         rr:predicate ex:characterRole ;
         rr:objectMap [ rml:reference "$.credits.cast.*.character" ]
     ] ;
-    # Mots-clés des films : libellés comparés aux mots-clés IGDB dans la requête.
+    # Mots-clés des films : ressources TMDB (nom porté par schema:name, comme côté IGDB).
     rr:predicateObjectMap [
         rr:predicate schema:keywords ;
-        rr:objectMap [ rml:reference "$.keywords.keywords.*.name" ]
+        rr:objectMap [ rr:template "http://example.org/data/tmdb/keyword/{$.keywords.keywords.*.id}" ]
+    ] ;
+    # Sociétés de production : concepts de la branche Company.
+    rr:predicateObjectMap [
+        rr:predicate schema:productionCompany ;
+        rr:objectMap [ rr:template "http://example.org/data/tmdb/company/{$.production_companies.*}" ]
     ] .
 
 <#TMDBTVGenre> a rr:TriplesMap ;
@@ -149,13 +174,81 @@
         rr:predicate schema:genre ;
         rr:objectMap [ rr:template "http://example.org/data/tmdb/tv-genre/{$.genres.*.id}" ]
     ] ;
-    # Mots-clés des séries : libellés comparés aux mots-clés IGDB dans la requête.
+    # Mots-clés des séries : ressources TMDB (nom porté par schema:name, comme côté IGDB).
     rr:predicateObjectMap [
         rr:predicate schema:keywords ;
-        rr:objectMap [ rml:reference "$.keywords.results.*.name" ]
+        rr:objectMap [ rr:template "http://example.org/data/tmdb/keyword/{$.keywords.results.*.id}" ]
     ] ;
     # Personnages des séries : libellés du casting comparés aux noms IGDB dans la requête.
     rr:predicateObjectMap [
         rr:predicate ex:characterRole ;
         rr:objectMap [ rml:reference "$.aggregate_credits.cast.*.roles.*.character" ]
+    ] .
+
+# Mots-clés TMDB (films puis séries). Leur rangement sous les concepts
+# du thésaurus est fait dans keywords.ttl (5 mots-clés au plus par genre).
+<#TMDBMovieKeyword> a rr:TriplesMap ;
+    rml:logicalSource [
+        rml:source "thesaurus/movie.json" ;
+        rml:referenceFormulation ql:JSONPath ;
+        rml:iterator "$.*.keywords.keywords.*"
+    ] ;
+    rr:subjectMap [
+        rr:template "http://example.org/data/tmdb/keyword/{$.id}" ;
+        rr:class schema:DefinedTerm
+    ] ;
+    rr:predicateObjectMap [
+        rr:predicate schema:name ;
+        rr:objectMap [ rml:reference "$.name" ]
+    ] .
+
+<#TMDBTVKeyword> a rr:TriplesMap ;
+    rml:logicalSource [
+        rml:source "thesaurus/tv.json" ;
+        rml:referenceFormulation ql:JSONPath ;
+        rml:iterator "$.*.keywords.results.*"
+    ] ;
+    rr:subjectMap [
+        rr:template "http://example.org/data/tmdb/keyword/{$.id}" ;
+        rr:class schema:DefinedTerm
+    ] ;
+    rr:predicateObjectMap [
+        rr:predicate schema:name ;
+        rr:objectMap [ rml:reference "$.name" ]
+    ] .
+
+# Sociétés de production TMDB : concepts rangés sous t:company.
+# TMDB ne fournit que le nom : l'IRI est construite à partir du nom.
+<#TMDBCompany> a rr:TriplesMap ;
+    rml:logicalSource [
+        rml:source "thesaurus/movie.json" ;
+        rml:referenceFormulation ql:JSONPath ;
+        rml:iterator "$.*.production_companies.*"
+    ] ;
+    rr:subjectMap [
+        rr:template "http://example.org/data/tmdb/company/{@}" ;
+        rr:class schema:Organization, skos:Concept
+    ] ;
+    rr:predicateObjectMap [
+        rr:predicate schema:name ;
+        rr:objectMap [ rml:reference "@" ]
+    ] ;
+    rr:predicateObjectMap [
+        rr:predicate skos:prefLabel ;
+        rr:objectMap [ rml:reference "@" ]
+    ] ;
+    rr:predicateObjectMap [
+        rr:predicate skos:broader ;
+        rr:objectMap [ rr:constant t:company ]
+    ] ;
+    # Alignement SKOS : même nom de société côté TMDB et côté IGDB.
+    rr:predicateObjectMap [
+        rr:predicate skos:closeMatch ;
+        rr:objectMap [
+            rr:parentTriplesMap <http://example.org/mapping/igdb#IGDBCompany> ;
+            rr:joinCondition [
+                rr:child "@" ;
+                rr:parent "name"
+            ]
+        ]
     ] .
