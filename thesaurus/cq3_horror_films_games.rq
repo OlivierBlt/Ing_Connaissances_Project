@@ -1,20 +1,31 @@
-PREFIX schema: <http://schema.org/>
-PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
-PREFIX t: <http://example.org/thesaurus/>
+prefix schema: <http://schema.org/>
+prefix skos: <http://www.w3.org/2004/02/skos/core#>
+prefix t: <http://example.org/thesaurus/>
 
-SELECT ?jeu (COUNT(DISTINCT ?motCle) AS ?score)
-       (GROUP_CONCAT(DISTINCT ?motCle; separator=", ") AS ?motsCles)
-       (COUNT(DISTINCT ?m) AS ?nbFilmsLies)
+
+SELECT ?jeu (SUM(?pts) AS ?score) (GROUP_CONCAT(?point; separator=", ") AS ?pointsCommuns)
 WHERE {
-  ?igdbKeyword skos:broader t:horror ; skos:prefLabel ?motCle .
-  ?tmdbKeyword skos:closeMatch ?igdbKeyword .
-  ?g schema:keywords ?igdbKeyword ; a schema:VideoGame ; schema:name ?jeu ;
-     schema:genre ?gameGenre .
-  ?gameGenre skos:closeMatch t:horror .
-  ?m schema:keywords ?tmdbKeyword ; a schema:Movie ;
-     schema:genre ?movieGenre .
-  ?movieGenre skos:closeMatch t:horror .
+  {
+    ?concept skos:broader* t:horror;
+      skos:prefLabel ?point.
+    ?gameGenre skos:closeMatch ?concept.
+    ?game schema:genre ?gameGenre; a schema:VideoGame .
+    BIND(1 AS ?pts)
+  }
+  UNION
+  {
+    ?concept skos:broader* t:horror.
+    ?keyword skos:broader ?concept;
+             skos:prefLabel ?point.
+    ?game schema:keywords ?keyword;
+          a schema:VideoGame .
+    BIND(1 AS ?pts)
+  }
+
+
+  ?game schema:name ?jeu .
 }
-GROUP BY ?jeu
+
+GROUP BY ?game ?jeu
 ORDER BY DESC(?score) ?jeu
 LIMIT 15

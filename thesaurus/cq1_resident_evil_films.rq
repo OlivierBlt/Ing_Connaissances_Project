@@ -1,23 +1,42 @@
-PREFIX schema: <http://schema.org/>
-PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
-PREFIX t: <http://example.org/thesaurus/>
+prefix schema: <http://schema.org/>
+prefix skos: <http://www.w3.org/2004/02/skos/core#>
+prefix t: <http://example.org/thesaurus/>
 
 SELECT ?film (SUM(?pts) AS ?score) (GROUP_CONCAT(?point; separator=", ") AS ?pointsCommuns)
 WHERE {
+  ?game a schema:VideoGame;
+    schema:name "Resident Evil Requiem".
+
   {
-    SELECT DISTINCT ?x WHERE {
-      { ?x skos:broader t:franchise ; skos:prefLabel "Resident Evil" }
-      UNION
-      { ?f skos:broader t:franchise ; skos:prefLabel "Resident Evil" .
-        ?game schema:isPartOf ?f ;
-              schema:keywords|(schema:genre/skos:closeMatch) ?x }
-    }
+    ?game schema:isPartOf ?franchise .
+    ?franchise skos:broader t:franchise; skos:prefLabel ?point .
+    ?collection skos:closeMatch ?franchise .
+    ?movie schema:isPartOf ?collection .
+    BIND(10 AS ?pts)
   }
-  ?movie a schema:Movie ; schema:name ?film ;
-         (schema:isPartOf|schema:keywords|schema:genre)/skos:closeMatch ?x .
-  ?x skos:prefLabel ?point .
-  BIND(IF(EXISTS { ?x skos:broader t:franchise }, 10, 1) AS ?pts)
+  UNION
+  {
+    ?game schema:genre ?gameGenre.
+    ?gameGenre skos:closeMatch ?concept.
+    ?concept skos:prefLabel ?point.
+    ?movieGenre skos:closeMatch ?concept.
+    ?movie schema:genre ?movieGenre.
+    BIND(1 AS ?pts)
+  }
+  UNION
+  {
+    ?game schema:keywords ?igdbKeyword .
+    ?igdbKeyword skos:prefLabel ?point.
+    ?tmdbKeyword skos:closeMatch ?igdbKeyword .
+    ?movie schema:keywords ?tmdbKeyword.
+    BIND(1 AS ?pts)
+  }
+
+
+  ?movie a schema:Movie;
+    schema:name ?film.
 }
+
 GROUP BY ?movie ?film
 ORDER BY DESC(?score) ?film
 LIMIT 15

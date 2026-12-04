@@ -7,228 +7,233 @@
 @prefix t: <http://example.org/thesaurus/> .
 @prefix ex: <http://example.org/data/> .
 
-<#Character> a rr:TriplesMap ;
+<#Character> a rr:TriplesMap;
     rml:logicalSource [
-        rml:source "thesaurus/characters.xml" ;
-        rml:referenceFormulation ql:XPath ;
+        rml:source "thesaurus/characters.xml";
+        rml:referenceFormulation ql:XPath;
         rml:iterator "/characters/character"
-    ] ;
+    ];
     rr:subjectMap [
-        rr:template "http://example.org/data/igdb/character/{id}" ;
+        rr:template "http://example.org/data/igdb/character/{id}";
         rr:class schema:Person
-    ] ;
+    ];
     rr:predicateObjectMap [
-        rr:predicate schema:name ;
-        rr:objectMap [ rml:reference "name" ]
-    ] .
+        rr:predicate schema:name;
+        rr:objectMap [ rml:reference "name" ]].
 
-<#IGDBGameCharacter> a rr:TriplesMap ;
+<#IGDBGameCharacter> a rr:TriplesMap;
     rml:logicalSource [
-        rml:source "thesaurus/characters.xml" ;
-        rml:referenceFormulation ql:XPath ;
+        rml:source "thesaurus/characters.xml";
+        rml:referenceFormulation ql:XPath;
         rml:iterator "/characters/character"
-    ] ;
+    ];
     rr:subjectMap [
         rr:template "http://example.org/data/igdb/game/{games/item}"
-    ] ;
+    ];
     rr:predicateObjectMap [
-        rr:predicate schema:character ;
+        rr:predicate schema:character;
         rr:objectMap [ rr:template "http://example.org/data/igdb/character/{id}" ]
-    ] .
+    ].
 
-<#IGDBTheme> a rr:TriplesMap ;
+<#IGDBTheme> a rr:TriplesMap;
     rml:logicalSource [
-        rml:source "thesaurus/themes.xml" ;
-        rml:referenceFormulation ql:XPath ;
-        rml:iterator "/themes/theme" ;
-    ] ;
+        rml:source "thesaurus/themes.xml";
+        rml:referenceFormulation ql:XPath;
+        rml:iterator "/themes/theme";
+    ];
     rr:subjectMap [
-        rr:template "http://example.org/data/igdb/theme/{id}" ;
-        rr:class skos:Concept ;
-    ] ;
+        rr:template "http://example.org/data/igdb/theme/{id}";
+        rr:class skos:Concept;
+    ];
     rr:predicateObjectMap [
-        rr:predicate skos:prefLabel ;
+        rr:predicate skos:prefLabel;
         rr:objectMap [ rml:reference "name" ]
-    ] .
+    ]
+    .
 
-<#IGDBGenre> a rr:TriplesMap ;
+<#IGDBGenre> a rr:TriplesMap;
     rml:logicalSource [
-        rml:source "thesaurus/genres.xml" ;
-        rml:referenceFormulation ql:XPath ;
-        rml:iterator "/genres/genre" ;
-    ] ;
+        rml:source "thesaurus/genres.xml";
+        rml:referenceFormulation ql:XPath;
+        rml:iterator "/genres/genre";
+    ];
     rr:subjectMap [
-        rr:template "http://example.org/data/igdb/genre/{id}" ;
-        rr:class skos:Concept ;
-    ] ;
+        rr:template "http://example.org/data/igdb/genre/{id}";
+        rr:class skos:Concept;
+    ];
     rr:predicateObjectMap [
-        rr:predicate skos:prefLabel ;
+        rr:predicate skos:prefLabel;
         rr:objectMap [ rml:reference "name" ]
-    ] .
+    ]
+    .
 
-<#Franchise> a rr:TriplesMap ;
+<#Franchise> a rr:TriplesMap;
     rml:logicalSource [
-        rml:source "thesaurus/franchises.xml" ;
-        rml:referenceFormulation ql:XPath ;
+        rml:source "thesaurus/franchises.xml";
+        rml:referenceFormulation ql:XPath;
         rml:iterator "/franchises/franchise"
-    ] ;
+    ];
     rr:subjectMap [
-        rr:template "http://example.org/data/igdb/franchise/{id}" ;
+        rr:template "http://example.org/data/igdb/franchise/{id}";
         rr:class schema:CreativeWorkSeries, skos:Concept
-    ] ;
+    ];
     rr:predicateObjectMap [
-        rr:predicate schema:name ;
+        rr:predicate schema:name;
         rr:objectMap [ rml:reference "name" ]
-    ] ;
-    # Thésaurus : la franchise est un concept rangé sous la branche Franchise.
+    ];
     rr:predicateObjectMap [
-        rr:predicate skos:prefLabel ;
+        rr:predicate skos:prefLabel;
         rr:objectMap [ rml:reference "name" ]
-    ] ;
+    ];
     rr:predicateObjectMap [
-        rr:predicate skos:broader ;
+        rr:predicate skos:broader;
         rr:objectMap [ rr:constant t:franchise ]
-    ] .
+    ].
 
-<#Keyword> a rr:TriplesMap ;
+
+<#Keyword> a rr:TriplesMap;
     rml:logicalSource [
-        rml:source "thesaurus/games.xml" ;
-        rml:referenceFormulation ql:XPath ;
+        rml:source "thesaurus/games.xml";
+        rml:referenceFormulation ql:XPath;
         rml:iterator "/games/game/keywords/item"
-    ] ;
+    ];
     rr:subjectMap [
-        rr:template "http://example.org/data/igdb/keyword/{id}" ;
+        rr:template "http://example.org/data/igdb/keyword/{id}";
         rr:class schema:DefinedTerm
-    ] ;
+    ];
     rr:predicateObjectMap [
-        rr:predicate schema:name ;
+        rr:predicate schema:name;
         rr:objectMap [ rml:reference "name" ]
-    ] .
+    ]
+.
 
-<#IGDBGame> a rr:TriplesMap ;
+<#IGDBGame> a rr:TriplesMap;
     rml:logicalSource [
-        rml:source "thesaurus/games.xml" ;
-        rml:referenceFormulation ql:XPath ;
+        rml:source "thesaurus/games.xml";
+        rml:referenceFormulation ql:XPath;
         rml:iterator "/games/game"
-    ] ;
+    ];
     rr:subjectMap [
-        rr:template "http://example.org/data/igdb/game/{id}" ;
+        rr:template "http://example.org/data/igdb/game/{id}";
         rr:class schema:VideoGame
-    ] ;
+    ];
     rr:predicateObjectMap [
-        rr:predicate schema:name ;
+        rr:predicate schema:name;
         rr:objectMap [ rml:reference "name" ]
-    ] .
+    ]
+    .
 
-<#IGDBGameFranchiseLink> a rr:TriplesMap ;
+<#IGDBGameFranchiseLink> a rr:TriplesMap;
     rml:logicalSource [
-        rml:source "thesaurus/games.xml" ;
-        rml:referenceFormulation ql:XPath ;
+        rml:source "thesaurus/games.xml";
+        rml:referenceFormulation ql:XPath;
         rml:iterator "/games/game/franchise/id | /games/game/franchises/item"
-    ] ;
+    ];
     rr:subjectMap [
         rr:template "http://example.org/data/igdb/game/{../../id}"
-    ] ;
+    ];
     rr:predicateObjectMap [
-        rr:predicate schema:isPartOf ;
+        rr:predicate schema:isPartOf;
         rr:objectMap [
-            rr:parentTriplesMap <http://example.org/mapping/igdb#Franchise> ;
+            rr:parentTriplesMap <http://example.org/mapping/igdb#Franchise>;
             rr:joinCondition [
-                rr:child "." ;
+                rr:child ".";
                 rr:parent "id"
             ]
         ]
-    ] .
+    ].
 
-<#IGDBGameKeywordLink> a rr:TriplesMap ;
+<#IGDBGameKeywordLink> a rr:TriplesMap;
     rml:logicalSource [
-        rml:source "thesaurus/games.xml" ;
-        rml:referenceFormulation ql:XPath ;
+        rml:source "thesaurus/games.xml";
+        rml:referenceFormulation ql:XPath;
         rml:iterator "/games/game/keywords/item"
-    ] ;
+    ];
     rr:subjectMap [
         rr:template "http://example.org/data/igdb/game/{../../id}"
-    ] ;
+    ];
     rr:predicateObjectMap [
-        rr:predicate schema:keywords ;
+        rr:predicate schema:keywords;
         rr:objectMap [ rr:template "http://example.org/data/igdb/keyword/{id}" ]
-    ] .
+    ] 
+.
 
-<#IGDBGameThemeLink> a rr:TriplesMap ;
+<#IGDBGameThemeLink> a rr:TriplesMap;
     rml:logicalSource [
-        rml:source "thesaurus/games.xml" ;
-        rml:referenceFormulation ql:XPath ;
+        rml:source "thesaurus/games.xml";
+        rml:referenceFormulation ql:XPath;
         rml:iterator "/games/game/themes/item"
-    ] ;
+    ];
     rr:subjectMap [
         rr:template "http://example.org/data/igdb/game/{../../id}"
-    ] ;
+    ];
     rr:predicateObjectMap [
-        rr:predicate schema:genre ;
+        rr:predicate schema:genre;
         rr:objectMap [
-            rr:parentTriplesMap <http://example.org/mapping/igdb#IGDBTheme> ;
+            rr:parentTriplesMap <http://example.org/mapping/igdb#IGDBTheme>;
             rr:joinCondition [
-                rr:child "." ;
+                rr:child ".";
                 rr:parent "id"
             ]
         ]
-    ] .
+    ].
 
-<#IGDBGameGenreLink> a rr:TriplesMap ;
+<#IGDBGameGenreLink> a rr:TriplesMap;
     rml:logicalSource [
-        rml:source "thesaurus/games.xml" ;
-        rml:referenceFormulation ql:XPath ;
+        rml:source "thesaurus/games.xml";
+        rml:referenceFormulation ql:XPath;
         rml:iterator "/games/game/genres/item"
-    ] ;
+    ];
     rr:subjectMap [
         rr:template "http://example.org/data/igdb/game/{../../id}"
-    ] ;
+    ];
     rr:predicateObjectMap [
-        rr:predicate schema:genre ;
+        rr:predicate schema:genre;
         rr:objectMap [
-            rr:parentTriplesMap <http://example.org/mapping/igdb#IGDBGenre> ;
+            rr:parentTriplesMap <http://example.org/mapping/igdb#IGDBGenre>;
             rr:joinCondition [
-                rr:child "." ;
+                rr:child ".";
                 rr:parent "id"
-            ]
-        ]
-    ] .
+            ]]].
 
-# Sociétés IGDB (développeurs et éditeurs) : concepts rangés sous t:company.
-<#IGDBCompany> a rr:TriplesMap ;
+
+
+
+<#IGDBCompany> a rr:TriplesMap;
     rml:logicalSource [
-        rml:source "thesaurus/games.xml" ;
-        rml:referenceFormulation ql:XPath ;
+        rml:source "thesaurus/games.xml";
+        rml:referenceFormulation ql:XPath;
         rml:iterator "/games/game/involved_companies/item/company"
-    ] ;
+    ];
     rr:subjectMap [
-        rr:template "http://example.org/data/igdb/company/{id}" ;
+        rr:template "http://example.org/data/igdb/company/{id}";
         rr:class schema:Organization, skos:Concept
-    ] ;
+    ];
     rr:predicateObjectMap [
-        rr:predicate schema:name ;
+        rr:predicate schema:name;
         rr:objectMap [ rml:reference "name" ]
-    ] ;
+    ];
     rr:predicateObjectMap [
-        rr:predicate skos:prefLabel ;
+        rr:predicate skos:prefLabel;
         rr:objectMap [ rml:reference "name" ]
-    ] ;
+    ];
     rr:predicateObjectMap [
-        rr:predicate skos:broader ;
+        rr:predicate skos:broader;
         rr:objectMap [ rr:constant t:company ]
-    ] .
+    ]
+    .
 
-# Jeu -> sociétés impliquées.
-<#IGDBGameCompanyLink> a rr:TriplesMap ;
+
+<#IGDBGameCompanyLink> a rr:TriplesMap;
     rml:logicalSource [
-        rml:source "thesaurus/games.xml" ;
-        rml:referenceFormulation ql:XPath ;
+        rml:source "thesaurus/games.xml";
+        rml:referenceFormulation ql:XPath;
         rml:iterator "/games/game/involved_companies/item"
-    ] ;
+    ];
     rr:subjectMap [
         rr:template "http://example.org/data/igdb/game/{../../id}"
-    ] ;
+    ];
     rr:predicateObjectMap [
-        rr:predicate schema:productionCompany ;
+        rr:predicate schema:productionCompany;
         rr:objectMap [ rr:template "http://example.org/data/igdb/company/{company/id}" ]
-    ] .
+    ].

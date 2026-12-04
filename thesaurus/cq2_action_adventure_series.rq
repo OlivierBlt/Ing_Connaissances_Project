@@ -1,21 +1,33 @@
-PREFIX schema: <http://schema.org/>
-PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
-PREFIX t: <http://example.org/thesaurus/>
+prefix schema: <http://schema.org/>
+prefix skos: <http://www.w3.org/2004/02/skos/core#> 
+prefix t: <http://example.org/thesaurus/> 
 
-SELECT ?serie (COUNT(DISTINCT ?motCle) AS ?score)
-       (GROUP_CONCAT(DISTINCT ?motCle; separator=", ") AS ?motsCles)
-       (SAMPLE(?jeu) AS ?exempleJeu)
+
+SELECT ?serie (SUM(?pts) AS ?score) (GROUP_CONCAT(?point; separator=", ") AS ?pointsCommuns)
 WHERE {
-  { SELECT DISTINCT ?concept WHERE { ?concept skos:broader* t:action_and_adventure } }
-  ?serieGenre skos:closeMatch ?concept .
-  ?s schema:genre ?serieGenre ; a schema:TVSeries ; schema:name ?serie .
-  ?s schema:keywords ?tmdbKeyword .
-  ?tmdbKeyword skos:prefLabel ?motCle ; skos:broader ?kwConcept ; skos:closeMatch ?igdbKeyword .
-  ?kwConcept skos:broader t:action_and_adventure .
-  ?g schema:keywords ?igdbKeyword ; a schema:VideoGame ; schema:name ?jeu ; schema:genre ?gameGenre .
-  ?gameGenre skos:closeMatch ?gameConcept .
-  ?gameConcept skos:broader t:action_and_adventure .
+  {
+    ?concept skos:broader* t:action_and_adventure;
+             skos:prefLabel ?point .
+    ?serieGenre skos:closeMatch ?concept .
+    ?tvShow schema:genre ?serieGenre;
+            a schema:TVSeries .
+    BIND(1 AS ?pts)
+  }
+  UNION
+  {
+    ?concept skos:broader* t:action_and_adventure.
+    ?keyword skos:broader ?concept;
+             skos:prefLabel ?point.
+    ?tvShow schema:keywords ?keyword;
+            a schema:TVSeries.
+    BIND(1 AS ?pts)
+  }
+
+  ?tvShow schema:name ?serie.
+
 }
-GROUP BY ?serie
+
+
+GROUP BY ?tvShow ?serie
 ORDER BY DESC(?score) ?serie
 LIMIT 15

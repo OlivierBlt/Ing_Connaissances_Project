@@ -196,11 +196,19 @@ All the links between TMDB and IGDB use `skos:closeMatch`:
 
 ### Question 1
 
-**I like the Resident Evil games, which movies could I like?**
+**I like the last Resident Evil game, which movies could I like?**
 
 File: `cq1_resident_evil_films.rq`
 
-The query first gets what describes Resident Evil on the IGDB side: the franchise, the keywords of its games and the thesaurus concepts of their genres. Then it gets the movies linked to the same resources with `skos:closeMatch`, through their collection, keywords or genres.
+The last Resident Evil game released is Resident Evil Requiem (2026). The query first finds the game by its name. Then there is one block per link, joined with `UNION`:
+
+- franchise: the game franchise, the TMDB collection aligned on it, and the movies of this collection
+- genre: the game genres, their thesaurus concepts, and the movies with a genre aligned on the same concept
+- keyword: the game keywords, the TMDB keywords aligned on them, and the movies with these keywords
+
+Each block gives one row per movie and common point, with its points in `?pts`. The query adds the points of each movie with `SUM`.
+
+The release date is not in the mapping, so the game is selected by its name.
 
 Each movie gets a score:
 
@@ -213,9 +221,9 @@ The franchise is worth 10 so the movies of the franchise are always first.
 
 | Movie | Common points | Score |
 | --- | --- | --- |
-| Resident Evil: Apocalypse | Resident Evil, Science-Fiction, Action, Horror, martial arts, conspiracy | 15 |
-| Resident Evil | Resident Evil, Science-Fiction, Action, Horror, conspiracy | 14 |
-| Dawn of the Planet of the Apes | Science-Fiction, Action, explosion, anthropomorphism, betrayal, tank, revenge | 7 |
+| Resident Evil: Afterlife | Resident Evil, Horror, Action, Adventure | 13 |
+| Resident Evil | Resident Evil, Horror, Action | 12 |
+| Train to Busan | Horror, Action, Adventure, survival horror | 4 |
 
 ### Question 2
 
@@ -223,15 +231,18 @@ The franchise is worth 10 so the movies of the franchise are always first.
 
 File: `cq2_action_adventure_series.rq`
 
-The query uses the thesaurus group `t:action_and_adventure` and its children (Action, Adventure, Survival, Stealth) with `skos:broader*`. It gets the tv shows with a genre in this group. Then it keeps the keywords of these tv shows that are in the same group in `keywords.ttl` and also in action and adventure games.
+The IGDB action and adventure games are aligned on the thesaurus group `t:action_and_adventure`. The query takes this group and its children (Action, Adventure, Survival, Stealth) with `skos:broader*`. Then there is one block per link, joined with `UNION`:
 
-The score is the number of different keywords shared with these games.
+- genre: the tv shows with a genre aligned on one of these concepts
+- keyword: the keywords under these concepts in `keywords.ttl`, and the tv shows with these keywords
 
-| Tv show | Keywords | Score |
+Each common genre or keyword gives 1 point. The query adds the points of each tv show with `SUM`.
+
+| Tv show | Common points | Score |
 | --- | --- | --- |
-| SPY x FAMILY | assassin, espionage, spy | 3 |
-| Naruto | martial arts, ninja | 2 |
-| Black Lagoon | mercenary, pirate | 2 |
+| SPY x FAMILY | Action & Adventure, Adventure, Action, assassin, espionage, spy | 6 |
+| Naruto | Action & Adventure, Adventure, Action, martial arts, ninja | 5 |
+| Black Lagoon | Action & Adventure, Adventure, Action, mercenary, pirate | 5 |
 
 ### Question 3
 
@@ -239,12 +250,15 @@ The score is the number of different keywords shared with these games.
 
 File: `cq3_horror_films_games.rq`
 
-The query starts from the keywords under `t:horror` in `keywords.ttl` (survival horror, psychological horror, gore, vampire, monster). It gets the horror games with these keywords, and the horror movies with the same keywords on the TMDB side.
+It is the same logic as question 2, but for games. The TMDB horror movies are aligned on the thesaurus concept `t:horror`. The query takes this concept with `skos:broader*`. Then there is one block per link, joined with `UNION`:
 
-The score is the number of horror keywords shared between the game and horror movies. `nbFilmsLies` is the number of horror movies sharing these keywords.
+- genre: the games with a genre or theme aligned on `t:horror`
+- keyword: the keywords under `t:horror` in `keywords.ttl` (survival horror, psychological horror, gore, vampire, monster), and the games with these keywords
 
-| Game | Keywords | Score |
+Each common genre or keyword gives 1 point. The query adds the points of each game with `SUM`.
+
+| Game | Common points | Score |
 | --- | --- | --- |
-| Silent Hill | monster, gore, psychological horror, survival horror | 4 |
-| Alien: Isolation | gore, psychological horror, survival horror | 3 |
-| Resident Evil 4 | gore, psychological horror, survival horror | 3 |
+| Silent Hill | Horror, monster, survival horror, psychological horror, gore | 5 |
+| Alien: Isolation | Horror, survival horror, psychological horror, gore | 4 |
+| Resident Evil 4 | Horror, survival horror, psychological horror, gore | 4 |
