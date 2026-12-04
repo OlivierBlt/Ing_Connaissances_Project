@@ -1,251 +1,251 @@
-@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
-@prefix t: <http://example.org/thesaurus/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#>.
+@prefix t: <http://example.org/thesaurus/>.
 
 #Concept t:action
-<http://example.org/data/igdb/keyword/61> a skos:Concept;skos:prefLabel "martial arts";skos:broader t:action .
+<http://example.org/data/igdb/keyword/61> a skos:Concept;skos:prefLabel "martial arts";skos:broader t:action.
 <http://example.org/data/tmdb/keyword/779> a skos:Concept;skos:prefLabel "martial arts";skos:broader t:action;
-    skos:closeMatch <http://example.org/data/igdb/keyword/61> .
-<http://example.org/data/igdb/keyword/5323> a skos:Concept;skos:prefLabel "mercenary";skos:broader t:action .
+    skos:closeMatch <http://example.org/data/igdb/keyword/61>.
+<http://example.org/data/igdb/keyword/5323> a skos:Concept;skos:prefLabel "mercenary";skos:broader t:action.
 <http://example.org/data/tmdb/keyword/3070> a skos:Concept;skos:prefLabel "mercenary";skos:broader t:action;
-    skos:closeMatch <http://example.org/data/igdb/keyword/5323> .
-<http://example.org/data/igdb/keyword/3831> a skos:Concept;skos:prefLabel "explosion";skos:broader t:action .
+    skos:closeMatch <http://example.org/data/igdb/keyword/5323>.
+<http://example.org/data/igdb/keyword/3831> a skos:Concept;skos:prefLabel "explosion";skos:broader t:action.
 <http://example.org/data/tmdb/keyword/14601> a skos:Concept;skos:prefLabel "explosion";skos:broader t:action;
-    skos:closeMatch <http://example.org/data/igdb/keyword/3831> .
-<http://example.org/data/igdb/keyword/164> a skos:Concept;skos:prefLabel "ninja";skos:broader t:action .
+    skos:closeMatch <http://example.org/data/igdb/keyword/3831>.
+<http://example.org/data/igdb/keyword/164> a skos:Concept;skos:prefLabel "ninja";skos:broader t:action.
 <http://example.org/data/tmdb/keyword/10278> a skos:Concept;skos:prefLabel "ninja";skos:broader t:action;
-    skos:closeMatch <http://example.org/data/igdb/keyword/164> .
+    skos:closeMatch <http://example.org/data/igdb/keyword/164>.
 
 #Concept t:adventure
-<http://example.org/data/igdb/keyword/72> a skos:Concept;skos:prefLabel "exploration";skos:broader t:adventure .
+<http://example.org/data/igdb/keyword/72> a skos:Concept;skos:prefLabel "exploration";skos:broader t:adventure.
 <http://example.org/data/tmdb/keyword/4759> a skos:Concept;skos:prefLabel "exploration";skos:broader t:adventure;
-    skos:closeMatch <http://example.org/data/igdb/keyword/72> .
-<http://example.org/data/igdb/keyword/1190> a skos:Concept;skos:prefLabel "treasure hunt";skos:broader t:adventure .
+    skos:closeMatch <http://example.org/data/igdb/keyword/72>.
+<http://example.org/data/igdb/keyword/1190> a skos:Concept;skos:prefLabel "treasure hunt";skos:broader t:adventure.
 <http://example.org/data/tmdb/keyword/6956> a skos:Concept;skos:prefLabel "treasure hunt";skos:broader t:adventure;
-    skos:closeMatch <http://example.org/data/igdb/keyword/1190> .
-<http://example.org/data/igdb/keyword/47368> a skos:Concept;skos:prefLabel "quest";skos:broader t:adventure .
+    skos:closeMatch <http://example.org/data/igdb/keyword/1190>.
+<http://example.org/data/igdb/keyword/47368> a skos:Concept;skos:prefLabel "quest";skos:broader t:adventure.
 <http://example.org/data/tmdb/keyword/207372> a skos:Concept;skos:prefLabel "quest";skos:broader t:adventure;
-    skos:closeMatch <http://example.org/data/igdb/keyword/47368> .
-<http://example.org/data/igdb/keyword/44945> a skos:Concept;skos:prefLabel "pirate";skos:broader t:adventure .
+    skos:closeMatch <http://example.org/data/igdb/keyword/47368>.
+<http://example.org/data/igdb/keyword/44945> a skos:Concept;skos:prefLabel "pirate";skos:broader t:adventure.
 <http://example.org/data/tmdb/keyword/12988> a skos:Concept;skos:prefLabel "pirate";skos:broader t:adventure;
-    skos:closeMatch <http://example.org/data/igdb/keyword/44945> .
-<http://example.org/data/igdb/keyword/1536> a skos:Concept;skos:prefLabel "jungle";skos:broader t:adventure .
+    skos:closeMatch <http://example.org/data/igdb/keyword/44945>.
+<http://example.org/data/igdb/keyword/1536> a skos:Concept;skos:prefLabel "jungle";skos:broader t:adventure.
 <http://example.org/data/tmdb/keyword/10787> a skos:Concept;skos:prefLabel "jungle";skos:broader t:adventure;
-    skos:closeMatch <http://example.org/data/igdb/keyword/1536> .
+    skos:closeMatch <http://example.org/data/igdb/keyword/1536>.
 
 #Concept t:survival
-<http://example.org/data/igdb/keyword/69> a skos:Concept;skos:prefLabel "post-apocalyptic";skos:broader t:survival .
+<http://example.org/data/igdb/keyword/69> a skos:Concept;skos:prefLabel "post-apocalyptic";skos:broader t:survival.
 <http://example.org/data/tmdb/keyword/359337> a skos:Concept;skos:prefLabel "post-apocalyptic";skos:broader t:survival;
-    skos:closeMatch <http://example.org/data/igdb/keyword/69> .
-<http://example.org/data/igdb/keyword/1317> a skos:Concept;skos:prefLabel "apocalypse";skos:broader t:survival .
+    skos:closeMatch <http://example.org/data/igdb/keyword/69>.
+<http://example.org/data/igdb/keyword/1317> a skos:Concept;skos:prefLabel "apocalypse";skos:broader t:survival.
 <http://example.org/data/tmdb/keyword/12332> a skos:Concept;skos:prefLabel "apocalypse";skos:broader t:survival;
-    skos:closeMatch <http://example.org/data/igdb/keyword/1317> .
-<http://example.org/data/igdb/keyword/28274> a skos:Concept;skos:prefLabel "zombie apocalypse";skos:broader t:survival .
+    skos:closeMatch <http://example.org/data/igdb/keyword/1317>.
+<http://example.org/data/igdb/keyword/28274> a skos:Concept;skos:prefLabel "zombie apocalypse";skos:broader t:survival.
 <http://example.org/data/tmdb/keyword/186565> a skos:Concept;skos:prefLabel "zombie apocalypse";skos:broader t:survival;
-    skos:closeMatch <http://example.org/data/igdb/keyword/28274> .
-<http://example.org/data/igdb/keyword/510> a skos:Concept;skos:prefLabel "crafting";skos:broader t:survival .
+    skos:closeMatch <http://example.org/data/igdb/keyword/28274>.
+<http://example.org/data/igdb/keyword/510> a skos:Concept;skos:prefLabel "crafting";skos:broader t:survival.
 <http://example.org/data/tmdb/keyword/219967> a skos:Concept;skos:prefLabel "crafting";skos:broader t:survival;
-    skos:closeMatch <http://example.org/data/igdb/keyword/510> .
+    skos:closeMatch <http://example.org/data/igdb/keyword/510>.
 
 #Concept t:stealth
-<http://example.org/data/igdb/keyword/22> a skos:Concept;skos:prefLabel "assassin";skos:broader t:stealth .
+<http://example.org/data/igdb/keyword/22> a skos:Concept;skos:prefLabel "assassin";skos:broader t:stealth.
 <http://example.org/data/tmdb/keyword/782> a skos:Concept;skos:prefLabel "assassin";skos:broader t:stealth;
-    skos:closeMatch <http://example.org/data/igdb/keyword/22> .
-<http://example.org/data/igdb/keyword/1219> a skos:Concept;skos:prefLabel "espionage";skos:broader t:stealth .
+    skos:closeMatch <http://example.org/data/igdb/keyword/22>.
+<http://example.org/data/igdb/keyword/1219> a skos:Concept;skos:prefLabel "espionage";skos:broader t:stealth.
 <http://example.org/data/tmdb/keyword/5265> a skos:Concept;skos:prefLabel "espionage";skos:broader t:stealth;
-    skos:closeMatch <http://example.org/data/igdb/keyword/1219> .
-<http://example.org/data/igdb/keyword/40> a skos:Concept;skos:prefLabel "spy";skos:broader t:stealth .
+    skos:closeMatch <http://example.org/data/igdb/keyword/1219>.
+<http://example.org/data/igdb/keyword/40> a skos:Concept;skos:prefLabel "spy";skos:broader t:stealth.
 <http://example.org/data/tmdb/keyword/470> a skos:Concept;skos:prefLabel "spy";skos:broader t:stealth;
-    skos:closeMatch <http://example.org/data/igdb/keyword/40> .
+    skos:closeMatch <http://example.org/data/igdb/keyword/40>.
 
 #Concept  t:science_fiction
-<http://example.org/data/igdb/keyword/43960> a skos:Concept;skos:prefLabel "alien";skos:broader t:science_fiction .
+<http://example.org/data/igdb/keyword/43960> a skos:Concept;skos:prefLabel "alien";skos:broader t:science_fiction.
 <http://example.org/data/tmdb/keyword/9951> a skos:Concept;skos:prefLabel "alien";skos:broader t:science_fiction;
-    skos:closeMatch <http://example.org/data/igdb/keyword/43960> .
-<http://example.org/data/igdb/keyword/170> a skos:Concept;skos:prefLabel "time travel";skos:broader t:science_fiction .
+    skos:closeMatch <http://example.org/data/igdb/keyword/43960>.
+<http://example.org/data/igdb/keyword/170> a skos:Concept;skos:prefLabel "time travel";skos:broader t:science_fiction.
 <http://example.org/data/tmdb/keyword/4379> a skos:Concept;skos:prefLabel "time travel";skos:broader t:science_fiction;
-    skos:closeMatch <http://example.org/data/igdb/keyword/170> .
-<http://example.org/data/igdb/keyword/974> a skos:Concept;skos:prefLabel "space";skos:broader t:science_fiction .
+    skos:closeMatch <http://example.org/data/igdb/keyword/170>.
+<http://example.org/data/igdb/keyword/974> a skos:Concept;skos:prefLabel "space";skos:broader t:science_fiction.
 <http://example.org/data/tmdb/keyword/9882> a skos:Concept;skos:prefLabel "space";skos:broader t:science_fiction;
-    skos:closeMatch <http://example.org/data/igdb/keyword/974> .
-<http://example.org/data/igdb/keyword/575> a skos:Concept;skos:prefLabel "robots";skos:broader t:science_fiction .
+    skos:closeMatch <http://example.org/data/igdb/keyword/974>.
+<http://example.org/data/igdb/keyword/575> a skos:Concept;skos:prefLabel "robots";skos:broader t:science_fiction.
 <http://example.org/data/tmdb/keyword/287271> a skos:Concept;skos:prefLabel "robots";skos:broader t:science_fiction;
-    skos:closeMatch <http://example.org/data/igdb/keyword/575> .
-<http://example.org/data/igdb/keyword/103> a skos:Concept;skos:prefLabel "cyberpunk";skos:broader t:science_fiction .
+    skos:closeMatch <http://example.org/data/igdb/keyword/575>.
+<http://example.org/data/igdb/keyword/103> a skos:Concept;skos:prefLabel "cyberpunk";skos:broader t:science_fiction.
 <http://example.org/data/tmdb/keyword/12190> a skos:Concept;skos:prefLabel "cyberpunk";skos:broader t:science_fiction;
-    skos:closeMatch <http://example.org/data/igdb/keyword/103> .
+    skos:closeMatch <http://example.org/data/igdb/keyword/103>.
 
 #Concept  t:fantasy
-<http://example.org/data/igdb/keyword/226> a skos:Concept;skos:prefLabel "magic";skos:broader t:fantasy .
+<http://example.org/data/igdb/keyword/226> a skos:Concept;skos:prefLabel "magic";skos:broader t:fantasy.
 <http://example.org/data/tmdb/keyword/2343> a skos:Concept;skos:prefLabel "magic";skos:broader t:fantasy;
-    skos:closeMatch <http://example.org/data/igdb/keyword/226> .
-<http://example.org/data/igdb/keyword/537> a skos:Concept;skos:prefLabel "dark fantasy";skos:broader t:fantasy .
+    skos:closeMatch <http://example.org/data/igdb/keyword/226>.
+<http://example.org/data/igdb/keyword/537> a skos:Concept;skos:prefLabel "dark fantasy";skos:broader t:fantasy.
 <http://example.org/data/tmdb/keyword/177895> a skos:Concept;skos:prefLabel "dark fantasy";skos:broader t:fantasy;
-    skos:closeMatch <http://example.org/data/igdb/keyword/537> .
-<http://example.org/data/igdb/keyword/175> a skos:Concept;skos:prefLabel "demon";skos:broader t:fantasy .
+    skos:closeMatch <http://example.org/data/igdb/keyword/537>.
+<http://example.org/data/igdb/keyword/175> a skos:Concept;skos:prefLabel "demon";skos:broader t:fantasy.
 <http://example.org/data/tmdb/keyword/15001> a skos:Concept;skos:prefLabel "demon";skos:broader t:fantasy;
-    skos:closeMatch <http://example.org/data/igdb/keyword/175> .
-<http://example.org/data/igdb/keyword/1065> a skos:Concept;skos:prefLabel "dragon";skos:broader t:fantasy .
+    skos:closeMatch <http://example.org/data/igdb/keyword/175>.
+<http://example.org/data/igdb/keyword/1065> a skos:Concept;skos:prefLabel "dragon";skos:broader t:fantasy.
 <http://example.org/data/tmdb/keyword/12554> a skos:Concept;skos:prefLabel "dragon";skos:broader t:fantasy;
-    skos:closeMatch <http://example.org/data/igdb/keyword/1065> .
+    skos:closeMatch <http://example.org/data/igdb/keyword/1065>.
 
 #Concept  t:horror
-<http://example.org/data/igdb/keyword/1836> a skos:Concept;skos:prefLabel "survival horror";skos:broader t:horror .
+<http://example.org/data/igdb/keyword/1836> a skos:Concept;skos:prefLabel "survival horror";skos:broader t:horror.
 <http://example.org/data/tmdb/keyword/50009> a skos:Concept;skos:prefLabel "survival horror";skos:broader t:horror;
     skos:closeMatch <http://example.org/data/igdb/keyword/1836>.
-<http://example.org/data/igdb/keyword/131> a skos:Concept;skos:prefLabel "psychological horror";skos:broader t:horror .
+<http://example.org/data/igdb/keyword/131> a skos:Concept;skos:prefLabel "psychological horror";skos:broader t:horror.
 <http://example.org/data/tmdb/keyword/295907> a skos:Concept;skos:prefLabel "psychological horror";skos:broader t:horror;
     skos:closeMatch <http://example.org/data/igdb/keyword/131>.
-<http://example.org/data/igdb/keyword/1308> a skos:Concept;skos:prefLabel "gore";skos:broader t:horror .
+<http://example.org/data/igdb/keyword/1308> a skos:Concept;skos:prefLabel "gore";skos:broader t:horror.
 <http://example.org/data/tmdb/keyword/10292> a skos:Concept;skos:prefLabel "gore";skos:broader t:horror;
     skos:closeMatch <http://example.org/data/igdb/keyword/1308>.
-<http://example.org/data/igdb/keyword/211> a skos:Concept;skos:prefLabel "vampire";skos:broader t:horror .
+<http://example.org/data/igdb/keyword/211> a skos:Concept;skos:prefLabel "vampire";skos:broader t:horror.
 <http://example.org/data/tmdb/keyword/3133> a skos:Concept;skos:prefLabel "vampire";skos:broader t:horror;
     skos:closeMatch <http://example.org/data/igdb/keyword/211>.
-<http://example.org/data/igdb/keyword/42663> a skos:Concept;skos:prefLabel "monster";skos:broader t:horror .
+<http://example.org/data/igdb/keyword/42663> a skos:Concept;skos:prefLabel "monster";skos:broader t:horror.
 <http://example.org/data/tmdb/keyword/1299> a skos:Concept;skos:prefLabel "monster";skos:broader t:horror;
     skos:closeMatch <http://example.org/data/igdb/keyword/42663>.
 
 #Concept  t:thriller
-<http://example.org/data/igdb/keyword/1675> a skos:Concept;skos:prefLabel "revenge";skos:broader t:thriller .
+<http://example.org/data/igdb/keyword/1675> a skos:Concept;skos:prefLabel "revenge";skos:broader t:thriller.
 <http://example.org/data/tmdb/keyword/9748> a skos:Concept;skos:prefLabel "revenge";skos:broader t:thriller;
-    skos:closeMatch <http://example.org/data/igdb/keyword/1675> .
-<http://example.org/data/igdb/keyword/1638> a skos:Concept;skos:prefLabel "conspiracy";skos:broader t:thriller .
+    skos:closeMatch <http://example.org/data/igdb/keyword/1675>.
+<http://example.org/data/igdb/keyword/1638> a skos:Concept;skos:prefLabel "conspiracy";skos:broader t:thriller.
 <http://example.org/data/tmdb/keyword/10410> a skos:Concept;skos:prefLabel "conspiracy";skos:broader t:thriller;
-    skos:closeMatch <http://example.org/data/igdb/keyword/1638> .
-<http://example.org/data/igdb/keyword/6539> a skos:Concept;skos:prefLabel "kidnapping";skos:broader t:thriller .
+    skos:closeMatch <http://example.org/data/igdb/keyword/1638>.
+<http://example.org/data/igdb/keyword/6539> a skos:Concept;skos:prefLabel "kidnapping";skos:broader t:thriller.
 <http://example.org/data/tmdb/keyword/1930> a skos:Concept;skos:prefLabel "kidnapping";skos:broader t:thriller;
-    skos:closeMatch <http://example.org/data/igdb/keyword/6539> .
-<http://example.org/data/igdb/keyword/134> a skos:Concept;skos:prefLabel "psychological thriller";skos:broader t:thriller .
+    skos:closeMatch <http://example.org/data/igdb/keyword/6539>.
+<http://example.org/data/igdb/keyword/134> a skos:Concept;skos:prefLabel "psychological thriller";skos:broader t:thriller.
 <http://example.org/data/tmdb/keyword/12565> a skos:Concept;skos:prefLabel "psychological thriller";skos:broader t:thriller;
-    skos:closeMatch <http://example.org/data/igdb/keyword/134> .
+    skos:closeMatch <http://example.org/data/igdb/keyword/134>.
 
 #Concept  t:mystery
-<http://example.org/data/igdb/keyword/215> a skos:Concept;skos:prefLabel "detective";skos:broader t:mystery .
+<http://example.org/data/igdb/keyword/215> a skos:Concept;skos:prefLabel "detective";skos:broader t:mystery.
 <http://example.org/data/tmdb/keyword/703> a skos:Concept;skos:prefLabel "detective";skos:broader t:mystery;
-    skos:closeMatch <http://example.org/data/igdb/keyword/215> .
-<http://example.org/data/igdb/keyword/225> a skos:Concept;skos:prefLabel "investigation";skos:broader t:mystery .
+    skos:closeMatch <http://example.org/data/igdb/keyword/215>.
+<http://example.org/data/igdb/keyword/225> a skos:Concept;skos:prefLabel "investigation";skos:broader t:mystery.
 <http://example.org/data/tmdb/keyword/5340> a skos:Concept;skos:prefLabel "investigation";skos:broader t:mystery;
-    skos:closeMatch <http://example.org/data/igdb/keyword/225> .
-<http://example.org/data/igdb/keyword/1438> a skos:Concept;skos:prefLabel "murder mystery";skos:broader t:mystery .
+    skos:closeMatch <http://example.org/data/igdb/keyword/225>.
+<http://example.org/data/igdb/keyword/1438> a skos:Concept;skos:prefLabel "murder mystery";skos:broader t:mystery.
 <http://example.org/data/tmdb/keyword/207046> a skos:Concept;skos:prefLabel "murder mystery";skos:broader t:mystery;
-    skos:closeMatch <http://example.org/data/igdb/keyword/1438> .
-<http://example.org/data/igdb/keyword/1105> a skos:Concept;skos:prefLabel "supernatural";skos:broader t:mystery .
+    skos:closeMatch <http://example.org/data/igdb/keyword/1438>.
+<http://example.org/data/igdb/keyword/1105> a skos:Concept;skos:prefLabel "supernatural";skos:broader t:mystery.
 <http://example.org/data/tmdb/keyword/6152> a skos:Concept;skos:prefLabel "supernatural";skos:broader t:mystery;
     skos:closeMatch <http://example.org/data/igdb/keyword/1105> 
-    .
+.
 
 #Concept  t:crime
-<http://example.org/data/igdb/keyword/284> a skos:Concept;skos:prefLabel "organized crime";skos:broader t:crime .
+<http://example.org/data/igdb/keyword/284> a skos:Concept;skos:prefLabel "organized crime";skos:broader t:crime.
 <http://example.org/data/tmdb/keyword/10291> a skos:Concept;skos:prefLabel "organized crime";skos:broader t:crime;
     skos:closeMatch <http://example.org/data/igdb/keyword/284>.
-<http://example.org/data/igdb/keyword/221> a skos:Concept;skos:prefLabel "murder";skos:broader t:crime .
+<http://example.org/data/igdb/keyword/221> a skos:Concept;skos:prefLabel "murder";skos:broader t:crime.
 <http://example.org/data/tmdb/keyword/9826> a skos:Concept;skos:prefLabel "murder";skos:broader t:crime;
     skos:closeMatch <http://example.org/data/igdb/keyword/221>.
-<http://example.org/data/igdb/keyword/427> a skos:Concept;skos:prefLabel "police";skos:broader t:crime .
+<http://example.org/data/igdb/keyword/427> a skos:Concept;skos:prefLabel "police";skos:broader t:crime.
 <http://example.org/data/tmdb/keyword/6149> a skos:Concept;skos:prefLabel "police";skos:broader t:crime;
     skos:closeMatch <http://example.org/data/igdb/keyword/427>.
-<http://example.org/data/igdb/keyword/1560> a skos:Concept;skos:prefLabel "gangster";skos:broader t:crime .
+<http://example.org/data/igdb/keyword/1560> a skos:Concept;skos:prefLabel "gangster";skos:broader t:crime.
 <http://example.org/data/tmdb/keyword/3149> a skos:Concept;skos:prefLabel "gangster";skos:broader t:crime;
     skos:closeMatch <http://example.org/data/igdb/keyword/1560> 
-    .
-<http://example.org/data/igdb/keyword/243> a skos:Concept;skos:prefLabel "heist";skos:broader t:crime .
+.
+<http://example.org/data/igdb/keyword/243> a skos:Concept;skos:prefLabel "heist";skos:broader t:crime.
 <http://example.org/data/tmdb/keyword/10051> a skos:Concept;skos:prefLabel "heist";skos:broader t:crime;
     skos:closeMatch <http://example.org/data/igdb/keyword/243>.
 
 #Concept  t:drama
-<http://example.org/data/igdb/keyword/5329> a skos:Concept;skos:prefLabel "coming of age";skos:broader t:drama .
+<http://example.org/data/igdb/keyword/5329> a skos:Concept;skos:prefLabel "coming of age";skos:broader t:drama.
 <http://example.org/data/tmdb/keyword/10683> a skos:Concept;skos:prefLabel "coming of age";skos:broader t:drama;
     skos:closeMatch <http://example.org/data/igdb/keyword/5329>.
-<http://example.org/data/igdb/keyword/4998> a skos:Concept;skos:prefLabel "betrayal";skos:broader t:drama .
+<http://example.org/data/igdb/keyword/4998> a skos:Concept;skos:prefLabel "betrayal";skos:broader t:drama.
 <http://example.org/data/tmdb/keyword/10085> a skos:Concept;skos:prefLabel "betrayal";skos:broader t:drama;
     skos:closeMatch <http://example.org/data/igdb/keyword/4998>.
-<http://example.org/data/igdb/keyword/1504> a skos:Concept;skos:prefLabel "high school";skos:broader t:drama .
+<http://example.org/data/igdb/keyword/1504> a skos:Concept;skos:prefLabel "high school";skos:broader t:drama.
 <http://example.org/data/tmdb/keyword/6270> a skos:Concept;skos:prefLabel "high school";skos:broader t:drama;
-    skos:closeMatch <http://example.org/data/igdb/keyword/1504> .
+    skos:closeMatch <http://example.org/data/igdb/keyword/1504>.
 
 #Concept  t:comedy
-<http://example.org/data/igdb/keyword/413> a skos:Concept;skos:prefLabel "parody";skos:broader t:comedy .
+<http://example.org/data/igdb/keyword/413> a skos:Concept;skos:prefLabel "parody";skos:broader t:comedy.
 <http://example.org/data/tmdb/keyword/9755> a skos:Concept;skos:prefLabel "parody";skos:broader t:comedy;
     skos:closeMatch <http://example.org/data/igdb/keyword/413>.
-<http://example.org/data/igdb/keyword/1539> a skos:Concept;skos:prefLabel "satire";skos:broader t:comedy .
+<http://example.org/data/igdb/keyword/1539> a skos:Concept;skos:prefLabel "satire";skos:broader t:comedy.
 <http://example.org/data/tmdb/keyword/8201> a skos:Concept;skos:prefLabel "satire";skos:broader t:comedy;
     skos:closeMatch <http://example.org/data/igdb/keyword/1539>.
-<http://example.org/data/igdb/keyword/24938> a skos:Concept;skos:prefLabel "dark comedy";skos:broader t:comedy .
+<http://example.org/data/igdb/keyword/24938> a skos:Concept;skos:prefLabel "dark comedy";skos:broader t:comedy.
 <http://example.org/data/tmdb/keyword/10123> a skos:Concept;skos:prefLabel "dark comedy";skos:broader t:comedy;
     skos:closeMatch <http://example.org/data/igdb/keyword/24938>.
-<http://example.org/data/igdb/keyword/38902> a skos:Concept;skos:prefLabel "cartoon";skos:broader t:comedy .
+<http://example.org/data/igdb/keyword/38902> a skos:Concept;skos:prefLabel "cartoon";skos:broader t:comedy.
 <http://example.org/data/tmdb/keyword/6513> a skos:Concept;skos:prefLabel "cartoon";skos:broader t:comedy;
-    skos:closeMatch <http://example.org/data/igdb/keyword/38902> .
+    skos:closeMatch <http://example.org/data/igdb/keyword/38902>.
 
 #Concept  t:romance
-<http://example.org/data/igdb/keyword/358> a skos:Concept;skos:prefLabel "dating";skos:broader t:romance .
+<http://example.org/data/igdb/keyword/358> a skos:Concept;skos:prefLabel "dating";skos:broader t:romance.
 <http://example.org/data/tmdb/keyword/13043> a skos:Concept;skos:prefLabel "dating";skos:broader t:romance;
-    skos:closeMatch <http://example.org/data/igdb/keyword/358> .
-<http://example.org/data/igdb/keyword/4406> a skos:Concept;skos:prefLabel "love triangle";skos:broader t:romance .
+    skos:closeMatch <http://example.org/data/igdb/keyword/358>.
+<http://example.org/data/igdb/keyword/4406> a skos:Concept;skos:prefLabel "love triangle";skos:broader t:romance.
 <http://example.org/data/tmdb/keyword/128> a skos:Concept;skos:prefLabel "love triangle";skos:broader t:romance;
-    skos:closeMatch <http://example.org/data/igdb/keyword/4406> .
-<http://example.org/data/igdb/keyword/1937> a skos:Concept;skos:prefLabel "otome";skos:broader t:romance .
+    skos:closeMatch <http://example.org/data/igdb/keyword/4406>.
+<http://example.org/data/igdb/keyword/1937> a skos:Concept;skos:prefLabel "otome";skos:broader t:romance.
 <http://example.org/data/tmdb/keyword/287938> a skos:Concept;skos:prefLabel "otome";skos:broader t:romance;
-    skos:closeMatch <http://example.org/data/igdb/keyword/1937> .
+    skos:closeMatch <http://example.org/data/igdb/keyword/1937>.
 
 #Concept  t:history
-<http://example.org/data/igdb/keyword/151> a skos:Concept;skos:prefLabel "medieval";skos:broader t:history .
+<http://example.org/data/igdb/keyword/151> a skos:Concept;skos:prefLabel "medieval";skos:broader t:history.
 <http://example.org/data/tmdb/keyword/161257> a skos:Concept;skos:prefLabel "medieval";skos:broader t:history;
-    skos:closeMatch <http://example.org/data/igdb/keyword/151> .
-<http://example.org/data/igdb/keyword/253> a skos:Concept;skos:prefLabel "samurai";skos:broader t:history .
+    skos:closeMatch <http://example.org/data/igdb/keyword/151>.
+<http://example.org/data/igdb/keyword/253> a skos:Concept;skos:prefLabel "samurai";skos:broader t:history.
 <http://example.org/data/tmdb/keyword/1462> a skos:Concept;skos:prefLabel "samurai";skos:broader t:history;
-    skos:closeMatch <http://example.org/data/igdb/keyword/253> .
-<http://example.org/data/igdb/keyword/1138> a skos:Concept;skos:prefLabel "egypt";skos:broader t:history .
+    skos:closeMatch <http://example.org/data/igdb/keyword/253>.
+<http://example.org/data/igdb/keyword/1138> a skos:Concept;skos:prefLabel "egypt";skos:broader t:history.
 <http://example.org/data/tmdb/keyword/1160> a skos:Concept;skos:prefLabel "egypt";skos:broader t:history;
     skos:closeMatch <http://example.org/data/igdb/keyword/1138>.
-<http://example.org/data/igdb/keyword/2458> a skos:Concept;skos:prefLabel "feudal japan";skos:broader t:history .
+<http://example.org/data/igdb/keyword/2458> a skos:Concept;skos:prefLabel "feudal japan";skos:broader t:history.
 <http://example.org/data/tmdb/keyword/198754> a skos:Concept;skos:prefLabel "feudal japan";skos:broader t:history;
     skos:closeMatch <http://example.org/data/igdb/keyword/2458>.
-<http://example.org/data/igdb/keyword/293> a skos:Concept;skos:prefLabel "ancient rome";skos:broader t:history .
+<http://example.org/data/igdb/keyword/293> a skos:Concept;skos:prefLabel "ancient rome";skos:broader t:history.
 <http://example.org/data/tmdb/keyword/5049> a skos:Concept;skos:prefLabel "ancient rome";skos:broader t:history;
-    skos:closeMatch <http://example.org/data/igdb/keyword/293> .
+    skos:closeMatch <http://example.org/data/igdb/keyword/293>.
 
 #Concept  t:war
-<http://example.org/data/igdb/keyword/563> a skos:Concept;skos:prefLabel "military";skos:broader t:war .
+<http://example.org/data/igdb/keyword/563> a skos:Concept;skos:prefLabel "military";skos:broader t:war.
 <http://example.org/data/tmdb/keyword/162365> a skos:Concept;skos:prefLabel "military";skos:broader t:war;
     skos:closeMatch <http://example.org/data/igdb/keyword/563>.
-<http://example.org/data/igdb/keyword/1107> a skos:Concept;skos:prefLabel "war";skos:broader t:war .
+<http://example.org/data/igdb/keyword/1107> a skos:Concept;skos:prefLabel "war";skos:broader t:war.
 <http://example.org/data/tmdb/keyword/273967> a skos:Concept;skos:prefLabel "war";skos:broader t:war;
     skos:closeMatch <http://example.org/data/igdb/keyword/1107>.
-<http://example.org/data/igdb/keyword/562> a skos:Concept;skos:prefLabel "soldier";skos:broader t:war .
+<http://example.org/data/igdb/keyword/562> a skos:Concept;skos:prefLabel "soldier";skos:broader t:war.
 <http://example.org/data/tmdb/keyword/13065> a skos:Concept;skos:prefLabel "soldier";skos:broader t:war;
     skos:closeMatch <http://example.org/data/igdb/keyword/562>.
-<http://example.org/data/igdb/keyword/1821> a skos:Concept;skos:prefLabel "tank";skos:broader t:war .
+<http://example.org/data/igdb/keyword/1821> a skos:Concept;skos:prefLabel "tank";skos:broader t:war.
 <http://example.org/data/tmdb/keyword/11117> a skos:Concept;skos:prefLabel "tank";skos:broader t:war;
-    skos:closeMatch <http://example.org/data/igdb/keyword/1821> .
-<http://example.org/data/igdb/keyword/634> a skos:Concept;skos:prefLabel "vietnam war";skos:broader t:war .
+    skos:closeMatch <http://example.org/data/igdb/keyword/1821>.
+<http://example.org/data/igdb/keyword/634> a skos:Concept;skos:prefLabel "vietnam war";skos:broader t:war.
 <http://example.org/data/tmdb/keyword/2957> a skos:Concept;skos:prefLabel "vietnam war";skos:broader t:war;
     skos:closeMatch <http://example.org/data/igdb/keyword/634> 
-    .
+.
 
 #Concept  t:western
-<http://example.org/data/igdb/keyword/985> a skos:Concept;skos:prefLabel "wild west";skos:broader t:western .
+<http://example.org/data/igdb/keyword/985> a skos:Concept;skos:prefLabel "wild west";skos:broader t:western.
 <http://example.org/data/tmdb/keyword/155573> a skos:Concept;skos:prefLabel "wild west";skos:broader t:western;
     skos:closeMatch <http://example.org/data/igdb/keyword/985>.
 
 #Concept  t:family_and_kids
-<http://example.org/data/igdb/keyword/9181> a skos:Concept;skos:prefLabel "friendship";skos:broader t:family_and_kids .
+<http://example.org/data/igdb/keyword/9181> a skos:Concept;skos:prefLabel "friendship";skos:broader t:family_and_kids.
 <http://example.org/data/tmdb/keyword/6054> a skos:Concept;skos:prefLabel "friendship";skos:broader t:family_and_kids;
     skos:closeMatch <http://example.org/data/igdb/keyword/9181>.
-<http://example.org/data/igdb/keyword/4162> a skos:Concept;skos:prefLabel "anthropomorphism";skos:broader t:family_and_kids .
+<http://example.org/data/igdb/keyword/4162> a skos:Concept;skos:prefLabel "anthropomorphism";skos:broader t:family_and_kids.
 <http://example.org/data/tmdb/keyword/11477> a skos:Concept;skos:prefLabel "anthropomorphism";skos:broader t:family_and_kids;
     skos:closeMatch <http://example.org/data/igdb/keyword/4162>.
-<http://example.org/data/igdb/keyword/1381> a skos:Concept;skos:prefLabel "princess";skos:broader t:family_and_kids .
+<http://example.org/data/igdb/keyword/1381> a skos:Concept;skos:prefLabel "princess";skos:broader t:family_and_kids.
 <http://example.org/data/tmdb/keyword/7376> a skos:Concept;skos:prefLabel "princess";skos:broader t:family_and_kids;
     skos:closeMatch <http://example.org/data/igdb/keyword/1381>.
-<http://example.org/data/igdb/keyword/153> a skos:Concept;skos:prefLabel "animals";skos:broader t:family_and_kids .
+<http://example.org/data/igdb/keyword/153> a skos:Concept;skos:prefLabel "animals";skos:broader t:family_and_kids.
 <http://example.org/data/tmdb/keyword/18165> a skos:Concept;skos:prefLabel "animals";skos:broader t:family_and_kids;
     skos:closeMatch <http://example.org/data/igdb/keyword/153>.
 
 #Concept  t:music
-<http://example.org/data/igdb/keyword/1496> a skos:Concept;skos:prefLabel "musical";skos:broader t:music .
+<http://example.org/data/igdb/keyword/1496> a skos:Concept;skos:prefLabel "musical";skos:broader t:music.
 <http://example.org/data/tmdb/keyword/4344> a skos:Concept;skos:prefLabel "musical";skos:broader t:music;
     skos:closeMatch <http://example.org/data/igdb/keyword/1496>.
-<http://example.org/data/igdb/keyword/2052> a skos:Concept;skos:prefLabel "singing";skos:broader t:music .
+<http://example.org/data/igdb/keyword/2052> a skos:Concept;skos:prefLabel "singing";skos:broader t:music.
 <http://example.org/data/tmdb/keyword/12990> a skos:Concept;skos:prefLabel "singing";skos:broader t:music;
     skos:closeMatch <http://example.org/data/igdb/keyword/2052>.
